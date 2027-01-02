@@ -1,0 +1,2293 @@
+#!venv/bin/rebench --no-denoise -c rebench.conf
+# Execution Start: 2026-12-10T03:04:13.329010+00:00
+# Environment: {"userName":"ykbench","manualRun":true,"hostName":"bencher14","osType":"Linux","memory":540429930496,"denoise":{},"cpu":"AMD EPYC 7F52 16-Core Processor","clockSpeed":3500000000,"software":[{"name":"kernel","version":"#1 SMP PREEMPT_DYNAMIC Debian 6.12.57-1 (2025-11-05)"},{"name":"kernel-release","version":"6.12.57+deb13-amd64"},{"name":"architecture","version":"x86_64"}]}
+# Source: {"repoURL":"https://github.com/ykjit/yk-benchmarks","branchOrTag":"main","commitId":"92fe73566bcdf95133ab952cd5d6cf2a366c270a","commitMsg":"Merge pull request #51 from ltratt/cache_lua_download\n\nLua downloads are repeatedly failing so try caching it.\n","authorName":"Laurence Tratt","committerName":"GitHub","authorEmail":"laurie@tratt.net","committerEmail":"noreply@github.com"}
+invocation	iteration	value	unit	criterion	benchmark	executor	suite	extraArgs	cores	inputSize	varValue	tag	machine	runId
+# benchmark: 0={"name":"fannkuchredux","command":"fannkuchredux","runDetails":{"invocations":5,"iterations":10,"minIterationTime":200,"maxInvocationTime":600,"execute_exclusively":true,"retries_after_failure":0,"env":{"LUA_PATH":"?.lua;../../awfy/Lua/?.lua"}},"suite":{"name":"cbgame","command":" ../../awfy/Lua/harness.lua %(benchmark)s %(iterations)s ","executor":{"name":"Lua","executable":"lua","action":"benchmark","runDetails":{"invocations":1,"iterations":1,"minIterationTime":50,"maxInvocationTime":-1,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"variables":{"input_sizes":[""],"cores":[1],"variable_values":[""],"tags":[null]},"path":"/home/ykbench/yk-benchmarks/runs/20261210_030202/lua/src"},"location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/cbgame/Lua"},"variables":{"input_sizes":[""],"cores":["default"],"variable_values":[""],"tags":[null]},"extra_args":10}
+# run_id: 0={"cmdline":"/home/ykbench/yk-benchmarks/runs/20261210_030202/lua/src/lua  ../../awfy/Lua/harness.lua fannkuchredux 10  10","location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/cbgame/Lua","cores":"default","extraArgs":"10","benchmark_id":0}
+1	1	1891.190000	ms	total	fannkuchredux	Lua	cbgame	10	default					0
+1	2	1899.456000	ms	total	fannkuchredux	Lua	cbgame	10	default					0
+1	3	1897.976000	ms	total	fannkuchredux	Lua	cbgame	10	default					0
+1	4	1898.965000	ms	total	fannkuchredux	Lua	cbgame	10	default					0
+1	5	1897.147000	ms	total	fannkuchredux	Lua	cbgame	10	default					0
+1	6	1899.258000	ms	total	fannkuchredux	Lua	cbgame	10	default					0
+1	7	1889.423000	ms	total	fannkuchredux	Lua	cbgame	10	default					0
+1	8	1889.302000	ms	total	fannkuchredux	Lua	cbgame	10	default					0
+1	9	1895.013000	ms	total	fannkuchredux	Lua	cbgame	10	default					0
+1	10	1878.592000	ms	total	fannkuchredux	Lua	cbgame	10	default					0
+2	1	1890.431000	ms	total	fannkuchredux	Lua	cbgame	10	default					0
+2	2	1891.157000	ms	total	fannkuchredux	Lua	cbgame	10	default					0
+2	3	1883.641000	ms	total	fannkuchredux	Lua	cbgame	10	default					0
+2	4	1876.310000	ms	total	fannkuchredux	Lua	cbgame	10	default					0
+2	5	1888.597000	ms	total	fannkuchredux	Lua	cbgame	10	default					0
+2	6	1898.445000	ms	total	fannkuchredux	Lua	cbgame	10	default					0
+2	7	1894.658000	ms	total	fannkuchredux	Lua	cbgame	10	default					0
+2	8	1895.962000	ms	total	fannkuchredux	Lua	cbgame	10	default					0
+2	9	1900.314000	ms	total	fannkuchredux	Lua	cbgame	10	default					0
+2	10	1892.939000	ms	total	fannkuchredux	Lua	cbgame	10	default					0
+3	1	1884.862000	ms	total	fannkuchredux	Lua	cbgame	10	default					0
+3	2	1881.874000	ms	total	fannkuchredux	Lua	cbgame	10	default					0
+3	3	1887.307000	ms	total	fannkuchredux	Lua	cbgame	10	default					0
+3	4	1891.370000	ms	total	fannkuchredux	Lua	cbgame	10	default					0
+3	5	1884.447000	ms	total	fannkuchredux	Lua	cbgame	10	default					0
+3	6	1890.246000	ms	total	fannkuchredux	Lua	cbgame	10	default					0
+3	7	1888.222000	ms	total	fannkuchredux	Lua	cbgame	10	default					0
+3	8	1882.056000	ms	total	fannkuchredux	Lua	cbgame	10	default					0
+3	9	1879.243000	ms	total	fannkuchredux	Lua	cbgame	10	default					0
+3	10	1878.019000	ms	total	fannkuchredux	Lua	cbgame	10	default					0
+4	1	1884.109000	ms	total	fannkuchredux	Lua	cbgame	10	default					0
+4	2	1895.097000	ms	total	fannkuchredux	Lua	cbgame	10	default					0
+4	3	1891.114000	ms	total	fannkuchredux	Lua	cbgame	10	default					0
+4	4	1892.011000	ms	total	fannkuchredux	Lua	cbgame	10	default					0
+4	5	1889.889000	ms	total	fannkuchredux	Lua	cbgame	10	default					0
+4	6	1888.046000	ms	total	fannkuchredux	Lua	cbgame	10	default					0
+4	7	1888.293000	ms	total	fannkuchredux	Lua	cbgame	10	default					0
+4	8	1886.353000	ms	total	fannkuchredux	Lua	cbgame	10	default					0
+4	9	1879.808000	ms	total	fannkuchredux	Lua	cbgame	10	default					0
+4	10	1885.678000	ms	total	fannkuchredux	Lua	cbgame	10	default					0
+5	1	1887.597000	ms	total	fannkuchredux	Lua	cbgame	10	default					0
+5	2	1893.069000	ms	total	fannkuchredux	Lua	cbgame	10	default					0
+5	3	1895.246000	ms	total	fannkuchredux	Lua	cbgame	10	default					0
+5	4	1895.221000	ms	total	fannkuchredux	Lua	cbgame	10	default					0
+5	5	1891.759000	ms	total	fannkuchredux	Lua	cbgame	10	default					0
+5	6	1892.129000	ms	total	fannkuchredux	Lua	cbgame	10	default					0
+5	7	1896.003000	ms	total	fannkuchredux	Lua	cbgame	10	default					0
+5	8	1892.094000	ms	total	fannkuchredux	Lua	cbgame	10	default					0
+5	9	1895.407000	ms	total	fannkuchredux	Lua	cbgame	10	default					0
+5	10	1901.359000	ms	total	fannkuchredux	Lua	cbgame	10	default					0
+# benchmark: 1={"name":"HashIds","command":"HashIds","runDetails":{"invocations":5,"iterations":10,"minIterationTime":200,"maxInvocationTime":600,"execute_exclusively":true,"retries_after_failure":0,"env":{"LUA_PATH":"?.lua;../../awfy/Lua/?.lua"}},"suite":{"name":"realworld","command":" ../../awfy/Lua/harness.lua %(benchmark)s %(iterations)s ","executor":{"name":"Lua","executable":"lua","action":"benchmark","runDetails":{"invocations":1,"iterations":1,"minIterationTime":50,"maxInvocationTime":-1,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"variables":{"input_sizes":[""],"cores":[1],"variable_values":[""],"tags":[null]},"path":"/home/ykbench/yk-benchmarks/runs/20261210_030202/lua/src"},"location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/realworld/Lua"},"variables":{"input_sizes":[""],"cores":["default"],"variable_values":[""],"tags":[null]},"extra_args":6000}
+# run_id: 1={"cmdline":"/home/ykbench/yk-benchmarks/runs/20261210_030202/lua/src/lua  ../../awfy/Lua/harness.lua HashIds 10  6000","location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/realworld/Lua","cores":"default","extraArgs":"6000","benchmark_id":1}
+1	1	976.837000	ms	total	HashIds	Lua	realworld	6000	default					1
+1	2	973.230000	ms	total	HashIds	Lua	realworld	6000	default					1
+1	3	975.292000	ms	total	HashIds	Lua	realworld	6000	default					1
+1	4	974.829000	ms	total	HashIds	Lua	realworld	6000	default					1
+1	5	973.155000	ms	total	HashIds	Lua	realworld	6000	default					1
+1	6	972.557000	ms	total	HashIds	Lua	realworld	6000	default					1
+1	7	972.942000	ms	total	HashIds	Lua	realworld	6000	default					1
+1	8	971.532000	ms	total	HashIds	Lua	realworld	6000	default					1
+1	9	970.660000	ms	total	HashIds	Lua	realworld	6000	default					1
+1	10	973.198000	ms	total	HashIds	Lua	realworld	6000	default					1
+2	1	973.941000	ms	total	HashIds	Lua	realworld	6000	default					1
+2	2	973.814000	ms	total	HashIds	Lua	realworld	6000	default					1
+2	3	982.476000	ms	total	HashIds	Lua	realworld	6000	default					1
+2	4	984.448000	ms	total	HashIds	Lua	realworld	6000	default					1
+2	5	989.270000	ms	total	HashIds	Lua	realworld	6000	default					1
+2	6	983.575000	ms	total	HashIds	Lua	realworld	6000	default					1
+2	7	983.439000	ms	total	HashIds	Lua	realworld	6000	default					1
+2	8	980.413000	ms	total	HashIds	Lua	realworld	6000	default					1
+2	9	977.339000	ms	total	HashIds	Lua	realworld	6000	default					1
+2	10	977.534000	ms	total	HashIds	Lua	realworld	6000	default					1
+3	1	956.200000	ms	total	HashIds	Lua	realworld	6000	default					1
+3	2	959.798000	ms	total	HashIds	Lua	realworld	6000	default					1
+3	3	963.196000	ms	total	HashIds	Lua	realworld	6000	default					1
+3	4	962.876000	ms	total	HashIds	Lua	realworld	6000	default					1
+3	5	968.723000	ms	total	HashIds	Lua	realworld	6000	default					1
+3	6	968.426000	ms	total	HashIds	Lua	realworld	6000	default					1
+3	7	969.664000	ms	total	HashIds	Lua	realworld	6000	default					1
+3	8	971.191000	ms	total	HashIds	Lua	realworld	6000	default					1
+3	9	968.324000	ms	total	HashIds	Lua	realworld	6000	default					1
+3	10	968.826000	ms	total	HashIds	Lua	realworld	6000	default					1
+4	1	978.957000	ms	total	HashIds	Lua	realworld	6000	default					1
+4	2	979.746000	ms	total	HashIds	Lua	realworld	6000	default					1
+4	3	983.730000	ms	total	HashIds	Lua	realworld	6000	default					1
+4	4	981.890000	ms	total	HashIds	Lua	realworld	6000	default					1
+4	5	980.211000	ms	total	HashIds	Lua	realworld	6000	default					1
+4	6	979.446000	ms	total	HashIds	Lua	realworld	6000	default					1
+4	7	979.393000	ms	total	HashIds	Lua	realworld	6000	default					1
+4	8	978.286000	ms	total	HashIds	Lua	realworld	6000	default					1
+4	9	975.069000	ms	total	HashIds	Lua	realworld	6000	default					1
+4	10	980.802000	ms	total	HashIds	Lua	realworld	6000	default					1
+5	1	999.758000	ms	total	HashIds	Lua	realworld	6000	default					1
+5	2	975.991000	ms	total	HashIds	Lua	realworld	6000	default					1
+5	3	975.005000	ms	total	HashIds	Lua	realworld	6000	default					1
+5	4	991.770000	ms	total	HashIds	Lua	realworld	6000	default					1
+5	5	975.175000	ms	total	HashIds	Lua	realworld	6000	default					1
+5	6	972.448000	ms	total	HashIds	Lua	realworld	6000	default					1
+5	7	974.307000	ms	total	HashIds	Lua	realworld	6000	default					1
+5	8	965.427000	ms	total	HashIds	Lua	realworld	6000	default					1
+5	9	970.363000	ms	total	HashIds	Lua	realworld	6000	default					1
+5	10	986.363000	ms	total	HashIds	Lua	realworld	6000	default					1
+# benchmark: 2={"name":"Bounce","command":"Bounce","runDetails":{"invocations":5,"iterations":10,"minIterationTime":200,"maxInvocationTime":600,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"suite":{"name":"awfy","command":" harness.lua %(benchmark)s %(iterations)s ","executor":{"name":"YkLua","executable":"yklua","action":"benchmark","runDetails":{"invocations":1,"iterations":1,"minIterationTime":50,"maxInvocationTime":-1,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"variables":{"input_sizes":[""],"cores":[1],"variable_values":[""],"tags":[null]},"path":"/home/ykbench/yk-benchmarks/runs/20261210_030202/yklua/src"},"location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/awfy/Lua"},"variables":{"input_sizes":[""],"cores":["default"],"variable_values":[""],"tags":[null]},"extra_args":1500}
+# run_id: 2={"cmdline":"/home/ykbench/yk-benchmarks/runs/20261210_030202/yklua/src/yklua  harness.lua Bounce 10  1500","location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/awfy/Lua","cores":"default","extraArgs":"1500","benchmark_id":2}
+1	1	628.445000	ms	total	Bounce	YkLua	awfy	1500	default					2
+1	2	618.066000	ms	total	Bounce	YkLua	awfy	1500	default					2
+1	3	621.335000	ms	total	Bounce	YkLua	awfy	1500	default					2
+1	4	620.832000	ms	total	Bounce	YkLua	awfy	1500	default					2
+1	5	616.323000	ms	total	Bounce	YkLua	awfy	1500	default					2
+1	6	620.510000	ms	total	Bounce	YkLua	awfy	1500	default					2
+1	7	620.913000	ms	total	Bounce	YkLua	awfy	1500	default					2
+1	8	620.651000	ms	total	Bounce	YkLua	awfy	1500	default					2
+1	9	621.716000	ms	total	Bounce	YkLua	awfy	1500	default					2
+1	10	619.992000	ms	total	Bounce	YkLua	awfy	1500	default					2
+2	1	591.918000	ms	total	Bounce	YkLua	awfy	1500	default					2
+2	2	581.233000	ms	total	Bounce	YkLua	awfy	1500	default					2
+2	3	579.788000	ms	total	Bounce	YkLua	awfy	1500	default					2
+2	4	579.626000	ms	total	Bounce	YkLua	awfy	1500	default					2
+2	5	575.758000	ms	total	Bounce	YkLua	awfy	1500	default					2
+2	6	579.276000	ms	total	Bounce	YkLua	awfy	1500	default					2
+2	7	580.034000	ms	total	Bounce	YkLua	awfy	1500	default					2
+2	8	579.871000	ms	total	Bounce	YkLua	awfy	1500	default					2
+2	9	580.106000	ms	total	Bounce	YkLua	awfy	1500	default					2
+2	10	579.275000	ms	total	Bounce	YkLua	awfy	1500	default					2
+3	1	612.073000	ms	total	Bounce	YkLua	awfy	1500	default					2
+3	2	597.735000	ms	total	Bounce	YkLua	awfy	1500	default					2
+3	3	598.629000	ms	total	Bounce	YkLua	awfy	1500	default					2
+3	4	598.114000	ms	total	Bounce	YkLua	awfy	1500	default					2
+3	5	593.536000	ms	total	Bounce	YkLua	awfy	1500	default					2
+3	6	599.018000	ms	total	Bounce	YkLua	awfy	1500	default					2
+3	7	598.276000	ms	total	Bounce	YkLua	awfy	1500	default					2
+3	8	602.242000	ms	total	Bounce	YkLua	awfy	1500	default					2
+3	9	598.232000	ms	total	Bounce	YkLua	awfy	1500	default					2
+3	10	599.199000	ms	total	Bounce	YkLua	awfy	1500	default					2
+4	1	588.689000	ms	total	Bounce	YkLua	awfy	1500	default					2
+4	2	572.335000	ms	total	Bounce	YkLua	awfy	1500	default					2
+4	3	577.777000	ms	total	Bounce	YkLua	awfy	1500	default					2
+4	4	575.990000	ms	total	Bounce	YkLua	awfy	1500	default					2
+4	5	571.180000	ms	total	Bounce	YkLua	awfy	1500	default					2
+4	6	576.715000	ms	total	Bounce	YkLua	awfy	1500	default					2
+4	7	578.083000	ms	total	Bounce	YkLua	awfy	1500	default					2
+4	8	579.259000	ms	total	Bounce	YkLua	awfy	1500	default					2
+4	9	574.465000	ms	total	Bounce	YkLua	awfy	1500	default					2
+4	10	576.816000	ms	total	Bounce	YkLua	awfy	1500	default					2
+5	1	600.346000	ms	total	Bounce	YkLua	awfy	1500	default					2
+5	2	586.552000	ms	total	Bounce	YkLua	awfy	1500	default					2
+5	3	584.639000	ms	total	Bounce	YkLua	awfy	1500	default					2
+5	4	585.666000	ms	total	Bounce	YkLua	awfy	1500	default					2
+5	5	582.229000	ms	total	Bounce	YkLua	awfy	1500	default					2
+5	6	586.407000	ms	total	Bounce	YkLua	awfy	1500	default					2
+5	7	584.937000	ms	total	Bounce	YkLua	awfy	1500	default					2
+5	8	585.324000	ms	total	Bounce	YkLua	awfy	1500	default					2
+5	9	583.964000	ms	total	Bounce	YkLua	awfy	1500	default					2
+5	10	584.359000	ms	total	Bounce	YkLua	awfy	1500	default					2
+# benchmark: 3={"name":"Bounce","command":"Bounce","runDetails":{"invocations":5,"iterations":10,"minIterationTime":200,"maxInvocationTime":600,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"suite":{"name":"awfy","command":" harness.lua %(benchmark)s %(iterations)s ","executor":{"name":"Lua","executable":"lua","action":"benchmark","runDetails":{"invocations":1,"iterations":1,"minIterationTime":50,"maxInvocationTime":-1,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"variables":{"input_sizes":[""],"cores":[1],"variable_values":[""],"tags":[null]},"path":"/home/ykbench/yk-benchmarks/runs/20261210_030202/lua/src"},"location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/awfy/Lua"},"variables":{"input_sizes":[""],"cores":["default"],"variable_values":[""],"tags":[null]},"extra_args":1500}
+# run_id: 3={"cmdline":"/home/ykbench/yk-benchmarks/runs/20261210_030202/lua/src/lua  harness.lua Bounce 10  1500","location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/awfy/Lua","cores":"default","extraArgs":"1500","benchmark_id":3}
+1	1	1122.586000	ms	total	Bounce	Lua	awfy	1500	default					3
+1	2	1123.092000	ms	total	Bounce	Lua	awfy	1500	default					3
+1	3	1122.138000	ms	total	Bounce	Lua	awfy	1500	default					3
+1	4	1121.968000	ms	total	Bounce	Lua	awfy	1500	default					3
+1	5	1126.209000	ms	total	Bounce	Lua	awfy	1500	default					3
+1	6	1123.474000	ms	total	Bounce	Lua	awfy	1500	default					3
+1	7	1125.786000	ms	total	Bounce	Lua	awfy	1500	default					3
+1	8	1122.393000	ms	total	Bounce	Lua	awfy	1500	default					3
+1	9	1124.616000	ms	total	Bounce	Lua	awfy	1500	default					3
+1	10	1119.800000	ms	total	Bounce	Lua	awfy	1500	default					3
+2	1	1174.083000	ms	total	Bounce	Lua	awfy	1500	default					3
+2	2	1176.055000	ms	total	Bounce	Lua	awfy	1500	default					3
+2	3	1175.979000	ms	total	Bounce	Lua	awfy	1500	default					3
+2	4	1174.882000	ms	total	Bounce	Lua	awfy	1500	default					3
+2	5	1173.983000	ms	total	Bounce	Lua	awfy	1500	default					3
+2	6	1175.011000	ms	total	Bounce	Lua	awfy	1500	default					3
+2	7	1175.439000	ms	total	Bounce	Lua	awfy	1500	default					3
+2	8	1169.253000	ms	total	Bounce	Lua	awfy	1500	default					3
+2	9	1171.596000	ms	total	Bounce	Lua	awfy	1500	default					3
+2	10	1169.297000	ms	total	Bounce	Lua	awfy	1500	default					3
+3	1	1132.852000	ms	total	Bounce	Lua	awfy	1500	default					3
+3	2	1139.206000	ms	total	Bounce	Lua	awfy	1500	default					3
+3	3	1133.211000	ms	total	Bounce	Lua	awfy	1500	default					3
+3	4	1130.074000	ms	total	Bounce	Lua	awfy	1500	default					3
+3	5	1139.199000	ms	total	Bounce	Lua	awfy	1500	default					3
+3	6	1141.288000	ms	total	Bounce	Lua	awfy	1500	default					3
+3	7	1138.916000	ms	total	Bounce	Lua	awfy	1500	default					3
+3	8	1136.044000	ms	total	Bounce	Lua	awfy	1500	default					3
+3	9	1134.331000	ms	total	Bounce	Lua	awfy	1500	default					3
+3	10	1141.163000	ms	total	Bounce	Lua	awfy	1500	default					3
+4	1	1168.476000	ms	total	Bounce	Lua	awfy	1500	default					3
+4	2	1163.468000	ms	total	Bounce	Lua	awfy	1500	default					3
+4	3	1160.664000	ms	total	Bounce	Lua	awfy	1500	default					3
+4	4	1163.887000	ms	total	Bounce	Lua	awfy	1500	default					3
+4	5	1164.354000	ms	total	Bounce	Lua	awfy	1500	default					3
+4	6	1161.455000	ms	total	Bounce	Lua	awfy	1500	default					3
+4	7	1166.044000	ms	total	Bounce	Lua	awfy	1500	default					3
+4	8	1165.582000	ms	total	Bounce	Lua	awfy	1500	default					3
+4	9	1171.970000	ms	total	Bounce	Lua	awfy	1500	default					3
+4	10	1167.885000	ms	total	Bounce	Lua	awfy	1500	default					3
+5	1	1151.076000	ms	total	Bounce	Lua	awfy	1500	default					3
+5	2	1154.192000	ms	total	Bounce	Lua	awfy	1500	default					3
+5	3	1148.670000	ms	total	Bounce	Lua	awfy	1500	default					3
+5	4	1150.560000	ms	total	Bounce	Lua	awfy	1500	default					3
+5	5	1147.113000	ms	total	Bounce	Lua	awfy	1500	default					3
+5	6	1149.262000	ms	total	Bounce	Lua	awfy	1500	default					3
+5	7	1153.222000	ms	total	Bounce	Lua	awfy	1500	default					3
+5	8	1149.551000	ms	total	Bounce	Lua	awfy	1500	default					3
+5	9	1146.777000	ms	total	Bounce	Lua	awfy	1500	default					3
+5	10	1146.146000	ms	total	Bounce	Lua	awfy	1500	default					3
+# benchmark: 4={"name":"CD","command":"CD","runDetails":{"invocations":5,"iterations":10,"minIterationTime":200,"maxInvocationTime":600,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"suite":{"name":"awfy","command":" harness.lua %(benchmark)s %(iterations)s ","executor":{"name":"Lua","executable":"lua","action":"benchmark","runDetails":{"invocations":1,"iterations":1,"minIterationTime":50,"maxInvocationTime":-1,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"variables":{"input_sizes":[""],"cores":[1],"variable_values":[""],"tags":[null]},"path":"/home/ykbench/yk-benchmarks/runs/20261210_030202/lua/src"},"location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/awfy/Lua"},"variables":{"input_sizes":[""],"cores":["default"],"variable_values":[""],"tags":[null]},"extra_args":250}
+# run_id: 4={"cmdline":"/home/ykbench/yk-benchmarks/runs/20261210_030202/lua/src/lua  harness.lua CD 10  250","location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/awfy/Lua","cores":"default","extraArgs":"250","benchmark_id":4}
+1	1	2632.439000	ms	total	CD	Lua	awfy	250	default					4
+1	2	2656.827000	ms	total	CD	Lua	awfy	250	default					4
+1	3	2660.327000	ms	total	CD	Lua	awfy	250	default					4
+1	4	2646.121000	ms	total	CD	Lua	awfy	250	default					4
+1	5	2615.423000	ms	total	CD	Lua	awfy	250	default					4
+1	6	2624.519000	ms	total	CD	Lua	awfy	250	default					4
+1	7	2603.391000	ms	total	CD	Lua	awfy	250	default					4
+1	8	2609.102000	ms	total	CD	Lua	awfy	250	default					4
+1	9	2623.679000	ms	total	CD	Lua	awfy	250	default					4
+1	10	2602.469000	ms	total	CD	Lua	awfy	250	default					4
+2	1	2632.610000	ms	total	CD	Lua	awfy	250	default					4
+2	2	2638.249000	ms	total	CD	Lua	awfy	250	default					4
+2	3	2605.798000	ms	total	CD	Lua	awfy	250	default					4
+2	4	2605.442000	ms	total	CD	Lua	awfy	250	default					4
+2	5	2602.594000	ms	total	CD	Lua	awfy	250	default					4
+2	6	2606.298000	ms	total	CD	Lua	awfy	250	default					4
+2	7	2601.063000	ms	total	CD	Lua	awfy	250	default					4
+2	8	2605.210000	ms	total	CD	Lua	awfy	250	default					4
+2	9	2607.977000	ms	total	CD	Lua	awfy	250	default					4
+2	10	2613.820000	ms	total	CD	Lua	awfy	250	default					4
+3	1	2624.098000	ms	total	CD	Lua	awfy	250	default					4
+3	2	2641.479000	ms	total	CD	Lua	awfy	250	default					4
+3	3	2636.088000	ms	total	CD	Lua	awfy	250	default					4
+3	4	2623.248000	ms	total	CD	Lua	awfy	250	default					4
+3	5	2603.422000	ms	total	CD	Lua	awfy	250	default					4
+3	6	2606.062000	ms	total	CD	Lua	awfy	250	default					4
+3	7	2608.816000	ms	total	CD	Lua	awfy	250	default					4
+3	8	2612.241000	ms	total	CD	Lua	awfy	250	default					4
+3	9	2609.513000	ms	total	CD	Lua	awfy	250	default					4
+3	10	2607.597000	ms	total	CD	Lua	awfy	250	default					4
+4	1	2616.450000	ms	total	CD	Lua	awfy	250	default					4
+4	2	2602.651000	ms	total	CD	Lua	awfy	250	default					4
+4	3	2592.562000	ms	total	CD	Lua	awfy	250	default					4
+4	4	2584.134000	ms	total	CD	Lua	awfy	250	default					4
+4	5	2581.536000	ms	total	CD	Lua	awfy	250	default					4
+4	6	2583.445000	ms	total	CD	Lua	awfy	250	default					4
+4	7	2590.841000	ms	total	CD	Lua	awfy	250	default					4
+4	8	2585.182000	ms	total	CD	Lua	awfy	250	default					4
+4	9	2585.608000	ms	total	CD	Lua	awfy	250	default					4
+4	10	2590.944000	ms	total	CD	Lua	awfy	250	default					4
+5	1	2611.027000	ms	total	CD	Lua	awfy	250	default					4
+5	2	2623.496000	ms	total	CD	Lua	awfy	250	default					4
+5	3	2620.413000	ms	total	CD	Lua	awfy	250	default					4
+5	4	2590.831000	ms	total	CD	Lua	awfy	250	default					4
+5	5	2586.859000	ms	total	CD	Lua	awfy	250	default					4
+5	6	2587.810000	ms	total	CD	Lua	awfy	250	default					4
+5	7	2585.311000	ms	total	CD	Lua	awfy	250	default					4
+5	8	2595.791000	ms	total	CD	Lua	awfy	250	default					4
+5	9	2592.675000	ms	total	CD	Lua	awfy	250	default					4
+5	10	2579.527000	ms	total	CD	Lua	awfy	250	default					4
+# benchmark: 5={"name":"binarytrees","command":"binarytrees","runDetails":{"invocations":5,"iterations":10,"minIterationTime":200,"maxInvocationTime":600,"execute_exclusively":true,"retries_after_failure":0,"env":{"LUA_PATH":"?.lua;../../awfy/Lua/?.lua"}},"suite":{"name":"cbgame","command":" ../../awfy/Lua/harness.lua %(benchmark)s %(iterations)s ","executor":{"name":"Lua","executable":"lua","action":"benchmark","runDetails":{"invocations":1,"iterations":1,"minIterationTime":50,"maxInvocationTime":-1,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"variables":{"input_sizes":[""],"cores":[1],"variable_values":[""],"tags":[null]},"path":"/home/ykbench/yk-benchmarks/runs/20261210_030202/lua/src"},"location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/cbgame/Lua"},"variables":{"input_sizes":[""],"cores":["default"],"variable_values":[""],"tags":[null]},"extra_args":15}
+# run_id: 5={"cmdline":"/home/ykbench/yk-benchmarks/runs/20261210_030202/lua/src/lua  ../../awfy/Lua/harness.lua binarytrees 10  15","location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/cbgame/Lua","cores":"default","extraArgs":"15","benchmark_id":5}
+1	1	859.656000	ms	total	binarytrees	Lua	cbgame	15	default					5
+1	2	821.382000	ms	total	binarytrees	Lua	cbgame	15	default					5
+1	3	890.904000	ms	total	binarytrees	Lua	cbgame	15	default					5
+1	4	924.924000	ms	total	binarytrees	Lua	cbgame	15	default					5
+1	5	909.808000	ms	total	binarytrees	Lua	cbgame	15	default					5
+1	6	892.599000	ms	total	binarytrees	Lua	cbgame	15	default					5
+1	7	915.720000	ms	total	binarytrees	Lua	cbgame	15	default					5
+1	8	923.867000	ms	total	binarytrees	Lua	cbgame	15	default					5
+1	9	909.680000	ms	total	binarytrees	Lua	cbgame	15	default					5
+1	10	887.272000	ms	total	binarytrees	Lua	cbgame	15	default					5
+2	1	872.686000	ms	total	binarytrees	Lua	cbgame	15	default					5
+2	2	839.271000	ms	total	binarytrees	Lua	cbgame	15	default					5
+2	3	909.901000	ms	total	binarytrees	Lua	cbgame	15	default					5
+2	4	936.806000	ms	total	binarytrees	Lua	cbgame	15	default					5
+2	5	935.742000	ms	total	binarytrees	Lua	cbgame	15	default					5
+2	6	922.456000	ms	total	binarytrees	Lua	cbgame	15	default					5
+2	7	931.260000	ms	total	binarytrees	Lua	cbgame	15	default					5
+2	8	937.483000	ms	total	binarytrees	Lua	cbgame	15	default					5
+2	9	922.299000	ms	total	binarytrees	Lua	cbgame	15	default					5
+2	10	900.581000	ms	total	binarytrees	Lua	cbgame	15	default					5
+3	1	857.600000	ms	total	binarytrees	Lua	cbgame	15	default					5
+3	2	824.119000	ms	total	binarytrees	Lua	cbgame	15	default					5
+3	3	904.288000	ms	total	binarytrees	Lua	cbgame	15	default					5
+3	4	911.109000	ms	total	binarytrees	Lua	cbgame	15	default					5
+3	5	908.845000	ms	total	binarytrees	Lua	cbgame	15	default					5
+3	6	910.597000	ms	total	binarytrees	Lua	cbgame	15	default					5
+3	7	915.309000	ms	total	binarytrees	Lua	cbgame	15	default					5
+3	8	923.011000	ms	total	binarytrees	Lua	cbgame	15	default					5
+3	9	902.960000	ms	total	binarytrees	Lua	cbgame	15	default					5
+3	10	884.014000	ms	total	binarytrees	Lua	cbgame	15	default					5
+4	1	856.389000	ms	total	binarytrees	Lua	cbgame	15	default					5
+4	2	826.051000	ms	total	binarytrees	Lua	cbgame	15	default					5
+4	3	894.994000	ms	total	binarytrees	Lua	cbgame	15	default					5
+4	4	923.679000	ms	total	binarytrees	Lua	cbgame	15	default					5
+4	5	917.513000	ms	total	binarytrees	Lua	cbgame	15	default					5
+4	6	913.763000	ms	total	binarytrees	Lua	cbgame	15	default					5
+4	7	943.277000	ms	total	binarytrees	Lua	cbgame	15	default					5
+4	8	958.673000	ms	total	binarytrees	Lua	cbgame	15	default					5
+4	9	933.670000	ms	total	binarytrees	Lua	cbgame	15	default					5
+4	10	909.122000	ms	total	binarytrees	Lua	cbgame	15	default					5
+5	1	859.576000	ms	total	binarytrees	Lua	cbgame	15	default					5
+5	2	820.242000	ms	total	binarytrees	Lua	cbgame	15	default					5
+5	3	887.697000	ms	total	binarytrees	Lua	cbgame	15	default					5
+5	4	920.464000	ms	total	binarytrees	Lua	cbgame	15	default					5
+5	5	909.719000	ms	total	binarytrees	Lua	cbgame	15	default					5
+5	6	902.893000	ms	total	binarytrees	Lua	cbgame	15	default					5
+5	7	932.721000	ms	total	binarytrees	Lua	cbgame	15	default					5
+5	8	942.255000	ms	total	binarytrees	Lua	cbgame	15	default					5
+5	9	944.444000	ms	total	binarytrees	Lua	cbgame	15	default					5
+5	10	903.284000	ms	total	binarytrees	Lua	cbgame	15	default					5
+# benchmark: 6={"name":"Havlak","command":"Havlak","runDetails":{"invocations":5,"iterations":10,"minIterationTime":200,"maxInvocationTime":600,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"suite":{"name":"awfy","command":" harness.lua %(benchmark)s %(iterations)s ","executor":{"name":"YkLua","executable":"yklua","action":"benchmark","runDetails":{"invocations":1,"iterations":1,"minIterationTime":50,"maxInvocationTime":-1,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"variables":{"input_sizes":[""],"cores":[1],"variable_values":[""],"tags":[null]},"path":"/home/ykbench/yk-benchmarks/runs/20261210_030202/yklua/src"},"location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/awfy/Lua"},"variables":{"input_sizes":[""],"cores":["default"],"variable_values":[""],"tags":[null]},"extra_args":1500}
+# run_id: 6={"cmdline":"/home/ykbench/yk-benchmarks/runs/20261210_030202/yklua/src/yklua  harness.lua Havlak 10  1500","location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/awfy/Lua","cores":"default","extraArgs":"1500","benchmark_id":6}
+1	1	5756.733000	ms	total	Havlak	YkLua	awfy	1500	default					6
+1	2	5307.705000	ms	total	Havlak	YkLua	awfy	1500	default					6
+1	3	6925.627000	ms	total	Havlak	YkLua	awfy	1500	default					6
+1	4	6198.082000	ms	total	Havlak	YkLua	awfy	1500	default					6
+1	5	7273.444000	ms	total	Havlak	YkLua	awfy	1500	default					6
+1	6	5254.858000	ms	total	Havlak	YkLua	awfy	1500	default					6
+1	7	5102.495000	ms	total	Havlak	YkLua	awfy	1500	default					6
+1	8	5217.120000	ms	total	Havlak	YkLua	awfy	1500	default					6
+1	9	5151.820000	ms	total	Havlak	YkLua	awfy	1500	default					6
+1	10	5392.514000	ms	total	Havlak	YkLua	awfy	1500	default					6
+2	1	5685.082000	ms	total	Havlak	YkLua	awfy	1500	default					6
+2	2	5370.207000	ms	total	Havlak	YkLua	awfy	1500	default					6
+2	3	6138.849000	ms	total	Havlak	YkLua	awfy	1500	default					6
+2	4	7244.688000	ms	total	Havlak	YkLua	awfy	1500	default					6
+2	5	6261.490000	ms	total	Havlak	YkLua	awfy	1500	default					6
+2	6	5444.358000	ms	total	Havlak	YkLua	awfy	1500	default					6
+2	7	5193.428000	ms	total	Havlak	YkLua	awfy	1500	default					6
+2	8	5320.783000	ms	total	Havlak	YkLua	awfy	1500	default					6
+2	9	6355.673000	ms	total	Havlak	YkLua	awfy	1500	default					6
+2	10	6959.837000	ms	total	Havlak	YkLua	awfy	1500	default					6
+3	1	5515.405000	ms	total	Havlak	YkLua	awfy	1500	default					6
+3	2	5846.303000	ms	total	Havlak	YkLua	awfy	1500	default					6
+3	3	7344.798000	ms	total	Havlak	YkLua	awfy	1500	default					6
+3	4	7597.867000	ms	total	Havlak	YkLua	awfy	1500	default					6
+3	5	6884.300000	ms	total	Havlak	YkLua	awfy	1500	default					6
+3	6	6377.083000	ms	total	Havlak	YkLua	awfy	1500	default					6
+3	7	6087.148000	ms	total	Havlak	YkLua	awfy	1500	default					6
+3	8	6606.615000	ms	total	Havlak	YkLua	awfy	1500	default					6
+3	9	5080.092000	ms	total	Havlak	YkLua	awfy	1500	default					6
+3	10	5970.642000	ms	total	Havlak	YkLua	awfy	1500	default					6
+4	1	5534.686000	ms	total	Havlak	YkLua	awfy	1500	default					6
+4	2	7016.065000	ms	total	Havlak	YkLua	awfy	1500	default					6
+4	3	6159.006000	ms	total	Havlak	YkLua	awfy	1500	default					6
+4	4	6614.826000	ms	total	Havlak	YkLua	awfy	1500	default					6
+4	5	5264.478000	ms	total	Havlak	YkLua	awfy	1500	default					6
+4	6	5006.956000	ms	total	Havlak	YkLua	awfy	1500	default					6
+4	7	6420.792000	ms	total	Havlak	YkLua	awfy	1500	default					6
+4	8	5423.493000	ms	total	Havlak	YkLua	awfy	1500	default					6
+4	9	6647.379000	ms	total	Havlak	YkLua	awfy	1500	default					6
+4	10	5018.479000	ms	total	Havlak	YkLua	awfy	1500	default					6
+5	1	5702.583000	ms	total	Havlak	YkLua	awfy	1500	default					6
+5	2	6599.476000	ms	total	Havlak	YkLua	awfy	1500	default					6
+5	3	5785.082000	ms	total	Havlak	YkLua	awfy	1500	default					6
+5	4	5321.643000	ms	total	Havlak	YkLua	awfy	1500	default					6
+5	5	6617.272000	ms	total	Havlak	YkLua	awfy	1500	default					6
+5	6	5696.255000	ms	total	Havlak	YkLua	awfy	1500	default					6
+5	7	5739.986000	ms	total	Havlak	YkLua	awfy	1500	default					6
+5	8	6477.818000	ms	total	Havlak	YkLua	awfy	1500	default					6
+5	9	7362.738000	ms	total	Havlak	YkLua	awfy	1500	default					6
+5	10	5601.596000	ms	total	Havlak	YkLua	awfy	1500	default					6
+# benchmark: 7={"name":"Towers","command":"Towers","runDetails":{"invocations":5,"iterations":10,"minIterationTime":200,"maxInvocationTime":600,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"suite":{"name":"awfy","command":" harness.lua %(benchmark)s %(iterations)s ","executor":{"name":"Lua","executable":"lua","action":"benchmark","runDetails":{"invocations":1,"iterations":1,"minIterationTime":50,"maxInvocationTime":-1,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"variables":{"input_sizes":[""],"cores":[1],"variable_values":[""],"tags":[null]},"path":"/home/ykbench/yk-benchmarks/runs/20261210_030202/lua/src"},"location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/awfy/Lua"},"variables":{"input_sizes":[""],"cores":["default"],"variable_values":[""],"tags":[null]},"extra_args":600}
+# run_id: 7={"cmdline":"/home/ykbench/yk-benchmarks/runs/20261210_030202/lua/src/lua  harness.lua Towers 10  600","location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/awfy/Lua","cores":"default","extraArgs":"600","benchmark_id":7}
+1	1	1087.519000	ms	total	Towers	Lua	awfy	600	default					7
+1	2	1085.104000	ms	total	Towers	Lua	awfy	600	default					7
+1	3	1084.812000	ms	total	Towers	Lua	awfy	600	default					7
+1	4	1083.063000	ms	total	Towers	Lua	awfy	600	default					7
+1	5	1082.866000	ms	total	Towers	Lua	awfy	600	default					7
+1	6	1080.357000	ms	total	Towers	Lua	awfy	600	default					7
+1	7	1079.032000	ms	total	Towers	Lua	awfy	600	default					7
+1	8	1082.985000	ms	total	Towers	Lua	awfy	600	default					7
+1	9	1086.662000	ms	total	Towers	Lua	awfy	600	default					7
+1	10	1083.527000	ms	total	Towers	Lua	awfy	600	default					7
+2	1	1138.552000	ms	total	Towers	Lua	awfy	600	default					7
+2	2	1137.880000	ms	total	Towers	Lua	awfy	600	default					7
+2	3	1134.063000	ms	total	Towers	Lua	awfy	600	default					7
+2	4	1133.624000	ms	total	Towers	Lua	awfy	600	default					7
+2	5	1134.877000	ms	total	Towers	Lua	awfy	600	default					7
+2	6	1135.847000	ms	total	Towers	Lua	awfy	600	default					7
+2	7	1142.170000	ms	total	Towers	Lua	awfy	600	default					7
+2	8	1141.323000	ms	total	Towers	Lua	awfy	600	default					7
+2	9	1137.235000	ms	total	Towers	Lua	awfy	600	default					7
+2	10	1139.292000	ms	total	Towers	Lua	awfy	600	default					7
+3	1	1096.310000	ms	total	Towers	Lua	awfy	600	default					7
+3	2	1102.301000	ms	total	Towers	Lua	awfy	600	default					7
+3	3	1099.751000	ms	total	Towers	Lua	awfy	600	default					7
+3	4	1107.301000	ms	total	Towers	Lua	awfy	600	default					7
+3	5	1114.580000	ms	total	Towers	Lua	awfy	600	default					7
+3	6	1107.616000	ms	total	Towers	Lua	awfy	600	default					7
+3	7	1105.272000	ms	total	Towers	Lua	awfy	600	default					7
+3	8	1105.718000	ms	total	Towers	Lua	awfy	600	default					7
+3	9	1107.482000	ms	total	Towers	Lua	awfy	600	default					7
+3	10	1107.684000	ms	total	Towers	Lua	awfy	600	default					7
+4	1	1090.802000	ms	total	Towers	Lua	awfy	600	default					7
+4	2	1092.931000	ms	total	Towers	Lua	awfy	600	default					7
+4	3	1101.527000	ms	total	Towers	Lua	awfy	600	default					7
+4	4	1098.610000	ms	total	Towers	Lua	awfy	600	default					7
+4	5	1095.544000	ms	total	Towers	Lua	awfy	600	default					7
+4	6	1097.618000	ms	total	Towers	Lua	awfy	600	default					7
+4	7	1100.938000	ms	total	Towers	Lua	awfy	600	default					7
+4	8	1098.034000	ms	total	Towers	Lua	awfy	600	default					7
+4	9	1100.922000	ms	total	Towers	Lua	awfy	600	default					7
+4	10	1102.264000	ms	total	Towers	Lua	awfy	600	default					7
+5	1	1100.084000	ms	total	Towers	Lua	awfy	600	default					7
+5	2	1105.273000	ms	total	Towers	Lua	awfy	600	default					7
+5	3	1104.049000	ms	total	Towers	Lua	awfy	600	default					7
+5	4	1105.660000	ms	total	Towers	Lua	awfy	600	default					7
+5	5	1104.034000	ms	total	Towers	Lua	awfy	600	default					7
+5	6	1103.529000	ms	total	Towers	Lua	awfy	600	default					7
+5	7	1106.252000	ms	total	Towers	Lua	awfy	600	default					7
+5	8	1110.783000	ms	total	Towers	Lua	awfy	600	default					7
+5	9	1114.032000	ms	total	Towers	Lua	awfy	600	default					7
+5	10	1117.087000	ms	total	Towers	Lua	awfy	600	default					7
+# benchmark: 8={"name":"Permute","command":"Permute","runDetails":{"invocations":5,"iterations":10,"minIterationTime":200,"maxInvocationTime":600,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"suite":{"name":"awfy","command":" harness.lua %(benchmark)s %(iterations)s ","executor":{"name":"YkLua","executable":"yklua","action":"benchmark","runDetails":{"invocations":1,"iterations":1,"minIterationTime":50,"maxInvocationTime":-1,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"variables":{"input_sizes":[""],"cores":[1],"variable_values":[""],"tags":[null]},"path":"/home/ykbench/yk-benchmarks/runs/20261210_030202/yklua/src"},"location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/awfy/Lua"},"variables":{"input_sizes":[""],"cores":["default"],"variable_values":[""],"tags":[null]},"extra_args":1000}
+# run_id: 8={"cmdline":"/home/ykbench/yk-benchmarks/runs/20261210_030202/yklua/src/yklua  harness.lua Permute 10  1000","location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/awfy/Lua","cores":"default","extraArgs":"1000","benchmark_id":8}
+1	1	543.729000	ms	total	Permute	YkLua	awfy	1000	default					8
+1	2	534.318000	ms	total	Permute	YkLua	awfy	1000	default					8
+1	3	534.759000	ms	total	Permute	YkLua	awfy	1000	default					8
+1	4	533.792000	ms	total	Permute	YkLua	awfy	1000	default					8
+1	5	534.442000	ms	total	Permute	YkLua	awfy	1000	default					8
+1	6	532.740000	ms	total	Permute	YkLua	awfy	1000	default					8
+1	7	532.450000	ms	total	Permute	YkLua	awfy	1000	default					8
+1	8	530.799000	ms	total	Permute	YkLua	awfy	1000	default					8
+1	9	531.794000	ms	total	Permute	YkLua	awfy	1000	default					8
+1	10	533.873000	ms	total	Permute	YkLua	awfy	1000	default					8
+2	1	543.109000	ms	total	Permute	YkLua	awfy	1000	default					8
+2	2	531.218000	ms	total	Permute	YkLua	awfy	1000	default					8
+2	3	527.602000	ms	total	Permute	YkLua	awfy	1000	default					8
+2	4	531.591000	ms	total	Permute	YkLua	awfy	1000	default					8
+2	5	530.021000	ms	total	Permute	YkLua	awfy	1000	default					8
+2	6	524.799000	ms	total	Permute	YkLua	awfy	1000	default					8
+2	7	529.646000	ms	total	Permute	YkLua	awfy	1000	default					8
+2	8	528.664000	ms	total	Permute	YkLua	awfy	1000	default					8
+2	9	528.268000	ms	total	Permute	YkLua	awfy	1000	default					8
+2	10	528.418000	ms	total	Permute	YkLua	awfy	1000	default					8
+3	1	549.375000	ms	total	Permute	YkLua	awfy	1000	default					8
+3	2	534.472000	ms	total	Permute	YkLua	awfy	1000	default					8
+3	3	534.234000	ms	total	Permute	YkLua	awfy	1000	default					8
+3	4	533.781000	ms	total	Permute	YkLua	awfy	1000	default					8
+3	5	534.778000	ms	total	Permute	YkLua	awfy	1000	default					8
+3	6	532.929000	ms	total	Permute	YkLua	awfy	1000	default					8
+3	7	531.076000	ms	total	Permute	YkLua	awfy	1000	default					8
+3	8	533.593000	ms	total	Permute	YkLua	awfy	1000	default					8
+3	9	532.694000	ms	total	Permute	YkLua	awfy	1000	default					8
+3	10	534.196000	ms	total	Permute	YkLua	awfy	1000	default					8
+4	1	548.962000	ms	total	Permute	YkLua	awfy	1000	default					8
+4	2	537.429000	ms	total	Permute	YkLua	awfy	1000	default					8
+4	3	537.023000	ms	total	Permute	YkLua	awfy	1000	default					8
+4	4	538.110000	ms	total	Permute	YkLua	awfy	1000	default					8
+4	5	540.458000	ms	total	Permute	YkLua	awfy	1000	default					8
+4	6	534.060000	ms	total	Permute	YkLua	awfy	1000	default					8
+4	7	539.416000	ms	total	Permute	YkLua	awfy	1000	default					8
+4	8	538.160000	ms	total	Permute	YkLua	awfy	1000	default					8
+4	9	538.049000	ms	total	Permute	YkLua	awfy	1000	default					8
+4	10	536.647000	ms	total	Permute	YkLua	awfy	1000	default					8
+5	1	515.599000	ms	total	Permute	YkLua	awfy	1000	default					8
+5	2	501.421000	ms	total	Permute	YkLua	awfy	1000	default					8
+5	3	502.930000	ms	total	Permute	YkLua	awfy	1000	default					8
+5	4	501.655000	ms	total	Permute	YkLua	awfy	1000	default					8
+5	5	502.023000	ms	total	Permute	YkLua	awfy	1000	default					8
+5	6	502.437000	ms	total	Permute	YkLua	awfy	1000	default					8
+5	7	501.147000	ms	total	Permute	YkLua	awfy	1000	default					8
+5	8	501.090000	ms	total	Permute	YkLua	awfy	1000	default					8
+5	9	500.109000	ms	total	Permute	YkLua	awfy	1000	default					8
+5	10	501.781000	ms	total	Permute	YkLua	awfy	1000	default					8
+# benchmark: 9={"name":"BigLoop","command":"BigLoop","runDetails":{"invocations":5,"iterations":10,"minIterationTime":200,"maxInvocationTime":600,"execute_exclusively":true,"retries_after_failure":0,"env":{"LUA_PATH":"?.lua;../../awfy/Lua/?.lua"}},"suite":{"name":"yk","command":" ../../awfy/Lua/harness.lua %(benchmark)s %(iterations)s ","executor":{"name":"Lua","executable":"lua","action":"benchmark","runDetails":{"invocations":1,"iterations":1,"minIterationTime":50,"maxInvocationTime":-1,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"variables":{"input_sizes":[""],"cores":[1],"variable_values":[""],"tags":[null]},"path":"/home/ykbench/yk-benchmarks/runs/20261210_030202/lua/src"},"location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/yk/Lua"},"variables":{"input_sizes":[""],"cores":["default"],"variable_values":[""],"tags":[null]},"extra_args":1000000000}
+# run_id: 9={"cmdline":"/home/ykbench/yk-benchmarks/runs/20261210_030202/lua/src/lua  ../../awfy/Lua/harness.lua BigLoop 10  1000000000","location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/yk/Lua","cores":"default","extraArgs":"1000000000","benchmark_id":9}
+1	1	4391.522000	ms	total	BigLoop	Lua	yk	1000000000	default					9
+1	2	4384.445000	ms	total	BigLoop	Lua	yk	1000000000	default					9
+1	3	4387.964000	ms	total	BigLoop	Lua	yk	1000000000	default					9
+1	4	4390.266000	ms	total	BigLoop	Lua	yk	1000000000	default					9
+1	5	4389.563000	ms	total	BigLoop	Lua	yk	1000000000	default					9
+1	6	4388.140000	ms	total	BigLoop	Lua	yk	1000000000	default					9
+1	7	4395.279000	ms	total	BigLoop	Lua	yk	1000000000	default					9
+1	8	4392.607000	ms	total	BigLoop	Lua	yk	1000000000	default					9
+1	9	4370.309000	ms	total	BigLoop	Lua	yk	1000000000	default					9
+1	10	4354.890000	ms	total	BigLoop	Lua	yk	1000000000	default					9
+2	1	4379.674000	ms	total	BigLoop	Lua	yk	1000000000	default					9
+2	2	4375.783000	ms	total	BigLoop	Lua	yk	1000000000	default					9
+2	3	4384.215000	ms	total	BigLoop	Lua	yk	1000000000	default					9
+2	4	4375.454000	ms	total	BigLoop	Lua	yk	1000000000	default					9
+2	5	4364.787000	ms	total	BigLoop	Lua	yk	1000000000	default					9
+2	6	4367.489000	ms	total	BigLoop	Lua	yk	1000000000	default					9
+2	7	4371.322000	ms	total	BigLoop	Lua	yk	1000000000	default					9
+2	8	4367.155000	ms	total	BigLoop	Lua	yk	1000000000	default					9
+2	9	4371.160000	ms	total	BigLoop	Lua	yk	1000000000	default					9
+2	10	4365.133000	ms	total	BigLoop	Lua	yk	1000000000	default					9
+3	1	4377.311000	ms	total	BigLoop	Lua	yk	1000000000	default					9
+3	2	4382.146000	ms	total	BigLoop	Lua	yk	1000000000	default					9
+3	3	4379.632000	ms	total	BigLoop	Lua	yk	1000000000	default					9
+3	4	4380.855000	ms	total	BigLoop	Lua	yk	1000000000	default					9
+3	5	4392.923000	ms	total	BigLoop	Lua	yk	1000000000	default					9
+3	6	4382.573000	ms	total	BigLoop	Lua	yk	1000000000	default					9
+3	7	4370.514000	ms	total	BigLoop	Lua	yk	1000000000	default					9
+3	8	4375.982000	ms	total	BigLoop	Lua	yk	1000000000	default					9
+3	9	4384.999000	ms	total	BigLoop	Lua	yk	1000000000	default					9
+3	10	4373.664000	ms	total	BigLoop	Lua	yk	1000000000	default					9
+4	1	4353.378000	ms	total	BigLoop	Lua	yk	1000000000	default					9
+4	2	4362.798000	ms	total	BigLoop	Lua	yk	1000000000	default					9
+4	3	4360.194000	ms	total	BigLoop	Lua	yk	1000000000	default					9
+4	4	4356.650000	ms	total	BigLoop	Lua	yk	1000000000	default					9
+4	5	4367.420000	ms	total	BigLoop	Lua	yk	1000000000	default					9
+4	6	4367.120000	ms	total	BigLoop	Lua	yk	1000000000	default					9
+4	7	4365.795000	ms	total	BigLoop	Lua	yk	1000000000	default					9
+4	8	4368.195000	ms	total	BigLoop	Lua	yk	1000000000	default					9
+4	9	4356.042000	ms	total	BigLoop	Lua	yk	1000000000	default					9
+4	10	4370.640000	ms	total	BigLoop	Lua	yk	1000000000	default					9
+5	1	4363.410000	ms	total	BigLoop	Lua	yk	1000000000	default					9
+5	2	4363.658000	ms	total	BigLoop	Lua	yk	1000000000	default					9
+5	3	4364.384000	ms	total	BigLoop	Lua	yk	1000000000	default					9
+5	4	4357.848000	ms	total	BigLoop	Lua	yk	1000000000	default					9
+5	5	4361.036000	ms	total	BigLoop	Lua	yk	1000000000	default					9
+5	6	4356.210000	ms	total	BigLoop	Lua	yk	1000000000	default					9
+5	7	4364.058000	ms	total	BigLoop	Lua	yk	1000000000	default					9
+5	8	4362.349000	ms	total	BigLoop	Lua	yk	1000000000	default					9
+5	9	4359.792000	ms	total	BigLoop	Lua	yk	1000000000	default					9
+5	10	4360.088000	ms	total	BigLoop	Lua	yk	1000000000	default					9
+# benchmark: 10={"name":"Json","command":"Json","runDetails":{"invocations":5,"iterations":10,"minIterationTime":200,"maxInvocationTime":600,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"suite":{"name":"awfy","command":" harness.lua %(benchmark)s %(iterations)s ","executor":{"name":"YkLua","executable":"yklua","action":"benchmark","runDetails":{"invocations":1,"iterations":1,"minIterationTime":50,"maxInvocationTime":-1,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"variables":{"input_sizes":[""],"cores":[1],"variable_values":[""],"tags":[null]},"path":"/home/ykbench/yk-benchmarks/runs/20261210_030202/yklua/src"},"location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/awfy/Lua"},"variables":{"input_sizes":[""],"cores":["default"],"variable_values":[""],"tags":[null]},"extra_args":100}
+# run_id: 10={"cmdline":"/home/ykbench/yk-benchmarks/runs/20261210_030202/yklua/src/yklua  harness.lua Json 10  100","location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/awfy/Lua","cores":"default","extraArgs":"100","benchmark_id":10}
+1	1	709.648000	ms	total	Json	YkLua	awfy	100	default					10
+1	2	655.900000	ms	total	Json	YkLua	awfy	100	default					10
+1	3	645.074000	ms	total	Json	YkLua	awfy	100	default					10
+1	4	648.029000	ms	total	Json	YkLua	awfy	100	default					10
+1	5	642.393000	ms	total	Json	YkLua	awfy	100	default					10
+1	6	645.198000	ms	total	Json	YkLua	awfy	100	default					10
+1	7	646.577000	ms	total	Json	YkLua	awfy	100	default					10
+1	8	644.744000	ms	total	Json	YkLua	awfy	100	default					10
+1	9	640.044000	ms	total	Json	YkLua	awfy	100	default					10
+1	10	642.700000	ms	total	Json	YkLua	awfy	100	default					10
+2	1	696.473000	ms	total	Json	YkLua	awfy	100	default					10
+2	2	657.563000	ms	total	Json	YkLua	awfy	100	default					10
+2	3	655.435000	ms	total	Json	YkLua	awfy	100	default					10
+2	4	655.835000	ms	total	Json	YkLua	awfy	100	default					10
+2	5	655.106000	ms	total	Json	YkLua	awfy	100	default					10
+2	6	661.030000	ms	total	Json	YkLua	awfy	100	default					10
+2	7	647.279000	ms	total	Json	YkLua	awfy	100	default					10
+2	8	654.706000	ms	total	Json	YkLua	awfy	100	default					10
+2	9	650.920000	ms	total	Json	YkLua	awfy	100	default					10
+2	10	651.968000	ms	total	Json	YkLua	awfy	100	default					10
+3	1	714.853000	ms	total	Json	YkLua	awfy	100	default					10
+3	2	675.199000	ms	total	Json	YkLua	awfy	100	default					10
+3	3	667.547000	ms	total	Json	YkLua	awfy	100	default					10
+3	4	665.213000	ms	total	Json	YkLua	awfy	100	default					10
+3	5	663.160000	ms	total	Json	YkLua	awfy	100	default					10
+3	6	668.112000	ms	total	Json	YkLua	awfy	100	default					10
+3	7	666.092000	ms	total	Json	YkLua	awfy	100	default					10
+3	8	668.244000	ms	total	Json	YkLua	awfy	100	default					10
+3	9	666.912000	ms	total	Json	YkLua	awfy	100	default					10
+3	10	671.023000	ms	total	Json	YkLua	awfy	100	default					10
+4	1	693.420000	ms	total	Json	YkLua	awfy	100	default					10
+4	2	664.238000	ms	total	Json	YkLua	awfy	100	default					10
+4	3	649.104000	ms	total	Json	YkLua	awfy	100	default					10
+4	4	647.440000	ms	total	Json	YkLua	awfy	100	default					10
+4	5	644.123000	ms	total	Json	YkLua	awfy	100	default					10
+4	6	646.289000	ms	total	Json	YkLua	awfy	100	default					10
+4	7	648.853000	ms	total	Json	YkLua	awfy	100	default					10
+4	8	646.010000	ms	total	Json	YkLua	awfy	100	default					10
+4	9	646.053000	ms	total	Json	YkLua	awfy	100	default					10
+4	10	655.950000	ms	total	Json	YkLua	awfy	100	default					10
+5	1	692.218000	ms	total	Json	YkLua	awfy	100	default					10
+5	2	656.367000	ms	total	Json	YkLua	awfy	100	default					10
+5	3	649.101000	ms	total	Json	YkLua	awfy	100	default					10
+5	4	648.361000	ms	total	Json	YkLua	awfy	100	default					10
+5	5	648.568000	ms	total	Json	YkLua	awfy	100	default					10
+5	6	648.581000	ms	total	Json	YkLua	awfy	100	default					10
+5	7	645.662000	ms	total	Json	YkLua	awfy	100	default					10
+5	8	647.902000	ms	total	Json	YkLua	awfy	100	default					10
+5	9	646.920000	ms	total	Json	YkLua	awfy	100	default					10
+5	10	648.452000	ms	total	Json	YkLua	awfy	100	default					10
+# benchmark: 11={"name":"Queens","command":"Queens","runDetails":{"invocations":5,"iterations":10,"minIterationTime":200,"maxInvocationTime":600,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"suite":{"name":"awfy","command":" harness.lua %(benchmark)s %(iterations)s ","executor":{"name":"YkLua","executable":"yklua","action":"benchmark","runDetails":{"invocations":1,"iterations":1,"minIterationTime":50,"maxInvocationTime":-1,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"variables":{"input_sizes":[""],"cores":[1],"variable_values":[""],"tags":[null]},"path":"/home/ykbench/yk-benchmarks/runs/20261210_030202/yklua/src"},"location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/awfy/Lua"},"variables":{"input_sizes":[""],"cores":["default"],"variable_values":[""],"tags":[null]},"extra_args":1000}
+# run_id: 11={"cmdline":"/home/ykbench/yk-benchmarks/runs/20261210_030202/yklua/src/yklua  harness.lua Queens 10  1000","location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/awfy/Lua","cores":"default","extraArgs":"1000","benchmark_id":11}
+1	1	315.631000	ms	total	Queens	YkLua	awfy	1000	default					11
+1	2	303.793000	ms	total	Queens	YkLua	awfy	1000	default					11
+1	3	303.762000	ms	total	Queens	YkLua	awfy	1000	default					11
+1	4	303.398000	ms	total	Queens	YkLua	awfy	1000	default					11
+1	5	305.474000	ms	total	Queens	YkLua	awfy	1000	default					11
+1	6	304.249000	ms	total	Queens	YkLua	awfy	1000	default					11
+1	7	304.822000	ms	total	Queens	YkLua	awfy	1000	default					11
+1	8	304.265000	ms	total	Queens	YkLua	awfy	1000	default					11
+1	9	303.626000	ms	total	Queens	YkLua	awfy	1000	default					11
+1	10	303.340000	ms	total	Queens	YkLua	awfy	1000	default					11
+2	1	306.819000	ms	total	Queens	YkLua	awfy	1000	default					11
+2	2	298.916000	ms	total	Queens	YkLua	awfy	1000	default					11
+2	3	295.625000	ms	total	Queens	YkLua	awfy	1000	default					11
+2	4	293.900000	ms	total	Queens	YkLua	awfy	1000	default					11
+2	5	295.422000	ms	total	Queens	YkLua	awfy	1000	default					11
+2	6	295.624000	ms	total	Queens	YkLua	awfy	1000	default					11
+2	7	298.207000	ms	total	Queens	YkLua	awfy	1000	default					11
+2	8	296.728000	ms	total	Queens	YkLua	awfy	1000	default					11
+2	9	296.644000	ms	total	Queens	YkLua	awfy	1000	default					11
+2	10	294.302000	ms	total	Queens	YkLua	awfy	1000	default					11
+3	1	316.659000	ms	total	Queens	YkLua	awfy	1000	default					11
+3	2	307.921000	ms	total	Queens	YkLua	awfy	1000	default					11
+3	3	307.915000	ms	total	Queens	YkLua	awfy	1000	default					11
+3	4	307.190000	ms	total	Queens	YkLua	awfy	1000	default					11
+3	5	307.429000	ms	total	Queens	YkLua	awfy	1000	default					11
+3	6	306.390000	ms	total	Queens	YkLua	awfy	1000	default					11
+3	7	307.782000	ms	total	Queens	YkLua	awfy	1000	default					11
+3	8	306.781000	ms	total	Queens	YkLua	awfy	1000	default					11
+3	9	307.116000	ms	total	Queens	YkLua	awfy	1000	default					11
+3	10	307.039000	ms	total	Queens	YkLua	awfy	1000	default					11
+4	1	310.895000	ms	total	Queens	YkLua	awfy	1000	default					11
+4	2	298.900000	ms	total	Queens	YkLua	awfy	1000	default					11
+4	3	300.036000	ms	total	Queens	YkLua	awfy	1000	default					11
+4	4	300.918000	ms	total	Queens	YkLua	awfy	1000	default					11
+4	5	298.074000	ms	total	Queens	YkLua	awfy	1000	default					11
+4	6	298.861000	ms	total	Queens	YkLua	awfy	1000	default					11
+4	7	298.933000	ms	total	Queens	YkLua	awfy	1000	default					11
+4	8	298.407000	ms	total	Queens	YkLua	awfy	1000	default					11
+4	9	299.669000	ms	total	Queens	YkLua	awfy	1000	default					11
+4	10	298.038000	ms	total	Queens	YkLua	awfy	1000	default					11
+5	1	326.778000	ms	total	Queens	YkLua	awfy	1000	default					11
+5	2	319.252000	ms	total	Queens	YkLua	awfy	1000	default					11
+5	3	318.482000	ms	total	Queens	YkLua	awfy	1000	default					11
+5	4	317.528000	ms	total	Queens	YkLua	awfy	1000	default					11
+5	5	318.202000	ms	total	Queens	YkLua	awfy	1000	default					11
+5	6	320.460000	ms	total	Queens	YkLua	awfy	1000	default					11
+5	7	316.978000	ms	total	Queens	YkLua	awfy	1000	default					11
+5	8	319.857000	ms	total	Queens	YkLua	awfy	1000	default					11
+5	9	317.780000	ms	total	Queens	YkLua	awfy	1000	default					11
+5	10	317.543000	ms	total	Queens	YkLua	awfy	1000	default					11
+# benchmark: 12={"name":"Storage","command":"Storage","runDetails":{"invocations":5,"iterations":10,"minIterationTime":200,"maxInvocationTime":600,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"suite":{"name":"awfy","command":" harness.lua %(benchmark)s %(iterations)s ","executor":{"name":"YkLua","executable":"yklua","action":"benchmark","runDetails":{"invocations":1,"iterations":1,"minIterationTime":50,"maxInvocationTime":-1,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"variables":{"input_sizes":[""],"cores":[1],"variable_values":[""],"tags":[null]},"path":"/home/ykbench/yk-benchmarks/runs/20261210_030202/yklua/src"},"location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/awfy/Lua"},"variables":{"input_sizes":[""],"cores":["default"],"variable_values":[""],"tags":[null]},"extra_args":1000}
+# run_id: 12={"cmdline":"/home/ykbench/yk-benchmarks/runs/20261210_030202/yklua/src/yklua  harness.lua Storage 10  1000","location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/awfy/Lua","cores":"default","extraArgs":"1000","benchmark_id":12}
+1	1	1621.089000	ms	total	Storage	YkLua	awfy	1000	default					12
+1	2	1656.128000	ms	total	Storage	YkLua	awfy	1000	default					12
+1	3	1700.463000	ms	total	Storage	YkLua	awfy	1000	default					12
+1	4	1700.844000	ms	total	Storage	YkLua	awfy	1000	default					12
+1	5	1700.638000	ms	total	Storage	YkLua	awfy	1000	default					12
+1	6	1699.550000	ms	total	Storage	YkLua	awfy	1000	default					12
+1	7	1702.879000	ms	total	Storage	YkLua	awfy	1000	default					12
+1	8	1702.985000	ms	total	Storage	YkLua	awfy	1000	default					12
+1	9	1699.443000	ms	total	Storage	YkLua	awfy	1000	default					12
+1	10	1697.793000	ms	total	Storage	YkLua	awfy	1000	default					12
+2	1	1610.116000	ms	total	Storage	YkLua	awfy	1000	default					12
+2	2	1648.813000	ms	total	Storage	YkLua	awfy	1000	default					12
+2	3	1671.999000	ms	total	Storage	YkLua	awfy	1000	default					12
+2	4	1683.937000	ms	total	Storage	YkLua	awfy	1000	default					12
+2	5	1686.273000	ms	total	Storage	YkLua	awfy	1000	default					12
+2	6	1686.191000	ms	total	Storage	YkLua	awfy	1000	default					12
+2	7	1685.202000	ms	total	Storage	YkLua	awfy	1000	default					12
+2	8	1685.141000	ms	total	Storage	YkLua	awfy	1000	default					12
+2	9	1690.643000	ms	total	Storage	YkLua	awfy	1000	default					12
+2	10	1686.125000	ms	total	Storage	YkLua	awfy	1000	default					12
+3	1	1616.375000	ms	total	Storage	YkLua	awfy	1000	default					12
+3	2	1653.297000	ms	total	Storage	YkLua	awfy	1000	default					12
+3	3	1686.285000	ms	total	Storage	YkLua	awfy	1000	default					12
+3	4	1690.098000	ms	total	Storage	YkLua	awfy	1000	default					12
+3	5	1696.263000	ms	total	Storage	YkLua	awfy	1000	default					12
+3	6	1692.119000	ms	total	Storage	YkLua	awfy	1000	default					12
+3	7	1694.481000	ms	total	Storage	YkLua	awfy	1000	default					12
+3	8	1692.628000	ms	total	Storage	YkLua	awfy	1000	default					12
+3	9	1691.879000	ms	total	Storage	YkLua	awfy	1000	default					12
+3	10	1689.081000	ms	total	Storage	YkLua	awfy	1000	default					12
+4	1	1634.623000	ms	total	Storage	YkLua	awfy	1000	default					12
+4	2	1665.831000	ms	total	Storage	YkLua	awfy	1000	default					12
+4	3	1697.099000	ms	total	Storage	YkLua	awfy	1000	default					12
+4	4	1701.770000	ms	total	Storage	YkLua	awfy	1000	default					12
+4	5	1702.573000	ms	total	Storage	YkLua	awfy	1000	default					12
+4	6	1698.712000	ms	total	Storage	YkLua	awfy	1000	default					12
+4	7	1702.930000	ms	total	Storage	YkLua	awfy	1000	default					12
+4	8	1701.263000	ms	total	Storage	YkLua	awfy	1000	default					12
+4	9	1701.285000	ms	total	Storage	YkLua	awfy	1000	default					12
+4	10	1700.460000	ms	total	Storage	YkLua	awfy	1000	default					12
+5	1	1644.688000	ms	total	Storage	YkLua	awfy	1000	default					12
+5	2	1675.297000	ms	total	Storage	YkLua	awfy	1000	default					12
+5	3	1703.507000	ms	total	Storage	YkLua	awfy	1000	default					12
+5	4	1708.888000	ms	total	Storage	YkLua	awfy	1000	default					12
+5	5	1714.734000	ms	total	Storage	YkLua	awfy	1000	default					12
+5	6	1705.828000	ms	total	Storage	YkLua	awfy	1000	default					12
+5	7	1710.534000	ms	total	Storage	YkLua	awfy	1000	default					12
+5	8	1714.313000	ms	total	Storage	YkLua	awfy	1000	default					12
+5	9	1713.065000	ms	total	Storage	YkLua	awfy	1000	default					12
+5	10	1706.559000	ms	total	Storage	YkLua	awfy	1000	default					12
+# benchmark: 13={"name":"DeltaBlue","command":"DeltaBlue","runDetails":{"invocations":5,"iterations":10,"minIterationTime":200,"maxInvocationTime":600,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"suite":{"name":"awfy","command":" harness.lua %(benchmark)s %(iterations)s ","executor":{"name":"Lua","executable":"lua","action":"benchmark","runDetails":{"invocations":1,"iterations":1,"minIterationTime":50,"maxInvocationTime":-1,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"variables":{"input_sizes":[""],"cores":[1],"variable_values":[""],"tags":[null]},"path":"/home/ykbench/yk-benchmarks/runs/20261210_030202/lua/src"},"location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/awfy/Lua"},"variables":{"input_sizes":[""],"cores":["default"],"variable_values":[""],"tags":[null]},"extra_args":12000}
+# run_id: 13={"cmdline":"/home/ykbench/yk-benchmarks/runs/20261210_030202/lua/src/lua  harness.lua DeltaBlue 10  12000","location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/awfy/Lua","cores":"default","extraArgs":"12000","benchmark_id":13}
+1	1	758.091000	ms	total	DeltaBlue	Lua	awfy	12000	default					13
+1	2	816.934000	ms	total	DeltaBlue	Lua	awfy	12000	default					13
+1	3	794.447000	ms	total	DeltaBlue	Lua	awfy	12000	default					13
+1	4	797.148000	ms	total	DeltaBlue	Lua	awfy	12000	default					13
+1	5	801.451000	ms	total	DeltaBlue	Lua	awfy	12000	default					13
+1	6	838.122000	ms	total	DeltaBlue	Lua	awfy	12000	default					13
+1	7	777.204000	ms	total	DeltaBlue	Lua	awfy	12000	default					13
+1	8	749.266000	ms	total	DeltaBlue	Lua	awfy	12000	default					13
+1	9	785.047000	ms	total	DeltaBlue	Lua	awfy	12000	default					13
+1	10	855.573000	ms	total	DeltaBlue	Lua	awfy	12000	default					13
+2	1	763.004000	ms	total	DeltaBlue	Lua	awfy	12000	default					13
+2	2	805.353000	ms	total	DeltaBlue	Lua	awfy	12000	default					13
+2	3	791.376000	ms	total	DeltaBlue	Lua	awfy	12000	default					13
+2	4	801.373000	ms	total	DeltaBlue	Lua	awfy	12000	default					13
+2	5	805.091000	ms	total	DeltaBlue	Lua	awfy	12000	default					13
+2	6	827.055000	ms	total	DeltaBlue	Lua	awfy	12000	default					13
+2	7	763.340000	ms	total	DeltaBlue	Lua	awfy	12000	default					13
+2	8	737.144000	ms	total	DeltaBlue	Lua	awfy	12000	default					13
+2	9	748.069000	ms	total	DeltaBlue	Lua	awfy	12000	default					13
+2	10	831.451000	ms	total	DeltaBlue	Lua	awfy	12000	default					13
+3	1	766.677000	ms	total	DeltaBlue	Lua	awfy	12000	default					13
+3	2	827.308000	ms	total	DeltaBlue	Lua	awfy	12000	default					13
+3	3	814.277000	ms	total	DeltaBlue	Lua	awfy	12000	default					13
+3	4	809.145000	ms	total	DeltaBlue	Lua	awfy	12000	default					13
+3	5	813.064000	ms	total	DeltaBlue	Lua	awfy	12000	default					13
+3	6	869.252000	ms	total	DeltaBlue	Lua	awfy	12000	default					13
+3	7	861.854000	ms	total	DeltaBlue	Lua	awfy	12000	default					13
+3	8	758.968000	ms	total	DeltaBlue	Lua	awfy	12000	default					13
+3	9	773.928000	ms	total	DeltaBlue	Lua	awfy	12000	default					13
+3	10	860.328000	ms	total	DeltaBlue	Lua	awfy	12000	default					13
+4	1	763.854000	ms	total	DeltaBlue	Lua	awfy	12000	default					13
+4	2	818.228000	ms	total	DeltaBlue	Lua	awfy	12000	default					13
+4	3	802.280000	ms	total	DeltaBlue	Lua	awfy	12000	default					13
+4	4	807.463000	ms	total	DeltaBlue	Lua	awfy	12000	default					13
+4	5	811.804000	ms	total	DeltaBlue	Lua	awfy	12000	default					13
+4	6	852.497000	ms	total	DeltaBlue	Lua	awfy	12000	default					13
+4	7	783.761000	ms	total	DeltaBlue	Lua	awfy	12000	default					13
+4	8	751.426000	ms	total	DeltaBlue	Lua	awfy	12000	default					13
+4	9	773.663000	ms	total	DeltaBlue	Lua	awfy	12000	default					13
+4	10	854.096000	ms	total	DeltaBlue	Lua	awfy	12000	default					13
+5	1	750.182000	ms	total	DeltaBlue	Lua	awfy	12000	default					13
+5	2	800.885000	ms	total	DeltaBlue	Lua	awfy	12000	default					13
+5	3	787.997000	ms	total	DeltaBlue	Lua	awfy	12000	default					13
+5	4	782.777000	ms	total	DeltaBlue	Lua	awfy	12000	default					13
+5	5	794.575000	ms	total	DeltaBlue	Lua	awfy	12000	default					13
+5	6	838.505000	ms	total	DeltaBlue	Lua	awfy	12000	default					13
+5	7	770.759000	ms	total	DeltaBlue	Lua	awfy	12000	default					13
+5	8	742.779000	ms	total	DeltaBlue	Lua	awfy	12000	default					13
+5	9	774.284000	ms	total	DeltaBlue	Lua	awfy	12000	default					13
+5	10	855.187000	ms	total	DeltaBlue	Lua	awfy	12000	default					13
+# benchmark: 14={"name":"Mandelbrot","command":"Mandelbrot","runDetails":{"invocations":5,"iterations":10,"minIterationTime":200,"maxInvocationTime":600,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"suite":{"name":"awfy","command":" harness.lua %(benchmark)s %(iterations)s ","executor":{"name":"YkLua","executable":"yklua","action":"benchmark","runDetails":{"invocations":1,"iterations":1,"minIterationTime":50,"maxInvocationTime":-1,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"variables":{"input_sizes":[""],"cores":[1],"variable_values":[""],"tags":[null]},"path":"/home/ykbench/yk-benchmarks/runs/20261210_030202/yklua/src"},"location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/awfy/Lua"},"variables":{"input_sizes":[""],"cores":["default"],"variable_values":[""],"tags":[null]},"extra_args":500}
+# run_id: 14={"cmdline":"/home/ykbench/yk-benchmarks/runs/20261210_030202/yklua/src/yklua  harness.lua Mandelbrot 10  500","location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/awfy/Lua","cores":"default","extraArgs":"500","benchmark_id":14}
+1	1	68.134000	ms	total	Mandelbrot	YkLua	awfy	500	default					14
+1	2	62.327000	ms	total	Mandelbrot	YkLua	awfy	500	default					14
+1	3	62.575000	ms	total	Mandelbrot	YkLua	awfy	500	default					14
+1	4	62.811000	ms	total	Mandelbrot	YkLua	awfy	500	default					14
+1	5	62.774000	ms	total	Mandelbrot	YkLua	awfy	500	default					14
+1	6	62.598000	ms	total	Mandelbrot	YkLua	awfy	500	default					14
+1	7	62.813000	ms	total	Mandelbrot	YkLua	awfy	500	default					14
+1	8	62.477000	ms	total	Mandelbrot	YkLua	awfy	500	default					14
+1	9	62.817000	ms	total	Mandelbrot	YkLua	awfy	500	default					14
+1	10	62.666000	ms	total	Mandelbrot	YkLua	awfy	500	default					14
+2	1	68.830000	ms	total	Mandelbrot	YkLua	awfy	500	default					14
+2	2	62.628000	ms	total	Mandelbrot	YkLua	awfy	500	default					14
+2	3	63.250000	ms	total	Mandelbrot	YkLua	awfy	500	default					14
+2	4	62.612000	ms	total	Mandelbrot	YkLua	awfy	500	default					14
+2	5	63.246000	ms	total	Mandelbrot	YkLua	awfy	500	default					14
+2	6	62.936000	ms	total	Mandelbrot	YkLua	awfy	500	default					14
+2	7	62.453000	ms	total	Mandelbrot	YkLua	awfy	500	default					14
+2	8	62.668000	ms	total	Mandelbrot	YkLua	awfy	500	default					14
+2	9	62.825000	ms	total	Mandelbrot	YkLua	awfy	500	default					14
+2	10	62.835000	ms	total	Mandelbrot	YkLua	awfy	500	default					14
+3	1	68.450000	ms	total	Mandelbrot	YkLua	awfy	500	default					14
+3	2	62.766000	ms	total	Mandelbrot	YkLua	awfy	500	default					14
+3	3	62.473000	ms	total	Mandelbrot	YkLua	awfy	500	default					14
+3	4	62.935000	ms	total	Mandelbrot	YkLua	awfy	500	default					14
+3	5	62.687000	ms	total	Mandelbrot	YkLua	awfy	500	default					14
+3	6	62.231000	ms	total	Mandelbrot	YkLua	awfy	500	default					14
+3	7	63.004000	ms	total	Mandelbrot	YkLua	awfy	500	default					14
+3	8	62.422000	ms	total	Mandelbrot	YkLua	awfy	500	default					14
+3	9	62.660000	ms	total	Mandelbrot	YkLua	awfy	500	default					14
+3	10	62.397000	ms	total	Mandelbrot	YkLua	awfy	500	default					14
+4	1	68.617000	ms	total	Mandelbrot	YkLua	awfy	500	default					14
+4	2	62.612000	ms	total	Mandelbrot	YkLua	awfy	500	default					14
+4	3	62.264000	ms	total	Mandelbrot	YkLua	awfy	500	default					14
+4	4	62.261000	ms	total	Mandelbrot	YkLua	awfy	500	default					14
+4	5	62.041000	ms	total	Mandelbrot	YkLua	awfy	500	default					14
+4	6	62.477000	ms	total	Mandelbrot	YkLua	awfy	500	default					14
+4	7	62.389000	ms	total	Mandelbrot	YkLua	awfy	500	default					14
+4	8	62.655000	ms	total	Mandelbrot	YkLua	awfy	500	default					14
+4	9	62.642000	ms	total	Mandelbrot	YkLua	awfy	500	default					14
+4	10	62.545000	ms	total	Mandelbrot	YkLua	awfy	500	default					14
+5	1	68.823000	ms	total	Mandelbrot	YkLua	awfy	500	default					14
+5	2	62.543000	ms	total	Mandelbrot	YkLua	awfy	500	default					14
+5	3	62.496000	ms	total	Mandelbrot	YkLua	awfy	500	default					14
+5	4	63.380000	ms	total	Mandelbrot	YkLua	awfy	500	default					14
+5	5	62.616000	ms	total	Mandelbrot	YkLua	awfy	500	default					14
+5	6	62.955000	ms	total	Mandelbrot	YkLua	awfy	500	default					14
+5	7	63.163000	ms	total	Mandelbrot	YkLua	awfy	500	default					14
+5	8	63.131000	ms	total	Mandelbrot	YkLua	awfy	500	default					14
+5	9	63.242000	ms	total	Mandelbrot	YkLua	awfy	500	default					14
+5	10	63.209000	ms	total	Mandelbrot	YkLua	awfy	500	default					14
+# benchmark: 15={"name":"Mandelbrot","command":"Mandelbrot","runDetails":{"invocations":5,"iterations":10,"minIterationTime":200,"maxInvocationTime":600,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"suite":{"name":"awfy","command":" harness.lua %(benchmark)s %(iterations)s ","executor":{"name":"Lua","executable":"lua","action":"benchmark","runDetails":{"invocations":1,"iterations":1,"minIterationTime":50,"maxInvocationTime":-1,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"variables":{"input_sizes":[""],"cores":[1],"variable_values":[""],"tags":[null]},"path":"/home/ykbench/yk-benchmarks/runs/20261210_030202/lua/src"},"location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/awfy/Lua"},"variables":{"input_sizes":[""],"cores":["default"],"variable_values":[""],"tags":[null]},"extra_args":500}
+# run_id: 15={"cmdline":"/home/ykbench/yk-benchmarks/runs/20261210_030202/lua/src/lua  harness.lua Mandelbrot 10  500","location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/awfy/Lua","cores":"default","extraArgs":"500","benchmark_id":15}
+1	1	362.866000	ms	total	Mandelbrot	Lua	awfy	500	default					15
+1	2	365.591000	ms	total	Mandelbrot	Lua	awfy	500	default					15
+1	3	373.688000	ms	total	Mandelbrot	Lua	awfy	500	default					15
+1	4	375.003000	ms	total	Mandelbrot	Lua	awfy	500	default					15
+1	5	376.957000	ms	total	Mandelbrot	Lua	awfy	500	default					15
+1	6	380.128000	ms	total	Mandelbrot	Lua	awfy	500	default					15
+1	7	377.723000	ms	total	Mandelbrot	Lua	awfy	500	default					15
+1	8	380.626000	ms	total	Mandelbrot	Lua	awfy	500	default					15
+1	9	389.890000	ms	total	Mandelbrot	Lua	awfy	500	default					15
+1	10	390.768000	ms	total	Mandelbrot	Lua	awfy	500	default					15
+2	1	376.971000	ms	total	Mandelbrot	Lua	awfy	500	default					15
+2	2	380.539000	ms	total	Mandelbrot	Lua	awfy	500	default					15
+2	3	380.329000	ms	total	Mandelbrot	Lua	awfy	500	default					15
+2	4	371.274000	ms	total	Mandelbrot	Lua	awfy	500	default					15
+2	5	373.188000	ms	total	Mandelbrot	Lua	awfy	500	default					15
+2	6	370.175000	ms	total	Mandelbrot	Lua	awfy	500	default					15
+2	7	372.395000	ms	total	Mandelbrot	Lua	awfy	500	default					15
+2	8	375.541000	ms	total	Mandelbrot	Lua	awfy	500	default					15
+2	9	373.112000	ms	total	Mandelbrot	Lua	awfy	500	default					15
+2	10	375.122000	ms	total	Mandelbrot	Lua	awfy	500	default					15
+3	1	376.637000	ms	total	Mandelbrot	Lua	awfy	500	default					15
+3	2	377.637000	ms	total	Mandelbrot	Lua	awfy	500	default					15
+3	3	369.088000	ms	total	Mandelbrot	Lua	awfy	500	default					15
+3	4	385.729000	ms	total	Mandelbrot	Lua	awfy	500	default					15
+3	5	397.832000	ms	total	Mandelbrot	Lua	awfy	500	default					15
+3	6	399.553000	ms	total	Mandelbrot	Lua	awfy	500	default					15
+3	7	397.622000	ms	total	Mandelbrot	Lua	awfy	500	default					15
+3	8	394.623000	ms	total	Mandelbrot	Lua	awfy	500	default					15
+3	9	399.872000	ms	total	Mandelbrot	Lua	awfy	500	default					15
+3	10	390.893000	ms	total	Mandelbrot	Lua	awfy	500	default					15
+4	1	371.483000	ms	total	Mandelbrot	Lua	awfy	500	default					15
+4	2	363.229000	ms	total	Mandelbrot	Lua	awfy	500	default					15
+4	3	367.163000	ms	total	Mandelbrot	Lua	awfy	500	default					15
+4	4	364.514000	ms	total	Mandelbrot	Lua	awfy	500	default					15
+4	5	367.340000	ms	total	Mandelbrot	Lua	awfy	500	default					15
+4	6	369.704000	ms	total	Mandelbrot	Lua	awfy	500	default					15
+4	7	383.669000	ms	total	Mandelbrot	Lua	awfy	500	default					15
+4	8	383.301000	ms	total	Mandelbrot	Lua	awfy	500	default					15
+4	9	390.198000	ms	total	Mandelbrot	Lua	awfy	500	default					15
+4	10	387.895000	ms	total	Mandelbrot	Lua	awfy	500	default					15
+5	1	370.715000	ms	total	Mandelbrot	Lua	awfy	500	default					15
+5	2	373.553000	ms	total	Mandelbrot	Lua	awfy	500	default					15
+5	3	367.283000	ms	total	Mandelbrot	Lua	awfy	500	default					15
+5	4	366.595000	ms	total	Mandelbrot	Lua	awfy	500	default					15
+5	5	359.611000	ms	total	Mandelbrot	Lua	awfy	500	default					15
+5	6	360.994000	ms	total	Mandelbrot	Lua	awfy	500	default					15
+5	7	355.615000	ms	total	Mandelbrot	Lua	awfy	500	default					15
+5	8	355.820000	ms	total	Mandelbrot	Lua	awfy	500	default					15
+5	9	360.413000	ms	total	Mandelbrot	Lua	awfy	500	default					15
+5	10	355.815000	ms	total	Mandelbrot	Lua	awfy	500	default					15
+# benchmark: 16={"name":"List","command":"List","runDetails":{"invocations":5,"iterations":10,"minIterationTime":200,"maxInvocationTime":600,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"suite":{"name":"awfy","command":" harness.lua %(benchmark)s %(iterations)s ","executor":{"name":"Lua","executable":"lua","action":"benchmark","runDetails":{"invocations":1,"iterations":1,"minIterationTime":50,"maxInvocationTime":-1,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"variables":{"input_sizes":[""],"cores":[1],"variable_values":[""],"tags":[null]},"path":"/home/ykbench/yk-benchmarks/runs/20261210_030202/lua/src"},"location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/awfy/Lua"},"variables":{"input_sizes":[""],"cores":["default"],"variable_values":[""],"tags":[null]},"extra_args":1500}
+# run_id: 16={"cmdline":"/home/ykbench/yk-benchmarks/runs/20261210_030202/lua/src/lua  harness.lua List 10  1500","location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/awfy/Lua","cores":"default","extraArgs":"1500","benchmark_id":16}
+1	1	860.426000	ms	total	List	Lua	awfy	1500	default					16
+1	2	854.878000	ms	total	List	Lua	awfy	1500	default					16
+1	3	857.903000	ms	total	List	Lua	awfy	1500	default					16
+1	4	858.455000	ms	total	List	Lua	awfy	1500	default					16
+1	5	859.831000	ms	total	List	Lua	awfy	1500	default					16
+1	6	858.865000	ms	total	List	Lua	awfy	1500	default					16
+1	7	858.685000	ms	total	List	Lua	awfy	1500	default					16
+1	8	858.326000	ms	total	List	Lua	awfy	1500	default					16
+1	9	857.319000	ms	total	List	Lua	awfy	1500	default					16
+1	10	856.498000	ms	total	List	Lua	awfy	1500	default					16
+2	1	791.021000	ms	total	List	Lua	awfy	1500	default					16
+2	2	792.061000	ms	total	List	Lua	awfy	1500	default					16
+2	3	789.693000	ms	total	List	Lua	awfy	1500	default					16
+2	4	789.995000	ms	total	List	Lua	awfy	1500	default					16
+2	5	792.805000	ms	total	List	Lua	awfy	1500	default					16
+2	6	788.998000	ms	total	List	Lua	awfy	1500	default					16
+2	7	792.432000	ms	total	List	Lua	awfy	1500	default					16
+2	8	787.786000	ms	total	List	Lua	awfy	1500	default					16
+2	9	790.917000	ms	total	List	Lua	awfy	1500	default					16
+2	10	790.687000	ms	total	List	Lua	awfy	1500	default					16
+3	1	851.526000	ms	total	List	Lua	awfy	1500	default					16
+3	2	853.851000	ms	total	List	Lua	awfy	1500	default					16
+3	3	851.895000	ms	total	List	Lua	awfy	1500	default					16
+3	4	853.927000	ms	total	List	Lua	awfy	1500	default					16
+3	5	853.324000	ms	total	List	Lua	awfy	1500	default					16
+3	6	855.537000	ms	total	List	Lua	awfy	1500	default					16
+3	7	855.041000	ms	total	List	Lua	awfy	1500	default					16
+3	8	854.467000	ms	total	List	Lua	awfy	1500	default					16
+3	9	856.045000	ms	total	List	Lua	awfy	1500	default					16
+3	10	851.659000	ms	total	List	Lua	awfy	1500	default					16
+4	1	804.954000	ms	total	List	Lua	awfy	1500	default					16
+4	2	804.952000	ms	total	List	Lua	awfy	1500	default					16
+4	3	805.724000	ms	total	List	Lua	awfy	1500	default					16
+4	4	806.247000	ms	total	List	Lua	awfy	1500	default					16
+4	5	808.820000	ms	total	List	Lua	awfy	1500	default					16
+4	6	809.776000	ms	total	List	Lua	awfy	1500	default					16
+4	7	806.846000	ms	total	List	Lua	awfy	1500	default					16
+4	8	804.257000	ms	total	List	Lua	awfy	1500	default					16
+4	9	802.921000	ms	total	List	Lua	awfy	1500	default					16
+4	10	809.386000	ms	total	List	Lua	awfy	1500	default					16
+5	1	856.547000	ms	total	List	Lua	awfy	1500	default					16
+5	2	858.855000	ms	total	List	Lua	awfy	1500	default					16
+5	3	858.279000	ms	total	List	Lua	awfy	1500	default					16
+5	4	854.456000	ms	total	List	Lua	awfy	1500	default					16
+5	5	855.628000	ms	total	List	Lua	awfy	1500	default					16
+5	6	857.369000	ms	total	List	Lua	awfy	1500	default					16
+5	7	857.205000	ms	total	List	Lua	awfy	1500	default					16
+5	8	857.909000	ms	total	List	Lua	awfy	1500	default					16
+5	9	859.335000	ms	total	List	Lua	awfy	1500	default					16
+5	10	856.530000	ms	total	List	Lua	awfy	1500	default					16
+# benchmark: 17={"name":"spectralnorm","command":"spectralnorm","runDetails":{"invocations":5,"iterations":10,"minIterationTime":200,"maxInvocationTime":600,"execute_exclusively":true,"retries_after_failure":0,"env":{"LUA_PATH":"?.lua;../../awfy/Lua/?.lua"}},"suite":{"name":"cbgame","command":" ../../awfy/Lua/harness.lua %(benchmark)s %(iterations)s ","executor":{"name":"YkLua","executable":"yklua","action":"benchmark","runDetails":{"invocations":1,"iterations":1,"minIterationTime":50,"maxInvocationTime":-1,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"variables":{"input_sizes":[""],"cores":[1],"variable_values":[""],"tags":[null]},"path":"/home/ykbench/yk-benchmarks/runs/20261210_030202/yklua/src"},"location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/cbgame/Lua"},"variables":{"input_sizes":[""],"cores":["default"],"variable_values":[""],"tags":[null]},"extra_args":1000}
+# run_id: 17={"cmdline":"/home/ykbench/yk-benchmarks/runs/20261210_030202/yklua/src/yklua  ../../awfy/Lua/harness.lua spectralnorm 10  1000","location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/cbgame/Lua","cores":"default","extraArgs":"1000","benchmark_id":17}
+1	1	622.741000	ms	total	spectralnorm	YkLua	cbgame	1000	default					17
+1	2	620.342000	ms	total	spectralnorm	YkLua	cbgame	1000	default					17
+1	3	616.197000	ms	total	spectralnorm	YkLua	cbgame	1000	default					17
+1	4	619.088000	ms	total	spectralnorm	YkLua	cbgame	1000	default					17
+1	5	616.501000	ms	total	spectralnorm	YkLua	cbgame	1000	default					17
+1	6	615.404000	ms	total	spectralnorm	YkLua	cbgame	1000	default					17
+1	7	615.837000	ms	total	spectralnorm	YkLua	cbgame	1000	default					17
+1	8	614.374000	ms	total	spectralnorm	YkLua	cbgame	1000	default					17
+1	9	615.329000	ms	total	spectralnorm	YkLua	cbgame	1000	default					17
+1	10	615.495000	ms	total	spectralnorm	YkLua	cbgame	1000	default					17
+2	1	622.584000	ms	total	spectralnorm	YkLua	cbgame	1000	default					17
+2	2	616.704000	ms	total	spectralnorm	YkLua	cbgame	1000	default					17
+2	3	615.135000	ms	total	spectralnorm	YkLua	cbgame	1000	default					17
+2	4	613.538000	ms	total	spectralnorm	YkLua	cbgame	1000	default					17
+2	5	615.342000	ms	total	spectralnorm	YkLua	cbgame	1000	default					17
+2	6	614.105000	ms	total	spectralnorm	YkLua	cbgame	1000	default					17
+2	7	614.365000	ms	total	spectralnorm	YkLua	cbgame	1000	default					17
+2	8	616.350000	ms	total	spectralnorm	YkLua	cbgame	1000	default					17
+2	9	617.680000	ms	total	spectralnorm	YkLua	cbgame	1000	default					17
+2	10	614.947000	ms	total	spectralnorm	YkLua	cbgame	1000	default					17
+3	1	623.302000	ms	total	spectralnorm	YkLua	cbgame	1000	default					17
+3	2	615.497000	ms	total	spectralnorm	YkLua	cbgame	1000	default					17
+3	3	617.411000	ms	total	spectralnorm	YkLua	cbgame	1000	default					17
+3	4	617.780000	ms	total	spectralnorm	YkLua	cbgame	1000	default					17
+3	5	618.256000	ms	total	spectralnorm	YkLua	cbgame	1000	default					17
+3	6	615.270000	ms	total	spectralnorm	YkLua	cbgame	1000	default					17
+3	7	616.262000	ms	total	spectralnorm	YkLua	cbgame	1000	default					17
+3	8	616.541000	ms	total	spectralnorm	YkLua	cbgame	1000	default					17
+3	9	617.686000	ms	total	spectralnorm	YkLua	cbgame	1000	default					17
+3	10	616.198000	ms	total	spectralnorm	YkLua	cbgame	1000	default					17
+4	1	619.489000	ms	total	spectralnorm	YkLua	cbgame	1000	default					17
+4	2	613.521000	ms	total	spectralnorm	YkLua	cbgame	1000	default					17
+4	3	609.834000	ms	total	spectralnorm	YkLua	cbgame	1000	default					17
+4	4	611.550000	ms	total	spectralnorm	YkLua	cbgame	1000	default					17
+4	5	609.756000	ms	total	spectralnorm	YkLua	cbgame	1000	default					17
+4	6	613.232000	ms	total	spectralnorm	YkLua	cbgame	1000	default					17
+4	7	612.592000	ms	total	spectralnorm	YkLua	cbgame	1000	default					17
+4	8	613.599000	ms	total	spectralnorm	YkLua	cbgame	1000	default					17
+4	9	612.313000	ms	total	spectralnorm	YkLua	cbgame	1000	default					17
+4	10	611.937000	ms	total	spectralnorm	YkLua	cbgame	1000	default					17
+5	1	623.198000	ms	total	spectralnorm	YkLua	cbgame	1000	default					17
+5	2	615.686000	ms	total	spectralnorm	YkLua	cbgame	1000	default					17
+5	3	616.686000	ms	total	spectralnorm	YkLua	cbgame	1000	default					17
+5	4	613.906000	ms	total	spectralnorm	YkLua	cbgame	1000	default					17
+5	5	615.211000	ms	total	spectralnorm	YkLua	cbgame	1000	default					17
+5	6	616.891000	ms	total	spectralnorm	YkLua	cbgame	1000	default					17
+5	7	615.319000	ms	total	spectralnorm	YkLua	cbgame	1000	default					17
+5	8	617.272000	ms	total	spectralnorm	YkLua	cbgame	1000	default					17
+5	9	617.591000	ms	total	spectralnorm	YkLua	cbgame	1000	default					17
+5	10	616.644000	ms	total	spectralnorm	YkLua	cbgame	1000	default					17
+# benchmark: 18={"name":"CD","command":"CD","runDetails":{"invocations":5,"iterations":10,"minIterationTime":200,"maxInvocationTime":600,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"suite":{"name":"awfy","command":" harness.lua %(benchmark)s %(iterations)s ","executor":{"name":"YkLua","executable":"yklua","action":"benchmark","runDetails":{"invocations":1,"iterations":1,"minIterationTime":50,"maxInvocationTime":-1,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"variables":{"input_sizes":[""],"cores":[1],"variable_values":[""],"tags":[null]},"path":"/home/ykbench/yk-benchmarks/runs/20261210_030202/yklua/src"},"location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/awfy/Lua"},"variables":{"input_sizes":[""],"cores":["default"],"variable_values":[""],"tags":[null]},"extra_args":250}
+# run_id: 18={"cmdline":"/home/ykbench/yk-benchmarks/runs/20261210_030202/yklua/src/yklua  harness.lua CD 10  250","location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/awfy/Lua","cores":"default","extraArgs":"250","benchmark_id":18}
+1	1	2075.531000	ms	total	CD	YkLua	awfy	250	default					18
+1	2	1914.758000	ms	total	CD	YkLua	awfy	250	default					18
+1	3	1882.762000	ms	total	CD	YkLua	awfy	250	default					18
+1	4	1877.242000	ms	total	CD	YkLua	awfy	250	default					18
+1	5	1881.755000	ms	total	CD	YkLua	awfy	250	default					18
+1	6	1833.019000	ms	total	CD	YkLua	awfy	250	default					18
+1	7	1821.368000	ms	total	CD	YkLua	awfy	250	default					18
+1	8	1809.063000	ms	total	CD	YkLua	awfy	250	default					18
+1	9	1808.966000	ms	total	CD	YkLua	awfy	250	default					18
+1	10	1809.112000	ms	total	CD	YkLua	awfy	250	default					18
+2	1	2007.670000	ms	total	CD	YkLua	awfy	250	default					18
+2	2	1816.399000	ms	total	CD	YkLua	awfy	250	default					18
+2	3	1813.347000	ms	total	CD	YkLua	awfy	250	default					18
+2	4	1819.266000	ms	total	CD	YkLua	awfy	250	default					18
+2	5	1817.528000	ms	total	CD	YkLua	awfy	250	default					18
+2	6	1823.639000	ms	total	CD	YkLua	awfy	250	default					18
+2	7	1818.033000	ms	total	CD	YkLua	awfy	250	default					18
+2	8	1818.775000	ms	total	CD	YkLua	awfy	250	default					18
+2	9	1818.631000	ms	total	CD	YkLua	awfy	250	default					18
+2	10	1824.474000	ms	total	CD	YkLua	awfy	250	default					18
+3	1	2031.921000	ms	total	CD	YkLua	awfy	250	default					18
+3	2	1878.998000	ms	total	CD	YkLua	awfy	250	default					18
+3	3	1820.375000	ms	total	CD	YkLua	awfy	250	default					18
+3	4	1805.424000	ms	total	CD	YkLua	awfy	250	default					18
+3	5	1835.852000	ms	total	CD	YkLua	awfy	250	default					18
+3	6	1819.419000	ms	total	CD	YkLua	awfy	250	default					18
+3	7	1807.376000	ms	total	CD	YkLua	awfy	250	default					18
+3	8	1811.532000	ms	total	CD	YkLua	awfy	250	default					18
+3	9	1811.761000	ms	total	CD	YkLua	awfy	250	default					18
+3	10	1815.075000	ms	total	CD	YkLua	awfy	250	default					18
+4	1	2034.383000	ms	total	CD	YkLua	awfy	250	default					18
+4	2	1895.746000	ms	total	CD	YkLua	awfy	250	default					18
+4	3	1899.247000	ms	total	CD	YkLua	awfy	250	default					18
+4	4	1872.640000	ms	total	CD	YkLua	awfy	250	default					18
+4	5	1879.737000	ms	total	CD	YkLua	awfy	250	default					18
+4	6	1870.545000	ms	total	CD	YkLua	awfy	250	default					18
+4	7	1874.563000	ms	total	CD	YkLua	awfy	250	default					18
+4	8	1874.213000	ms	total	CD	YkLua	awfy	250	default					18
+4	9	1873.958000	ms	total	CD	YkLua	awfy	250	default					18
+4	10	1875.383000	ms	total	CD	YkLua	awfy	250	default					18
+5	1	1983.652000	ms	total	CD	YkLua	awfy	250	default					18
+5	2	1870.935000	ms	total	CD	YkLua	awfy	250	default					18
+5	3	1872.923000	ms	total	CD	YkLua	awfy	250	default					18
+5	4	1866.066000	ms	total	CD	YkLua	awfy	250	default					18
+5	5	1818.124000	ms	total	CD	YkLua	awfy	250	default					18
+5	6	1822.128000	ms	total	CD	YkLua	awfy	250	default					18
+5	7	1818.742000	ms	total	CD	YkLua	awfy	250	default					18
+5	8	1824.161000	ms	total	CD	YkLua	awfy	250	default					18
+5	9	1816.120000	ms	total	CD	YkLua	awfy	250	default					18
+5	10	1832.242000	ms	total	CD	YkLua	awfy	250	default					18
+# benchmark: 19={"name":"Sieve","command":"Sieve","runDetails":{"invocations":5,"iterations":10,"minIterationTime":200,"maxInvocationTime":600,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"suite":{"name":"awfy","command":" harness.lua %(benchmark)s %(iterations)s ","executor":{"name":"YkLua","executable":"yklua","action":"benchmark","runDetails":{"invocations":1,"iterations":1,"minIterationTime":50,"maxInvocationTime":-1,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"variables":{"input_sizes":[""],"cores":[1],"variable_values":[""],"tags":[null]},"path":"/home/ykbench/yk-benchmarks/runs/20261210_030202/yklua/src"},"location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/awfy/Lua"},"variables":{"input_sizes":[""],"cores":["default"],"variable_values":[""],"tags":[null]},"extra_args":3000}
+# run_id: 19={"cmdline":"/home/ykbench/yk-benchmarks/runs/20261210_030202/yklua/src/yklua  harness.lua Sieve 10  3000","location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/awfy/Lua","cores":"default","extraArgs":"3000","benchmark_id":19}
+1	1	234.431000	ms	total	Sieve	YkLua	awfy	3000	default					19
+1	2	230.325000	ms	total	Sieve	YkLua	awfy	3000	default					19
+1	3	231.301000	ms	total	Sieve	YkLua	awfy	3000	default					19
+1	4	232.065000	ms	total	Sieve	YkLua	awfy	3000	default					19
+1	5	231.201000	ms	total	Sieve	YkLua	awfy	3000	default					19
+1	6	229.123000	ms	total	Sieve	YkLua	awfy	3000	default					19
+1	7	231.017000	ms	total	Sieve	YkLua	awfy	3000	default					19
+1	8	229.997000	ms	total	Sieve	YkLua	awfy	3000	default					19
+1	9	229.285000	ms	total	Sieve	YkLua	awfy	3000	default					19
+1	10	228.913000	ms	total	Sieve	YkLua	awfy	3000	default					19
+2	1	234.828000	ms	total	Sieve	YkLua	awfy	3000	default					19
+2	2	231.859000	ms	total	Sieve	YkLua	awfy	3000	default					19
+2	3	231.472000	ms	total	Sieve	YkLua	awfy	3000	default					19
+2	4	230.972000	ms	total	Sieve	YkLua	awfy	3000	default					19
+2	5	230.591000	ms	total	Sieve	YkLua	awfy	3000	default					19
+2	6	231.826000	ms	total	Sieve	YkLua	awfy	3000	default					19
+2	7	232.601000	ms	total	Sieve	YkLua	awfy	3000	default					19
+2	8	232.868000	ms	total	Sieve	YkLua	awfy	3000	default					19
+2	9	232.384000	ms	total	Sieve	YkLua	awfy	3000	default					19
+2	10	231.947000	ms	total	Sieve	YkLua	awfy	3000	default					19
+3	1	233.496000	ms	total	Sieve	YkLua	awfy	3000	default					19
+3	2	230.709000	ms	total	Sieve	YkLua	awfy	3000	default					19
+3	3	230.666000	ms	total	Sieve	YkLua	awfy	3000	default					19
+3	4	230.222000	ms	total	Sieve	YkLua	awfy	3000	default					19
+3	5	230.584000	ms	total	Sieve	YkLua	awfy	3000	default					19
+3	6	230.298000	ms	total	Sieve	YkLua	awfy	3000	default					19
+3	7	229.822000	ms	total	Sieve	YkLua	awfy	3000	default					19
+3	8	230.512000	ms	total	Sieve	YkLua	awfy	3000	default					19
+3	9	230.652000	ms	total	Sieve	YkLua	awfy	3000	default					19
+3	10	229.939000	ms	total	Sieve	YkLua	awfy	3000	default					19
+4	1	235.499000	ms	total	Sieve	YkLua	awfy	3000	default					19
+4	2	229.820000	ms	total	Sieve	YkLua	awfy	3000	default					19
+4	3	229.690000	ms	total	Sieve	YkLua	awfy	3000	default					19
+4	4	228.749000	ms	total	Sieve	YkLua	awfy	3000	default					19
+4	5	229.854000	ms	total	Sieve	YkLua	awfy	3000	default					19
+4	6	227.356000	ms	total	Sieve	YkLua	awfy	3000	default					19
+4	7	229.288000	ms	total	Sieve	YkLua	awfy	3000	default					19
+4	8	229.449000	ms	total	Sieve	YkLua	awfy	3000	default					19
+4	9	229.204000	ms	total	Sieve	YkLua	awfy	3000	default					19
+4	10	228.743000	ms	total	Sieve	YkLua	awfy	3000	default					19
+5	1	231.146000	ms	total	Sieve	YkLua	awfy	3000	default					19
+5	2	226.928000	ms	total	Sieve	YkLua	awfy	3000	default					19
+5	3	225.392000	ms	total	Sieve	YkLua	awfy	3000	default					19
+5	4	226.664000	ms	total	Sieve	YkLua	awfy	3000	default					19
+5	5	227.552000	ms	total	Sieve	YkLua	awfy	3000	default					19
+5	6	225.843000	ms	total	Sieve	YkLua	awfy	3000	default					19
+5	7	225.853000	ms	total	Sieve	YkLua	awfy	3000	default					19
+5	8	226.868000	ms	total	Sieve	YkLua	awfy	3000	default					19
+5	9	225.820000	ms	total	Sieve	YkLua	awfy	3000	default					19
+5	10	226.231000	ms	total	Sieve	YkLua	awfy	3000	default					19
+# benchmark: 20={"name":"knucleotide","command":"knucleotide","runDetails":{"invocations":5,"iterations":10,"minIterationTime":200,"maxInvocationTime":600,"execute_exclusively":true,"retries_after_failure":0,"env":{"LUA_PATH":"?.lua;../../awfy/Lua/?.lua"}},"suite":{"name":"cbgame","command":" ../../awfy/Lua/harness.lua %(benchmark)s %(iterations)s ","executor":{"name":"YkLua","executable":"yklua","action":"benchmark","runDetails":{"invocations":1,"iterations":1,"minIterationTime":50,"maxInvocationTime":-1,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"variables":{"input_sizes":[""],"cores":[1],"variable_values":[""],"tags":[null]},"path":"/home/ykbench/yk-benchmarks/runs/20261210_030202/yklua/src"},"location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/cbgame/Lua"},"variables":{"input_sizes":[""],"cores":["default"],"variable_values":[""],"tags":[null]}}
+# run_id: 20={"cmdline":"/home/ykbench/yk-benchmarks/runs/20261210_030202/yklua/src/yklua  ../../awfy/Lua/harness.lua knucleotide 10","location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/cbgame/Lua","cores":"default","benchmark_id":20}
+1	1	1026.680000	ms	total	knucleotide	YkLua	cbgame		default					20
+1	2	1004.773000	ms	total	knucleotide	YkLua	cbgame		default					20
+1	3	1000.437000	ms	total	knucleotide	YkLua	cbgame		default					20
+1	4	995.221000	ms	total	knucleotide	YkLua	cbgame		default					20
+1	5	991.797000	ms	total	knucleotide	YkLua	cbgame		default					20
+1	6	992.929000	ms	total	knucleotide	YkLua	cbgame		default					20
+1	7	997.238000	ms	total	knucleotide	YkLua	cbgame		default					20
+1	8	999.100000	ms	total	knucleotide	YkLua	cbgame		default					20
+1	9	987.706000	ms	total	knucleotide	YkLua	cbgame		default					20
+1	10	980.385000	ms	total	knucleotide	YkLua	cbgame		default					20
+2	1	949.576000	ms	total	knucleotide	YkLua	cbgame		default					20
+2	2	929.770000	ms	total	knucleotide	YkLua	cbgame		default					20
+2	3	925.424000	ms	total	knucleotide	YkLua	cbgame		default					20
+2	4	924.895000	ms	total	knucleotide	YkLua	cbgame		default					20
+2	5	926.185000	ms	total	knucleotide	YkLua	cbgame		default					20
+2	6	918.289000	ms	total	knucleotide	YkLua	cbgame		default					20
+2	7	920.975000	ms	total	knucleotide	YkLua	cbgame		default					20
+2	8	928.133000	ms	total	knucleotide	YkLua	cbgame		default					20
+2	9	929.657000	ms	total	knucleotide	YkLua	cbgame		default					20
+2	10	912.079000	ms	total	knucleotide	YkLua	cbgame		default					20
+3	1	952.867000	ms	total	knucleotide	YkLua	cbgame		default					20
+3	2	936.562000	ms	total	knucleotide	YkLua	cbgame		default					20
+3	3	927.912000	ms	total	knucleotide	YkLua	cbgame		default					20
+3	4	930.097000	ms	total	knucleotide	YkLua	cbgame		default					20
+3	5	927.968000	ms	total	knucleotide	YkLua	cbgame		default					20
+3	6	934.978000	ms	total	knucleotide	YkLua	cbgame		default					20
+3	7	930.341000	ms	total	knucleotide	YkLua	cbgame		default					20
+3	8	947.893000	ms	total	knucleotide	YkLua	cbgame		default					20
+3	9	938.343000	ms	total	knucleotide	YkLua	cbgame		default					20
+3	10	931.895000	ms	total	knucleotide	YkLua	cbgame		default					20
+4	1	947.686000	ms	total	knucleotide	YkLua	cbgame		default					20
+4	2	932.332000	ms	total	knucleotide	YkLua	cbgame		default					20
+4	3	933.891000	ms	total	knucleotide	YkLua	cbgame		default					20
+4	4	937.169000	ms	total	knucleotide	YkLua	cbgame		default					20
+4	5	934.138000	ms	total	knucleotide	YkLua	cbgame		default					20
+4	6	939.360000	ms	total	knucleotide	YkLua	cbgame		default					20
+4	7	930.284000	ms	total	knucleotide	YkLua	cbgame		default					20
+4	8	934.368000	ms	total	knucleotide	YkLua	cbgame		default					20
+4	9	933.517000	ms	total	knucleotide	YkLua	cbgame		default					20
+4	10	933.006000	ms	total	knucleotide	YkLua	cbgame		default					20
+5	1	964.259000	ms	total	knucleotide	YkLua	cbgame		default					20
+5	2	937.480000	ms	total	knucleotide	YkLua	cbgame		default					20
+5	3	938.553000	ms	total	knucleotide	YkLua	cbgame		default					20
+5	4	938.902000	ms	total	knucleotide	YkLua	cbgame		default					20
+5	5	929.183000	ms	total	knucleotide	YkLua	cbgame		default					20
+5	6	934.783000	ms	total	knucleotide	YkLua	cbgame		default					20
+5	7	935.605000	ms	total	knucleotide	YkLua	cbgame		default					20
+5	8	928.287000	ms	total	knucleotide	YkLua	cbgame		default					20
+5	9	927.177000	ms	total	knucleotide	YkLua	cbgame		default					20
+5	10	929.634000	ms	total	knucleotide	YkLua	cbgame		default					20
+# benchmark: 21={"name":"Storage","command":"Storage","runDetails":{"invocations":5,"iterations":10,"minIterationTime":200,"maxInvocationTime":600,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"suite":{"name":"awfy","command":" harness.lua %(benchmark)s %(iterations)s ","executor":{"name":"Lua","executable":"lua","action":"benchmark","runDetails":{"invocations":1,"iterations":1,"minIterationTime":50,"maxInvocationTime":-1,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"variables":{"input_sizes":[""],"cores":[1],"variable_values":[""],"tags":[null]},"path":"/home/ykbench/yk-benchmarks/runs/20261210_030202/lua/src"},"location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/awfy/Lua"},"variables":{"input_sizes":[""],"cores":["default"],"variable_values":[""],"tags":[null]},"extra_args":1000}
+# run_id: 21={"cmdline":"/home/ykbench/yk-benchmarks/runs/20261210_030202/lua/src/lua  harness.lua Storage 10  1000","location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/awfy/Lua","cores":"default","extraArgs":"1000","benchmark_id":21}
+1	1	1969.475000	ms	total	Storage	Lua	awfy	1000	default					21
+1	2	2034.064000	ms	total	Storage	Lua	awfy	1000	default					21
+1	3	2055.796000	ms	total	Storage	Lua	awfy	1000	default					21
+1	4	2047.995000	ms	total	Storage	Lua	awfy	1000	default					21
+1	5	2049.771000	ms	total	Storage	Lua	awfy	1000	default					21
+1	6	2033.153000	ms	total	Storage	Lua	awfy	1000	default					21
+1	7	2036.372000	ms	total	Storage	Lua	awfy	1000	default					21
+1	8	2039.147000	ms	total	Storage	Lua	awfy	1000	default					21
+1	9	2035.244000	ms	total	Storage	Lua	awfy	1000	default					21
+1	10	2038.642000	ms	total	Storage	Lua	awfy	1000	default					21
+2	1	1977.706000	ms	total	Storage	Lua	awfy	1000	default					21
+2	2	2026.062000	ms	total	Storage	Lua	awfy	1000	default					21
+2	3	2051.644000	ms	total	Storage	Lua	awfy	1000	default					21
+2	4	2060.606000	ms	total	Storage	Lua	awfy	1000	default					21
+2	5	2054.638000	ms	total	Storage	Lua	awfy	1000	default					21
+2	6	2056.777000	ms	total	Storage	Lua	awfy	1000	default					21
+2	7	2059.838000	ms	total	Storage	Lua	awfy	1000	default					21
+2	8	2059.038000	ms	total	Storage	Lua	awfy	1000	default					21
+2	9	2036.735000	ms	total	Storage	Lua	awfy	1000	default					21
+2	10	2040.836000	ms	total	Storage	Lua	awfy	1000	default					21
+3	1	1968.084000	ms	total	Storage	Lua	awfy	1000	default					21
+3	2	2013.978000	ms	total	Storage	Lua	awfy	1000	default					21
+3	3	2038.183000	ms	total	Storage	Lua	awfy	1000	default					21
+3	4	2026.584000	ms	total	Storage	Lua	awfy	1000	default					21
+3	5	2032.262000	ms	total	Storage	Lua	awfy	1000	default					21
+3	6	2033.021000	ms	total	Storage	Lua	awfy	1000	default					21
+3	7	2039.318000	ms	total	Storage	Lua	awfy	1000	default					21
+3	8	2035.830000	ms	total	Storage	Lua	awfy	1000	default					21
+3	9	2031.994000	ms	total	Storage	Lua	awfy	1000	default					21
+3	10	2040.142000	ms	total	Storage	Lua	awfy	1000	default					21
+4	1	1958.434000	ms	total	Storage	Lua	awfy	1000	default					21
+4	2	2018.771000	ms	total	Storage	Lua	awfy	1000	default					21
+4	3	2029.783000	ms	total	Storage	Lua	awfy	1000	default					21
+4	4	2042.449000	ms	total	Storage	Lua	awfy	1000	default					21
+4	5	2039.539000	ms	total	Storage	Lua	awfy	1000	default					21
+4	6	2035.516000	ms	total	Storage	Lua	awfy	1000	default					21
+4	7	2036.045000	ms	total	Storage	Lua	awfy	1000	default					21
+4	8	2022.274000	ms	total	Storage	Lua	awfy	1000	default					21
+4	9	2029.068000	ms	total	Storage	Lua	awfy	1000	default					21
+4	10	2025.045000	ms	total	Storage	Lua	awfy	1000	default					21
+5	1	2005.223000	ms	total	Storage	Lua	awfy	1000	default					21
+5	2	2056.188000	ms	total	Storage	Lua	awfy	1000	default					21
+5	3	2072.533000	ms	total	Storage	Lua	awfy	1000	default					21
+5	4	2076.745000	ms	total	Storage	Lua	awfy	1000	default					21
+5	5	2082.599000	ms	total	Storage	Lua	awfy	1000	default					21
+5	6	2092.579000	ms	total	Storage	Lua	awfy	1000	default					21
+5	7	2085.715000	ms	total	Storage	Lua	awfy	1000	default					21
+5	8	2080.745000	ms	total	Storage	Lua	awfy	1000	default					21
+5	9	2076.294000	ms	total	Storage	Lua	awfy	1000	default					21
+5	10	2083.378000	ms	total	Storage	Lua	awfy	1000	default					21
+# benchmark: 22={"name":"BigLoop","command":"BigLoop","runDetails":{"invocations":5,"iterations":10,"minIterationTime":200,"maxInvocationTime":600,"execute_exclusively":true,"retries_after_failure":0,"env":{"LUA_PATH":"?.lua;../../awfy/Lua/?.lua"}},"suite":{"name":"yk","command":" ../../awfy/Lua/harness.lua %(benchmark)s %(iterations)s ","executor":{"name":"YkLua","executable":"yklua","action":"benchmark","runDetails":{"invocations":1,"iterations":1,"minIterationTime":50,"maxInvocationTime":-1,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"variables":{"input_sizes":[""],"cores":[1],"variable_values":[""],"tags":[null]},"path":"/home/ykbench/yk-benchmarks/runs/20261210_030202/yklua/src"},"location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/yk/Lua"},"variables":{"input_sizes":[""],"cores":["default"],"variable_values":[""],"tags":[null]},"extra_args":1000000000}
+# run_id: 22={"cmdline":"/home/ykbench/yk-benchmarks/runs/20261210_030202/yklua/src/yklua  ../../awfy/Lua/harness.lua BigLoop 10  1000000000","location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/yk/Lua","cores":"default","extraArgs":"1000000000","benchmark_id":22}
+1	1	1117.841000	ms	total	BigLoop	YkLua	yk	1000000000	default					22
+1	2	1116.678000	ms	total	BigLoop	YkLua	yk	1000000000	default					22
+1	3	1116.206000	ms	total	BigLoop	YkLua	yk	1000000000	default					22
+1	4	1108.811000	ms	total	BigLoop	YkLua	yk	1000000000	default					22
+1	5	1114.799000	ms	total	BigLoop	YkLua	yk	1000000000	default					22
+1	6	1109.182000	ms	total	BigLoop	YkLua	yk	1000000000	default					22
+1	7	1113.190000	ms	total	BigLoop	YkLua	yk	1000000000	default					22
+1	8	1113.323000	ms	total	BigLoop	YkLua	yk	1000000000	default					22
+1	9	1113.372000	ms	total	BigLoop	YkLua	yk	1000000000	default					22
+1	10	1113.480000	ms	total	BigLoop	YkLua	yk	1000000000	default					22
+2	1	1123.803000	ms	total	BigLoop	YkLua	yk	1000000000	default					22
+2	2	1117.804000	ms	total	BigLoop	YkLua	yk	1000000000	default					22
+2	3	1116.431000	ms	total	BigLoop	YkLua	yk	1000000000	default					22
+2	4	1118.477000	ms	total	BigLoop	YkLua	yk	1000000000	default					22
+2	5	1112.391000	ms	total	BigLoop	YkLua	yk	1000000000	default					22
+2	6	1114.541000	ms	total	BigLoop	YkLua	yk	1000000000	default					22
+2	7	1116.704000	ms	total	BigLoop	YkLua	yk	1000000000	default					22
+2	8	1117.054000	ms	total	BigLoop	YkLua	yk	1000000000	default					22
+2	9	1117.821000	ms	total	BigLoop	YkLua	yk	1000000000	default					22
+2	10	1115.667000	ms	total	BigLoop	YkLua	yk	1000000000	default					22
+3	1	1121.333000	ms	total	BigLoop	YkLua	yk	1000000000	default					22
+3	2	1119.273000	ms	total	BigLoop	YkLua	yk	1000000000	default					22
+3	3	1117.212000	ms	total	BigLoop	YkLua	yk	1000000000	default					22
+3	4	1117.945000	ms	total	BigLoop	YkLua	yk	1000000000	default					22
+3	5	1112.395000	ms	total	BigLoop	YkLua	yk	1000000000	default					22
+3	6	1115.579000	ms	total	BigLoop	YkLua	yk	1000000000	default					22
+3	7	1116.577000	ms	total	BigLoop	YkLua	yk	1000000000	default					22
+3	8	1118.920000	ms	total	BigLoop	YkLua	yk	1000000000	default					22
+3	9	1121.045000	ms	total	BigLoop	YkLua	yk	1000000000	default					22
+3	10	1113.334000	ms	total	BigLoop	YkLua	yk	1000000000	default					22
+4	1	1128.046000	ms	total	BigLoop	YkLua	yk	1000000000	default					22
+4	2	1113.565000	ms	total	BigLoop	YkLua	yk	1000000000	default					22
+4	3	1118.716000	ms	total	BigLoop	YkLua	yk	1000000000	default					22
+4	4	1114.178000	ms	total	BigLoop	YkLua	yk	1000000000	default					22
+4	5	1113.721000	ms	total	BigLoop	YkLua	yk	1000000000	default					22
+4	6	1111.321000	ms	total	BigLoop	YkLua	yk	1000000000	default					22
+4	7	1116.887000	ms	total	BigLoop	YkLua	yk	1000000000	default					22
+4	8	1115.215000	ms	total	BigLoop	YkLua	yk	1000000000	default					22
+4	9	1114.590000	ms	total	BigLoop	YkLua	yk	1000000000	default					22
+4	10	1124.948000	ms	total	BigLoop	YkLua	yk	1000000000	default					22
+5	1	1118.574000	ms	total	BigLoop	YkLua	yk	1000000000	default					22
+5	2	1112.584000	ms	total	BigLoop	YkLua	yk	1000000000	default					22
+5	3	1115.129000	ms	total	BigLoop	YkLua	yk	1000000000	default					22
+5	4	1113.947000	ms	total	BigLoop	YkLua	yk	1000000000	default					22
+5	5	1112.778000	ms	total	BigLoop	YkLua	yk	1000000000	default					22
+5	6	1114.871000	ms	total	BigLoop	YkLua	yk	1000000000	default					22
+5	7	1115.478000	ms	total	BigLoop	YkLua	yk	1000000000	default					22
+5	8	1113.763000	ms	total	BigLoop	YkLua	yk	1000000000	default					22
+5	9	1111.784000	ms	total	BigLoop	YkLua	yk	1000000000	default					22
+5	10	1109.519000	ms	total	BigLoop	YkLua	yk	1000000000	default					22
+# benchmark: 23={"name":"DeltaBlue","command":"DeltaBlue","runDetails":{"invocations":5,"iterations":10,"minIterationTime":200,"maxInvocationTime":600,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"suite":{"name":"awfy","command":" harness.lua %(benchmark)s %(iterations)s ","executor":{"name":"YkLua","executable":"yklua","action":"benchmark","runDetails":{"invocations":1,"iterations":1,"minIterationTime":50,"maxInvocationTime":-1,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"variables":{"input_sizes":[""],"cores":[1],"variable_values":[""],"tags":[null]},"path":"/home/ykbench/yk-benchmarks/runs/20261210_030202/yklua/src"},"location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/awfy/Lua"},"variables":{"input_sizes":[""],"cores":["default"],"variable_values":[""],"tags":[null]},"extra_args":12000}
+# run_id: 23={"cmdline":"/home/ykbench/yk-benchmarks/runs/20261210_030202/yklua/src/yklua  harness.lua DeltaBlue 10  12000","location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/awfy/Lua","cores":"default","extraArgs":"12000","benchmark_id":23}
+1	1	777.435000	ms	total	DeltaBlue	YkLua	awfy	12000	default					23
+1	2	708.584000	ms	total	DeltaBlue	YkLua	awfy	12000	default					23
+1	3	712.199000	ms	total	DeltaBlue	YkLua	awfy	12000	default					23
+1	4	701.525000	ms	total	DeltaBlue	YkLua	awfy	12000	default					23
+1	5	696.202000	ms	total	DeltaBlue	YkLua	awfy	12000	default					23
+1	6	698.805000	ms	total	DeltaBlue	YkLua	awfy	12000	default					23
+1	7	721.639000	ms	total	DeltaBlue	YkLua	awfy	12000	default					23
+1	8	711.898000	ms	total	DeltaBlue	YkLua	awfy	12000	default					23
+1	9	703.453000	ms	total	DeltaBlue	YkLua	awfy	12000	default					23
+1	10	695.567000	ms	total	DeltaBlue	YkLua	awfy	12000	default					23
+2	1	740.116000	ms	total	DeltaBlue	YkLua	awfy	12000	default					23
+2	2	669.523000	ms	total	DeltaBlue	YkLua	awfy	12000	default					23
+2	3	666.089000	ms	total	DeltaBlue	YkLua	awfy	12000	default					23
+2	4	649.918000	ms	total	DeltaBlue	YkLua	awfy	12000	default					23
+2	5	647.017000	ms	total	DeltaBlue	YkLua	awfy	12000	default					23
+2	6	655.221000	ms	total	DeltaBlue	YkLua	awfy	12000	default					23
+2	7	685.068000	ms	total	DeltaBlue	YkLua	awfy	12000	default					23
+2	8	663.725000	ms	total	DeltaBlue	YkLua	awfy	12000	default					23
+2	9	666.939000	ms	total	DeltaBlue	YkLua	awfy	12000	default					23
+2	10	663.984000	ms	total	DeltaBlue	YkLua	awfy	12000	default					23
+3	1	746.943000	ms	total	DeltaBlue	YkLua	awfy	12000	default					23
+3	2	663.361000	ms	total	DeltaBlue	YkLua	awfy	12000	default					23
+3	3	695.694000	ms	total	DeltaBlue	YkLua	awfy	12000	default					23
+3	4	652.483000	ms	total	DeltaBlue	YkLua	awfy	12000	default					23
+3	5	663.633000	ms	total	DeltaBlue	YkLua	awfy	12000	default					23
+3	6	652.012000	ms	total	DeltaBlue	YkLua	awfy	12000	default					23
+3	7	665.741000	ms	total	DeltaBlue	YkLua	awfy	12000	default					23
+3	8	647.552000	ms	total	DeltaBlue	YkLua	awfy	12000	default					23
+3	9	644.450000	ms	total	DeltaBlue	YkLua	awfy	12000	default					23
+3	10	639.010000	ms	total	DeltaBlue	YkLua	awfy	12000	default					23
+4	1	764.078000	ms	total	DeltaBlue	YkLua	awfy	12000	default					23
+4	2	693.206000	ms	total	DeltaBlue	YkLua	awfy	12000	default					23
+4	3	668.111000	ms	total	DeltaBlue	YkLua	awfy	12000	default					23
+4	4	665.879000	ms	total	DeltaBlue	YkLua	awfy	12000	default					23
+4	5	667.466000	ms	total	DeltaBlue	YkLua	awfy	12000	default					23
+4	6	662.517000	ms	total	DeltaBlue	YkLua	awfy	12000	default					23
+4	7	669.752000	ms	total	DeltaBlue	YkLua	awfy	12000	default					23
+4	8	685.391000	ms	total	DeltaBlue	YkLua	awfy	12000	default					23
+4	9	673.088000	ms	total	DeltaBlue	YkLua	awfy	12000	default					23
+4	10	672.275000	ms	total	DeltaBlue	YkLua	awfy	12000	default					23
+5	1	768.586000	ms	total	DeltaBlue	YkLua	awfy	12000	default					23
+5	2	672.587000	ms	total	DeltaBlue	YkLua	awfy	12000	default					23
+5	3	670.437000	ms	total	DeltaBlue	YkLua	awfy	12000	default					23
+5	4	662.183000	ms	total	DeltaBlue	YkLua	awfy	12000	default					23
+5	5	670.373000	ms	total	DeltaBlue	YkLua	awfy	12000	default					23
+5	6	652.300000	ms	total	DeltaBlue	YkLua	awfy	12000	default					23
+5	7	649.778000	ms	total	DeltaBlue	YkLua	awfy	12000	default					23
+5	8	666.572000	ms	total	DeltaBlue	YkLua	awfy	12000	default					23
+5	9	657.252000	ms	total	DeltaBlue	YkLua	awfy	12000	default					23
+5	10	651.563000	ms	total	DeltaBlue	YkLua	awfy	12000	default					23
+# benchmark: 24={"name":"Havlak","command":"Havlak","runDetails":{"invocations":5,"iterations":10,"minIterationTime":200,"maxInvocationTime":600,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"suite":{"name":"awfy","command":" harness.lua %(benchmark)s %(iterations)s ","executor":{"name":"Lua","executable":"lua","action":"benchmark","runDetails":{"invocations":1,"iterations":1,"minIterationTime":50,"maxInvocationTime":-1,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"variables":{"input_sizes":[""],"cores":[1],"variable_values":[""],"tags":[null]},"path":"/home/ykbench/yk-benchmarks/runs/20261210_030202/lua/src"},"location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/awfy/Lua"},"variables":{"input_sizes":[""],"cores":["default"],"variable_values":[""],"tags":[null]},"extra_args":1500}
+# run_id: 24={"cmdline":"/home/ykbench/yk-benchmarks/runs/20261210_030202/lua/src/lua  harness.lua Havlak 10  1500","location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/awfy/Lua","cores":"default","extraArgs":"1500","benchmark_id":24}
+1	1	6367.534000	ms	total	Havlak	Lua	awfy	1500	default					24
+1	2	7499.482000	ms	total	Havlak	Lua	awfy	1500	default					24
+1	3	6930.008000	ms	total	Havlak	Lua	awfy	1500	default					24
+1	4	6451.746000	ms	total	Havlak	Lua	awfy	1500	default					24
+1	5	6529.145000	ms	total	Havlak	Lua	awfy	1500	default					24
+1	6	6842.372000	ms	total	Havlak	Lua	awfy	1500	default					24
+1	7	7447.645000	ms	total	Havlak	Lua	awfy	1500	default					24
+1	8	6414.065000	ms	total	Havlak	Lua	awfy	1500	default					24
+1	9	6476.781000	ms	total	Havlak	Lua	awfy	1500	default					24
+1	10	7069.940000	ms	total	Havlak	Lua	awfy	1500	default					24
+2	1	6364.342000	ms	total	Havlak	Lua	awfy	1500	default					24
+2	2	6715.249000	ms	total	Havlak	Lua	awfy	1500	default					24
+2	3	7307.280000	ms	total	Havlak	Lua	awfy	1500	default					24
+2	4	6441.450000	ms	total	Havlak	Lua	awfy	1500	default					24
+2	5	8130.329000	ms	total	Havlak	Lua	awfy	1500	default					24
+2	6	7608.548000	ms	total	Havlak	Lua	awfy	1500	default					24
+2	7	7974.058000	ms	total	Havlak	Lua	awfy	1500	default					24
+2	8	7700.062000	ms	total	Havlak	Lua	awfy	1500	default					24
+2	9	6729.440000	ms	total	Havlak	Lua	awfy	1500	default					24
+2	10	6444.130000	ms	total	Havlak	Lua	awfy	1500	default					24
+3	1	6479.585000	ms	total	Havlak	Lua	awfy	1500	default					24
+3	2	7897.790000	ms	total	Havlak	Lua	awfy	1500	default					24
+3	3	6600.781000	ms	total	Havlak	Lua	awfy	1500	default					24
+3	4	6784.235000	ms	total	Havlak	Lua	awfy	1500	default					24
+3	5	7434.544000	ms	total	Havlak	Lua	awfy	1500	default					24
+3	6	6880.679000	ms	total	Havlak	Lua	awfy	1500	default					24
+3	7	6305.563000	ms	total	Havlak	Lua	awfy	1500	default					24
+3	8	6353.421000	ms	total	Havlak	Lua	awfy	1500	default					24
+3	9	7369.746000	ms	total	Havlak	Lua	awfy	1500	default					24
+3	10	6358.834000	ms	total	Havlak	Lua	awfy	1500	default					24
+4	1	6375.329000	ms	total	Havlak	Lua	awfy	1500	default					24
+4	2	7456.556000	ms	total	Havlak	Lua	awfy	1500	default					24
+4	3	8003.616000	ms	total	Havlak	Lua	awfy	1500	default					24
+4	4	8233.259000	ms	total	Havlak	Lua	awfy	1500	default					24
+4	5	7392.075000	ms	total	Havlak	Lua	awfy	1500	default					24
+4	6	7673.724000	ms	total	Havlak	Lua	awfy	1500	default					24
+4	7	6364.095000	ms	total	Havlak	Lua	awfy	1500	default					24
+4	8	6268.289000	ms	total	Havlak	Lua	awfy	1500	default					24
+4	9	6301.134000	ms	total	Havlak	Lua	awfy	1500	default					24
+4	10	6964.927000	ms	total	Havlak	Lua	awfy	1500	default					24
+5	1	6425.075000	ms	total	Havlak	Lua	awfy	1500	default					24
+5	2	7150.710000	ms	total	Havlak	Lua	awfy	1500	default					24
+5	3	6498.974000	ms	total	Havlak	Lua	awfy	1500	default					24
+5	4	7562.552000	ms	total	Havlak	Lua	awfy	1500	default					24
+5	5	7775.335000	ms	total	Havlak	Lua	awfy	1500	default					24
+5	6	7588.539000	ms	total	Havlak	Lua	awfy	1500	default					24
+5	7	8362.724000	ms	total	Havlak	Lua	awfy	1500	default					24
+5	8	8668.737000	ms	total	Havlak	Lua	awfy	1500	default					24
+5	9	6892.095000	ms	total	Havlak	Lua	awfy	1500	default					24
+5	10	6650.573000	ms	total	Havlak	Lua	awfy	1500	default					24
+# benchmark: 25={"name":"NBody","command":"NBody","runDetails":{"invocations":5,"iterations":10,"minIterationTime":200,"maxInvocationTime":600,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"suite":{"name":"awfy","command":" harness.lua %(benchmark)s %(iterations)s ","executor":{"name":"Lua","executable":"lua","action":"benchmark","runDetails":{"invocations":1,"iterations":1,"minIterationTime":50,"maxInvocationTime":-1,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"variables":{"input_sizes":[""],"cores":[1],"variable_values":[""],"tags":[null]},"path":"/home/ykbench/yk-benchmarks/runs/20261210_030202/lua/src"},"location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/awfy/Lua"},"variables":{"input_sizes":[""],"cores":["default"],"variable_values":[""],"tags":[null]},"extra_args":250000}
+# run_id: 25={"cmdline":"/home/ykbench/yk-benchmarks/runs/20261210_030202/lua/src/lua  harness.lua NBody 10  250000","location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/awfy/Lua","cores":"default","extraArgs":"250000","benchmark_id":25}
+1	1	946.387000	ms	total	NBody	Lua	awfy	250000	default					25
+1	2	950.549000	ms	total	NBody	Lua	awfy	250000	default					25
+1	3	951.538000	ms	total	NBody	Lua	awfy	250000	default					25
+1	4	954.321000	ms	total	NBody	Lua	awfy	250000	default					25
+1	5	951.161000	ms	total	NBody	Lua	awfy	250000	default					25
+1	6	952.025000	ms	total	NBody	Lua	awfy	250000	default					25
+1	7	955.545000	ms	total	NBody	Lua	awfy	250000	default					25
+1	8	957.560000	ms	total	NBody	Lua	awfy	250000	default					25
+1	9	955.172000	ms	total	NBody	Lua	awfy	250000	default					25
+1	10	965.069000	ms	total	NBody	Lua	awfy	250000	default					25
+2	1	964.389000	ms	total	NBody	Lua	awfy	250000	default					25
+2	2	974.151000	ms	total	NBody	Lua	awfy	250000	default					25
+2	3	964.911000	ms	total	NBody	Lua	awfy	250000	default					25
+2	4	974.310000	ms	total	NBody	Lua	awfy	250000	default					25
+2	5	972.695000	ms	total	NBody	Lua	awfy	250000	default					25
+2	6	977.220000	ms	total	NBody	Lua	awfy	250000	default					25
+2	7	969.010000	ms	total	NBody	Lua	awfy	250000	default					25
+2	8	975.207000	ms	total	NBody	Lua	awfy	250000	default					25
+2	9	971.050000	ms	total	NBody	Lua	awfy	250000	default					25
+2	10	976.407000	ms	total	NBody	Lua	awfy	250000	default					25
+3	1	987.319000	ms	total	NBody	Lua	awfy	250000	default					25
+3	2	992.314000	ms	total	NBody	Lua	awfy	250000	default					25
+3	3	1001.315000	ms	total	NBody	Lua	awfy	250000	default					25
+3	4	1004.209000	ms	total	NBody	Lua	awfy	250000	default					25
+3	5	1000.624000	ms	total	NBody	Lua	awfy	250000	default					25
+3	6	998.739000	ms	total	NBody	Lua	awfy	250000	default					25
+3	7	996.553000	ms	total	NBody	Lua	awfy	250000	default					25
+3	8	997.422000	ms	total	NBody	Lua	awfy	250000	default					25
+3	9	1008.887000	ms	total	NBody	Lua	awfy	250000	default					25
+3	10	1004.538000	ms	total	NBody	Lua	awfy	250000	default					25
+4	1	992.896000	ms	total	NBody	Lua	awfy	250000	default					25
+4	2	998.141000	ms	total	NBody	Lua	awfy	250000	default					25
+4	3	1000.305000	ms	total	NBody	Lua	awfy	250000	default					25
+4	4	997.853000	ms	total	NBody	Lua	awfy	250000	default					25
+4	5	998.901000	ms	total	NBody	Lua	awfy	250000	default					25
+4	6	991.661000	ms	total	NBody	Lua	awfy	250000	default					25
+4	7	989.421000	ms	total	NBody	Lua	awfy	250000	default					25
+4	8	995.918000	ms	total	NBody	Lua	awfy	250000	default					25
+4	9	1001.230000	ms	total	NBody	Lua	awfy	250000	default					25
+4	10	992.273000	ms	total	NBody	Lua	awfy	250000	default					25
+5	1	990.976000	ms	total	NBody	Lua	awfy	250000	default					25
+5	2	995.847000	ms	total	NBody	Lua	awfy	250000	default					25
+5	3	1006.400000	ms	total	NBody	Lua	awfy	250000	default					25
+5	4	1002.040000	ms	total	NBody	Lua	awfy	250000	default					25
+5	5	995.413000	ms	total	NBody	Lua	awfy	250000	default					25
+5	6	998.547000	ms	total	NBody	Lua	awfy	250000	default					25
+5	7	996.772000	ms	total	NBody	Lua	awfy	250000	default					25
+5	8	992.816000	ms	total	NBody	Lua	awfy	250000	default					25
+5	9	998.802000	ms	total	NBody	Lua	awfy	250000	default					25
+5	10	997.414000	ms	total	NBody	Lua	awfy	250000	default					25
+# benchmark: 26={"name":"Richards","command":"Richards","runDetails":{"invocations":5,"iterations":10,"minIterationTime":200,"maxInvocationTime":600,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"suite":{"name":"awfy","command":" harness.lua %(benchmark)s %(iterations)s ","executor":{"name":"YkLua","executable":"yklua","action":"benchmark","runDetails":{"invocations":1,"iterations":1,"minIterationTime":50,"maxInvocationTime":-1,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"variables":{"input_sizes":[""],"cores":[1],"variable_values":[""],"tags":[null]},"path":"/home/ykbench/yk-benchmarks/runs/20261210_030202/yklua/src"},"location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/awfy/Lua"},"variables":{"input_sizes":[""],"cores":["default"],"variable_values":[""],"tags":[null]},"extra_args":100}
+# run_id: 26={"cmdline":"/home/ykbench/yk-benchmarks/runs/20261210_030202/yklua/src/yklua  harness.lua Richards 10  100","location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/awfy/Lua","cores":"default","extraArgs":"100","benchmark_id":26}
+1	1	2532.211000	ms	total	Richards	YkLua	awfy	100	default					26
+1	2	2509.021000	ms	total	Richards	YkLua	awfy	100	default					26
+1	3	2526.383000	ms	total	Richards	YkLua	awfy	100	default					26
+1	4	2530.852000	ms	total	Richards	YkLua	awfy	100	default					26
+1	5	2529.852000	ms	total	Richards	YkLua	awfy	100	default					26
+1	6	2531.399000	ms	total	Richards	YkLua	awfy	100	default					26
+1	7	2528.426000	ms	total	Richards	YkLua	awfy	100	default					26
+1	8	2531.847000	ms	total	Richards	YkLua	awfy	100	default					26
+1	9	2529.521000	ms	total	Richards	YkLua	awfy	100	default					26
+1	10	2537.670000	ms	total	Richards	YkLua	awfy	100	default					26
+2	1	2564.474000	ms	total	Richards	YkLua	awfy	100	default					26
+2	2	2546.099000	ms	total	Richards	YkLua	awfy	100	default					26
+2	3	2557.343000	ms	total	Richards	YkLua	awfy	100	default					26
+2	4	2554.328000	ms	total	Richards	YkLua	awfy	100	default					26
+2	5	2555.923000	ms	total	Richards	YkLua	awfy	100	default					26
+2	6	2554.905000	ms	total	Richards	YkLua	awfy	100	default					26
+2	7	2556.710000	ms	total	Richards	YkLua	awfy	100	default					26
+2	8	2557.417000	ms	total	Richards	YkLua	awfy	100	default					26
+2	9	2554.786000	ms	total	Richards	YkLua	awfy	100	default					26
+2	10	2552.286000	ms	total	Richards	YkLua	awfy	100	default					26
+3	1	2496.846000	ms	total	Richards	YkLua	awfy	100	default					26
+3	2	2475.160000	ms	total	Richards	YkLua	awfy	100	default					26
+3	3	2484.147000	ms	total	Richards	YkLua	awfy	100	default					26
+3	4	2490.693000	ms	total	Richards	YkLua	awfy	100	default					26
+3	5	2495.508000	ms	total	Richards	YkLua	awfy	100	default					26
+3	6	2489.134000	ms	total	Richards	YkLua	awfy	100	default					26
+3	7	2483.009000	ms	total	Richards	YkLua	awfy	100	default					26
+3	8	2486.183000	ms	total	Richards	YkLua	awfy	100	default					26
+3	9	2491.183000	ms	total	Richards	YkLua	awfy	100	default					26
+3	10	2493.199000	ms	total	Richards	YkLua	awfy	100	default					26
+4	1	2527.874000	ms	total	Richards	YkLua	awfy	100	default					26
+4	2	2509.151000	ms	total	Richards	YkLua	awfy	100	default					26
+4	3	2508.807000	ms	total	Richards	YkLua	awfy	100	default					26
+4	4	2519.417000	ms	total	Richards	YkLua	awfy	100	default					26
+4	5	2521.051000	ms	total	Richards	YkLua	awfy	100	default					26
+4	6	2520.470000	ms	total	Richards	YkLua	awfy	100	default					26
+4	7	2514.925000	ms	total	Richards	YkLua	awfy	100	default					26
+4	8	2517.579000	ms	total	Richards	YkLua	awfy	100	default					26
+4	9	2515.067000	ms	total	Richards	YkLua	awfy	100	default					26
+4	10	2510.629000	ms	total	Richards	YkLua	awfy	100	default					26
+5	1	2489.178000	ms	total	Richards	YkLua	awfy	100	default					26
+5	2	2467.307000	ms	total	Richards	YkLua	awfy	100	default					26
+5	3	2467.189000	ms	total	Richards	YkLua	awfy	100	default					26
+5	4	2465.211000	ms	total	Richards	YkLua	awfy	100	default					26
+5	5	2475.101000	ms	total	Richards	YkLua	awfy	100	default					26
+5	6	2482.214000	ms	total	Richards	YkLua	awfy	100	default					26
+5	7	2483.038000	ms	total	Richards	YkLua	awfy	100	default					26
+5	8	2482.986000	ms	total	Richards	YkLua	awfy	100	default					26
+5	9	2481.951000	ms	total	Richards	YkLua	awfy	100	default					26
+5	10	2487.031000	ms	total	Richards	YkLua	awfy	100	default					26
+# benchmark: 27={"name":"binarytrees","command":"binarytrees","runDetails":{"invocations":5,"iterations":10,"minIterationTime":200,"maxInvocationTime":600,"execute_exclusively":true,"retries_after_failure":0,"env":{"LUA_PATH":"?.lua;../../awfy/Lua/?.lua"}},"suite":{"name":"cbgame","command":" ../../awfy/Lua/harness.lua %(benchmark)s %(iterations)s ","executor":{"name":"YkLua","executable":"yklua","action":"benchmark","runDetails":{"invocations":1,"iterations":1,"minIterationTime":50,"maxInvocationTime":-1,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"variables":{"input_sizes":[""],"cores":[1],"variable_values":[""],"tags":[null]},"path":"/home/ykbench/yk-benchmarks/runs/20261210_030202/yklua/src"},"location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/cbgame/Lua"},"variables":{"input_sizes":[""],"cores":["default"],"variable_values":[""],"tags":[null]},"extra_args":15}
+# run_id: 27={"cmdline":"/home/ykbench/yk-benchmarks/runs/20261210_030202/yklua/src/yklua  ../../awfy/Lua/harness.lua binarytrees 10  15","location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/cbgame/Lua","cores":"default","extraArgs":"15","benchmark_id":27}
+1	1	606.352000	ms	total	binarytrees	YkLua	cbgame	15	default					27
+1	2	627.660000	ms	total	binarytrees	YkLua	cbgame	15	default					27
+1	3	614.053000	ms	total	binarytrees	YkLua	cbgame	15	default					27
+1	4	628.608000	ms	total	binarytrees	YkLua	cbgame	15	default					27
+1	5	661.791000	ms	total	binarytrees	YkLua	cbgame	15	default					27
+1	6	658.719000	ms	total	binarytrees	YkLua	cbgame	15	default					27
+1	7	614.159000	ms	total	binarytrees	YkLua	cbgame	15	default					27
+1	8	616.265000	ms	total	binarytrees	YkLua	cbgame	15	default					27
+1	9	674.951000	ms	total	binarytrees	YkLua	cbgame	15	default					27
+1	10	679.171000	ms	total	binarytrees	YkLua	cbgame	15	default					27
+2	1	614.243000	ms	total	binarytrees	YkLua	cbgame	15	default					27
+2	2	622.493000	ms	total	binarytrees	YkLua	cbgame	15	default					27
+2	3	623.776000	ms	total	binarytrees	YkLua	cbgame	15	default					27
+2	4	629.086000	ms	total	binarytrees	YkLua	cbgame	15	default					27
+2	5	650.780000	ms	total	binarytrees	YkLua	cbgame	15	default					27
+2	6	655.590000	ms	total	binarytrees	YkLua	cbgame	15	default					27
+2	7	595.291000	ms	total	binarytrees	YkLua	cbgame	15	default					27
+2	8	601.125000	ms	total	binarytrees	YkLua	cbgame	15	default					27
+2	9	644.076000	ms	total	binarytrees	YkLua	cbgame	15	default					27
+2	10	653.554000	ms	total	binarytrees	YkLua	cbgame	15	default					27
+3	1	610.437000	ms	total	binarytrees	YkLua	cbgame	15	default					27
+3	2	633.373000	ms	total	binarytrees	YkLua	cbgame	15	default					27
+3	3	604.975000	ms	total	binarytrees	YkLua	cbgame	15	default					27
+3	4	621.082000	ms	total	binarytrees	YkLua	cbgame	15	default					27
+3	5	653.505000	ms	total	binarytrees	YkLua	cbgame	15	default					27
+3	6	650.037000	ms	total	binarytrees	YkLua	cbgame	15	default					27
+3	7	623.199000	ms	total	binarytrees	YkLua	cbgame	15	default					27
+3	8	636.717000	ms	total	binarytrees	YkLua	cbgame	15	default					27
+3	9	669.170000	ms	total	binarytrees	YkLua	cbgame	15	default					27
+3	10	664.138000	ms	total	binarytrees	YkLua	cbgame	15	default					27
+4	1	608.096000	ms	total	binarytrees	YkLua	cbgame	15	default					27
+4	2	618.764000	ms	total	binarytrees	YkLua	cbgame	15	default					27
+4	3	630.815000	ms	total	binarytrees	YkLua	cbgame	15	default					27
+4	4	619.595000	ms	total	binarytrees	YkLua	cbgame	15	default					27
+4	5	621.705000	ms	total	binarytrees	YkLua	cbgame	15	default					27
+4	6	632.486000	ms	total	binarytrees	YkLua	cbgame	15	default					27
+4	7	611.882000	ms	total	binarytrees	YkLua	cbgame	15	default					27
+4	8	606.254000	ms	total	binarytrees	YkLua	cbgame	15	default					27
+4	9	657.367000	ms	total	binarytrees	YkLua	cbgame	15	default					27
+4	10	648.746000	ms	total	binarytrees	YkLua	cbgame	15	default					27
+5	1	614.252000	ms	total	binarytrees	YkLua	cbgame	15	default					27
+5	2	637.377000	ms	total	binarytrees	YkLua	cbgame	15	default					27
+5	3	629.645000	ms	total	binarytrees	YkLua	cbgame	15	default					27
+5	4	631.909000	ms	total	binarytrees	YkLua	cbgame	15	default					27
+5	5	654.324000	ms	total	binarytrees	YkLua	cbgame	15	default					27
+5	6	658.026000	ms	total	binarytrees	YkLua	cbgame	15	default					27
+5	7	605.228000	ms	total	binarytrees	YkLua	cbgame	15	default					27
+5	8	604.922000	ms	total	binarytrees	YkLua	cbgame	15	default					27
+5	9	644.204000	ms	total	binarytrees	YkLua	cbgame	15	default					27
+5	10	640.051000	ms	total	binarytrees	YkLua	cbgame	15	default					27
+# benchmark: 28={"name":"LuLPeg","command":"LuLPeg","runDetails":{"invocations":5,"iterations":10,"minIterationTime":200,"maxInvocationTime":600,"execute_exclusively":true,"retries_after_failure":0,"env":{"LUA_PATH":"?.lua;../../awfy/Lua/?.lua"}},"suite":{"name":"realworld","command":" ../../awfy/Lua/harness.lua %(benchmark)s %(iterations)s ","executor":{"name":"YkLua","executable":"yklua","action":"benchmark","runDetails":{"invocations":1,"iterations":1,"minIterationTime":50,"maxInvocationTime":-1,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"variables":{"input_sizes":[""],"cores":[1],"variable_values":[""],"tags":[null]},"path":"/home/ykbench/yk-benchmarks/runs/20261210_030202/yklua/src"},"location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/realworld/Lua"},"variables":{"input_sizes":[""],"cores":["default"],"variable_values":[""],"tags":[null]}}
+# run_id: 28={"cmdline":"/home/ykbench/yk-benchmarks/runs/20261210_030202/yklua/src/yklua  ../../awfy/Lua/harness.lua LuLPeg 10","location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/realworld/Lua","cores":"default","benchmark_id":28}
+1	1	778.127000	ms	total	LuLPeg	YkLua	realworld		default					28
+1	2	667.554000	ms	total	LuLPeg	YkLua	realworld		default					28
+1	3	681.598000	ms	total	LuLPeg	YkLua	realworld		default					28
+1	4	678.305000	ms	total	LuLPeg	YkLua	realworld		default					28
+1	5	672.871000	ms	total	LuLPeg	YkLua	realworld		default					28
+1	6	708.979000	ms	total	LuLPeg	YkLua	realworld		default					28
+1	7	671.172000	ms	total	LuLPeg	YkLua	realworld		default					28
+1	8	678.687000	ms	total	LuLPeg	YkLua	realworld		default					28
+1	9	674.653000	ms	total	LuLPeg	YkLua	realworld		default					28
+1	10	674.658000	ms	total	LuLPeg	YkLua	realworld		default					28
+2	1	795.305000	ms	total	LuLPeg	YkLua	realworld		default					28
+2	2	652.358000	ms	total	LuLPeg	YkLua	realworld		default					28
+2	3	640.386000	ms	total	LuLPeg	YkLua	realworld		default					28
+2	4	644.314000	ms	total	LuLPeg	YkLua	realworld		default					28
+2	5	637.881000	ms	total	LuLPeg	YkLua	realworld		default					28
+2	6	702.634000	ms	total	LuLPeg	YkLua	realworld		default					28
+2	7	620.960000	ms	total	LuLPeg	YkLua	realworld		default					28
+2	8	621.342000	ms	total	LuLPeg	YkLua	realworld		default					28
+2	9	618.261000	ms	total	LuLPeg	YkLua	realworld		default					28
+2	10	626.715000	ms	total	LuLPeg	YkLua	realworld		default					28
+3	1	752.449000	ms	total	LuLPeg	YkLua	realworld		default					28
+3	2	646.610000	ms	total	LuLPeg	YkLua	realworld		default					28
+3	3	643.299000	ms	total	LuLPeg	YkLua	realworld		default					28
+3	4	646.139000	ms	total	LuLPeg	YkLua	realworld		default					28
+3	5	640.499000	ms	total	LuLPeg	YkLua	realworld		default					28
+3	6	717.458000	ms	total	LuLPeg	YkLua	realworld		default					28
+3	7	653.041000	ms	total	LuLPeg	YkLua	realworld		default					28
+3	8	623.299000	ms	total	LuLPeg	YkLua	realworld		default					28
+3	9	622.779000	ms	total	LuLPeg	YkLua	realworld		default					28
+3	10	622.281000	ms	total	LuLPeg	YkLua	realworld		default					28
+4	1	752.434000	ms	total	LuLPeg	YkLua	realworld		default					28
+4	2	645.965000	ms	total	LuLPeg	YkLua	realworld		default					28
+4	3	645.831000	ms	total	LuLPeg	YkLua	realworld		default					28
+4	4	655.315000	ms	total	LuLPeg	YkLua	realworld		default					28
+4	5	648.094000	ms	total	LuLPeg	YkLua	realworld		default					28
+4	6	706.418000	ms	total	LuLPeg	YkLua	realworld		default					28
+4	7	648.955000	ms	total	LuLPeg	YkLua	realworld		default					28
+4	8	646.186000	ms	total	LuLPeg	YkLua	realworld		default					28
+4	9	647.561000	ms	total	LuLPeg	YkLua	realworld		default					28
+4	10	657.388000	ms	total	LuLPeg	YkLua	realworld		default					28
+5	1	754.672000	ms	total	LuLPeg	YkLua	realworld		default					28
+5	2	656.809000	ms	total	LuLPeg	YkLua	realworld		default					28
+5	3	652.857000	ms	total	LuLPeg	YkLua	realworld		default					28
+5	4	661.619000	ms	total	LuLPeg	YkLua	realworld		default					28
+5	5	661.959000	ms	total	LuLPeg	YkLua	realworld		default					28
+5	6	668.493000	ms	total	LuLPeg	YkLua	realworld		default					28
+5	7	662.380000	ms	total	LuLPeg	YkLua	realworld		default					28
+5	8	738.001000	ms	total	LuLPeg	YkLua	realworld		default					28
+5	9	673.885000	ms	total	LuLPeg	YkLua	realworld		default					28
+5	10	678.356000	ms	total	LuLPeg	YkLua	realworld		default					28
+# benchmark: 29={"name":"Towers","command":"Towers","runDetails":{"invocations":5,"iterations":10,"minIterationTime":200,"maxInvocationTime":600,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"suite":{"name":"awfy","command":" harness.lua %(benchmark)s %(iterations)s ","executor":{"name":"YkLua","executable":"yklua","action":"benchmark","runDetails":{"invocations":1,"iterations":1,"minIterationTime":50,"maxInvocationTime":-1,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"variables":{"input_sizes":[""],"cores":[1],"variable_values":[""],"tags":[null]},"path":"/home/ykbench/yk-benchmarks/runs/20261210_030202/yklua/src"},"location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/awfy/Lua"},"variables":{"input_sizes":[""],"cores":["default"],"variable_values":[""],"tags":[null]},"extra_args":600}
+# run_id: 29={"cmdline":"/home/ykbench/yk-benchmarks/runs/20261210_030202/yklua/src/yklua  harness.lua Towers 10  600","location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/awfy/Lua","cores":"default","extraArgs":"600","benchmark_id":29}
+1	1	539.365000	ms	total	Towers	YkLua	awfy	600	default					29
+1	2	517.045000	ms	total	Towers	YkLua	awfy	600	default					29
+1	3	514.782000	ms	total	Towers	YkLua	awfy	600	default					29
+1	4	515.528000	ms	total	Towers	YkLua	awfy	600	default					29
+1	5	515.655000	ms	total	Towers	YkLua	awfy	600	default					29
+1	6	519.933000	ms	total	Towers	YkLua	awfy	600	default					29
+1	7	519.905000	ms	total	Towers	YkLua	awfy	600	default					29
+1	8	518.572000	ms	total	Towers	YkLua	awfy	600	default					29
+1	9	517.416000	ms	total	Towers	YkLua	awfy	600	default					29
+1	10	518.308000	ms	total	Towers	YkLua	awfy	600	default					29
+2	1	543.785000	ms	total	Towers	YkLua	awfy	600	default					29
+2	2	526.616000	ms	total	Towers	YkLua	awfy	600	default					29
+2	3	525.175000	ms	total	Towers	YkLua	awfy	600	default					29
+2	4	522.862000	ms	total	Towers	YkLua	awfy	600	default					29
+2	5	526.162000	ms	total	Towers	YkLua	awfy	600	default					29
+2	6	526.475000	ms	total	Towers	YkLua	awfy	600	default					29
+2	7	524.667000	ms	total	Towers	YkLua	awfy	600	default					29
+2	8	525.052000	ms	total	Towers	YkLua	awfy	600	default					29
+2	9	524.283000	ms	total	Towers	YkLua	awfy	600	default					29
+2	10	523.793000	ms	total	Towers	YkLua	awfy	600	default					29
+3	1	533.204000	ms	total	Towers	YkLua	awfy	600	default					29
+3	2	509.134000	ms	total	Towers	YkLua	awfy	600	default					29
+3	3	508.957000	ms	total	Towers	YkLua	awfy	600	default					29
+3	4	510.656000	ms	total	Towers	YkLua	awfy	600	default					29
+3	5	508.876000	ms	total	Towers	YkLua	awfy	600	default					29
+3	6	508.057000	ms	total	Towers	YkLua	awfy	600	default					29
+3	7	509.023000	ms	total	Towers	YkLua	awfy	600	default					29
+3	8	508.954000	ms	total	Towers	YkLua	awfy	600	default					29
+3	9	508.612000	ms	total	Towers	YkLua	awfy	600	default					29
+3	10	511.151000	ms	total	Towers	YkLua	awfy	600	default					29
+4	1	537.628000	ms	total	Towers	YkLua	awfy	600	default					29
+4	2	512.766000	ms	total	Towers	YkLua	awfy	600	default					29
+4	3	511.974000	ms	total	Towers	YkLua	awfy	600	default					29
+4	4	512.420000	ms	total	Towers	YkLua	awfy	600	default					29
+4	5	513.738000	ms	total	Towers	YkLua	awfy	600	default					29
+4	6	512.183000	ms	total	Towers	YkLua	awfy	600	default					29
+4	7	509.514000	ms	total	Towers	YkLua	awfy	600	default					29
+4	8	512.268000	ms	total	Towers	YkLua	awfy	600	default					29
+4	9	510.133000	ms	total	Towers	YkLua	awfy	600	default					29
+4	10	512.881000	ms	total	Towers	YkLua	awfy	600	default					29
+5	1	540.753000	ms	total	Towers	YkLua	awfy	600	default					29
+5	2	514.685000	ms	total	Towers	YkLua	awfy	600	default					29
+5	3	515.614000	ms	total	Towers	YkLua	awfy	600	default					29
+5	4	516.641000	ms	total	Towers	YkLua	awfy	600	default					29
+5	5	517.989000	ms	total	Towers	YkLua	awfy	600	default					29
+5	6	515.605000	ms	total	Towers	YkLua	awfy	600	default					29
+5	7	512.384000	ms	total	Towers	YkLua	awfy	600	default					29
+5	8	516.038000	ms	total	Towers	YkLua	awfy	600	default					29
+5	9	512.018000	ms	total	Towers	YkLua	awfy	600	default					29
+5	10	514.447000	ms	total	Towers	YkLua	awfy	600	default					29
+# benchmark: 30={"name":"fannkuchredux","command":"fannkuchredux","runDetails":{"invocations":5,"iterations":10,"minIterationTime":200,"maxInvocationTime":600,"execute_exclusively":true,"retries_after_failure":0,"env":{"LUA_PATH":"?.lua;../../awfy/Lua/?.lua"}},"suite":{"name":"cbgame","command":" ../../awfy/Lua/harness.lua %(benchmark)s %(iterations)s ","executor":{"name":"YkLua","executable":"yklua","action":"benchmark","runDetails":{"invocations":1,"iterations":1,"minIterationTime":50,"maxInvocationTime":-1,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"variables":{"input_sizes":[""],"cores":[1],"variable_values":[""],"tags":[null]},"path":"/home/ykbench/yk-benchmarks/runs/20261210_030202/yklua/src"},"location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/cbgame/Lua"},"variables":{"input_sizes":[""],"cores":["default"],"variable_values":[""],"tags":[null]},"extra_args":10}
+# run_id: 30={"cmdline":"/home/ykbench/yk-benchmarks/runs/20261210_030202/yklua/src/yklua  ../../awfy/Lua/harness.lua fannkuchredux 10  10","location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/cbgame/Lua","cores":"default","extraArgs":"10","benchmark_id":30}
+1	1	781.210000	ms	total	fannkuchredux	YkLua	cbgame	10	default					30
+1	2	776.567000	ms	total	fannkuchredux	YkLua	cbgame	10	default					30
+1	3	769.891000	ms	total	fannkuchredux	YkLua	cbgame	10	default					30
+1	4	770.431000	ms	total	fannkuchredux	YkLua	cbgame	10	default					30
+1	5	769.651000	ms	total	fannkuchredux	YkLua	cbgame	10	default					30
+1	6	769.754000	ms	total	fannkuchredux	YkLua	cbgame	10	default					30
+1	7	770.582000	ms	total	fannkuchredux	YkLua	cbgame	10	default					30
+1	8	770.368000	ms	total	fannkuchredux	YkLua	cbgame	10	default					30
+1	9	766.875000	ms	total	fannkuchredux	YkLua	cbgame	10	default					30
+1	10	772.002000	ms	total	fannkuchredux	YkLua	cbgame	10	default					30
+2	1	754.670000	ms	total	fannkuchredux	YkLua	cbgame	10	default					30
+2	2	746.741000	ms	total	fannkuchredux	YkLua	cbgame	10	default					30
+2	3	747.273000	ms	total	fannkuchredux	YkLua	cbgame	10	default					30
+2	4	744.599000	ms	total	fannkuchredux	YkLua	cbgame	10	default					30
+2	5	747.631000	ms	total	fannkuchredux	YkLua	cbgame	10	default					30
+2	6	747.965000	ms	total	fannkuchredux	YkLua	cbgame	10	default					30
+2	7	746.497000	ms	total	fannkuchredux	YkLua	cbgame	10	default					30
+2	8	747.142000	ms	total	fannkuchredux	YkLua	cbgame	10	default					30
+2	9	745.853000	ms	total	fannkuchredux	YkLua	cbgame	10	default					30
+2	10	745.824000	ms	total	fannkuchredux	YkLua	cbgame	10	default					30
+3	1	758.546000	ms	total	fannkuchredux	YkLua	cbgame	10	default					30
+3	2	750.309000	ms	total	fannkuchredux	YkLua	cbgame	10	default					30
+3	3	754.067000	ms	total	fannkuchredux	YkLua	cbgame	10	default					30
+3	4	743.772000	ms	total	fannkuchredux	YkLua	cbgame	10	default					30
+3	5	747.705000	ms	total	fannkuchredux	YkLua	cbgame	10	default					30
+3	6	749.785000	ms	total	fannkuchredux	YkLua	cbgame	10	default					30
+3	7	745.739000	ms	total	fannkuchredux	YkLua	cbgame	10	default					30
+3	8	750.447000	ms	total	fannkuchredux	YkLua	cbgame	10	default					30
+3	9	755.837000	ms	total	fannkuchredux	YkLua	cbgame	10	default					30
+3	10	743.694000	ms	total	fannkuchredux	YkLua	cbgame	10	default					30
+4	1	762.101000	ms	total	fannkuchredux	YkLua	cbgame	10	default					30
+4	2	751.057000	ms	total	fannkuchredux	YkLua	cbgame	10	default					30
+4	3	756.850000	ms	total	fannkuchredux	YkLua	cbgame	10	default					30
+4	4	750.969000	ms	total	fannkuchredux	YkLua	cbgame	10	default					30
+4	5	754.098000	ms	total	fannkuchredux	YkLua	cbgame	10	default					30
+4	6	754.605000	ms	total	fannkuchredux	YkLua	cbgame	10	default					30
+4	7	752.359000	ms	total	fannkuchredux	YkLua	cbgame	10	default					30
+4	8	750.907000	ms	total	fannkuchredux	YkLua	cbgame	10	default					30
+4	9	756.038000	ms	total	fannkuchredux	YkLua	cbgame	10	default					30
+4	10	759.420000	ms	total	fannkuchredux	YkLua	cbgame	10	default					30
+5	1	777.511000	ms	total	fannkuchredux	YkLua	cbgame	10	default					30
+5	2	766.581000	ms	total	fannkuchredux	YkLua	cbgame	10	default					30
+5	3	771.153000	ms	total	fannkuchredux	YkLua	cbgame	10	default					30
+5	4	764.830000	ms	total	fannkuchredux	YkLua	cbgame	10	default					30
+5	5	764.816000	ms	total	fannkuchredux	YkLua	cbgame	10	default					30
+5	6	763.549000	ms	total	fannkuchredux	YkLua	cbgame	10	default					30
+5	7	768.275000	ms	total	fannkuchredux	YkLua	cbgame	10	default					30
+5	8	764.186000	ms	total	fannkuchredux	YkLua	cbgame	10	default					30
+5	9	764.425000	ms	total	fannkuchredux	YkLua	cbgame	10	default					30
+5	10	767.665000	ms	total	fannkuchredux	YkLua	cbgame	10	default					30
+# benchmark: 31={"name":"Sieve","command":"Sieve","runDetails":{"invocations":5,"iterations":10,"minIterationTime":200,"maxInvocationTime":600,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"suite":{"name":"awfy","command":" harness.lua %(benchmark)s %(iterations)s ","executor":{"name":"Lua","executable":"lua","action":"benchmark","runDetails":{"invocations":1,"iterations":1,"minIterationTime":50,"maxInvocationTime":-1,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"variables":{"input_sizes":[""],"cores":[1],"variable_values":[""],"tags":[null]},"path":"/home/ykbench/yk-benchmarks/runs/20261210_030202/lua/src"},"location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/awfy/Lua"},"variables":{"input_sizes":[""],"cores":["default"],"variable_values":[""],"tags":[null]},"extra_args":3000}
+# run_id: 31={"cmdline":"/home/ykbench/yk-benchmarks/runs/20261210_030202/lua/src/lua  harness.lua Sieve 10  3000","location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/awfy/Lua","cores":"default","extraArgs":"3000","benchmark_id":31}
+1	1	754.261000	ms	total	Sieve	Lua	awfy	3000	default					31
+1	2	746.424000	ms	total	Sieve	Lua	awfy	3000	default					31
+1	3	749.924000	ms	total	Sieve	Lua	awfy	3000	default					31
+1	4	739.314000	ms	total	Sieve	Lua	awfy	3000	default					31
+1	5	749.874000	ms	total	Sieve	Lua	awfy	3000	default					31
+1	6	747.544000	ms	total	Sieve	Lua	awfy	3000	default					31
+1	7	747.548000	ms	total	Sieve	Lua	awfy	3000	default					31
+1	8	743.883000	ms	total	Sieve	Lua	awfy	3000	default					31
+1	9	750.096000	ms	total	Sieve	Lua	awfy	3000	default					31
+1	10	743.171000	ms	total	Sieve	Lua	awfy	3000	default					31
+2	1	745.996000	ms	total	Sieve	Lua	awfy	3000	default					31
+2	2	759.158000	ms	total	Sieve	Lua	awfy	3000	default					31
+2	3	783.870000	ms	total	Sieve	Lua	awfy	3000	default					31
+2	4	774.597000	ms	total	Sieve	Lua	awfy	3000	default					31
+2	5	789.029000	ms	total	Sieve	Lua	awfy	3000	default					31
+2	6	763.455000	ms	total	Sieve	Lua	awfy	3000	default					31
+2	7	766.817000	ms	total	Sieve	Lua	awfy	3000	default					31
+2	8	784.371000	ms	total	Sieve	Lua	awfy	3000	default					31
+2	9	798.267000	ms	total	Sieve	Lua	awfy	3000	default					31
+2	10	797.582000	ms	total	Sieve	Lua	awfy	3000	default					31
+3	1	819.082000	ms	total	Sieve	Lua	awfy	3000	default					31
+3	2	842.862000	ms	total	Sieve	Lua	awfy	3000	default					31
+3	3	836.652000	ms	total	Sieve	Lua	awfy	3000	default					31
+3	4	838.543000	ms	total	Sieve	Lua	awfy	3000	default					31
+3	5	841.429000	ms	total	Sieve	Lua	awfy	3000	default					31
+3	6	842.464000	ms	total	Sieve	Lua	awfy	3000	default					31
+3	7	804.865000	ms	total	Sieve	Lua	awfy	3000	default					31
+3	8	791.935000	ms	total	Sieve	Lua	awfy	3000	default					31
+3	9	805.154000	ms	total	Sieve	Lua	awfy	3000	default					31
+3	10	803.088000	ms	total	Sieve	Lua	awfy	3000	default					31
+4	1	748.679000	ms	total	Sieve	Lua	awfy	3000	default					31
+4	2	745.211000	ms	total	Sieve	Lua	awfy	3000	default					31
+4	3	737.829000	ms	total	Sieve	Lua	awfy	3000	default					31
+4	4	748.444000	ms	total	Sieve	Lua	awfy	3000	default					31
+4	5	741.695000	ms	total	Sieve	Lua	awfy	3000	default					31
+4	6	768.025000	ms	total	Sieve	Lua	awfy	3000	default					31
+4	7	762.371000	ms	total	Sieve	Lua	awfy	3000	default					31
+4	8	739.618000	ms	total	Sieve	Lua	awfy	3000	default					31
+4	9	732.630000	ms	total	Sieve	Lua	awfy	3000	default					31
+4	10	746.450000	ms	total	Sieve	Lua	awfy	3000	default					31
+5	1	757.526000	ms	total	Sieve	Lua	awfy	3000	default					31
+5	2	753.251000	ms	total	Sieve	Lua	awfy	3000	default					31
+5	3	745.598000	ms	total	Sieve	Lua	awfy	3000	default					31
+5	4	757.068000	ms	total	Sieve	Lua	awfy	3000	default					31
+5	5	746.465000	ms	total	Sieve	Lua	awfy	3000	default					31
+5	6	743.642000	ms	total	Sieve	Lua	awfy	3000	default					31
+5	7	747.708000	ms	total	Sieve	Lua	awfy	3000	default					31
+5	8	759.794000	ms	total	Sieve	Lua	awfy	3000	default					31
+5	9	749.813000	ms	total	Sieve	Lua	awfy	3000	default					31
+5	10	752.368000	ms	total	Sieve	Lua	awfy	3000	default					31
+# benchmark: 32={"name":"knucleotide","command":"knucleotide","runDetails":{"invocations":5,"iterations":10,"minIterationTime":200,"maxInvocationTime":600,"execute_exclusively":true,"retries_after_failure":0,"env":{"LUA_PATH":"?.lua;../../awfy/Lua/?.lua"}},"suite":{"name":"cbgame","command":" ../../awfy/Lua/harness.lua %(benchmark)s %(iterations)s ","executor":{"name":"Lua","executable":"lua","action":"benchmark","runDetails":{"invocations":1,"iterations":1,"minIterationTime":50,"maxInvocationTime":-1,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"variables":{"input_sizes":[""],"cores":[1],"variable_values":[""],"tags":[null]},"path":"/home/ykbench/yk-benchmarks/runs/20261210_030202/lua/src"},"location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/cbgame/Lua"},"variables":{"input_sizes":[""],"cores":["default"],"variable_values":[""],"tags":[null]}}
+# run_id: 32={"cmdline":"/home/ykbench/yk-benchmarks/runs/20261210_030202/lua/src/lua  ../../awfy/Lua/harness.lua knucleotide 10","location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/cbgame/Lua","cores":"default","benchmark_id":32}
+1	1	1479.535000	ms	total	knucleotide	Lua	cbgame		default					32
+1	2	1464.348000	ms	total	knucleotide	Lua	cbgame		default					32
+1	3	1462.986000	ms	total	knucleotide	Lua	cbgame		default					32
+1	4	1478.370000	ms	total	knucleotide	Lua	cbgame		default					32
+1	5	1476.469000	ms	total	knucleotide	Lua	cbgame		default					32
+1	6	1465.059000	ms	total	knucleotide	Lua	cbgame		default					32
+1	7	1471.762000	ms	total	knucleotide	Lua	cbgame		default					32
+1	8	1467.262000	ms	total	knucleotide	Lua	cbgame		default					32
+1	9	1470.642000	ms	total	knucleotide	Lua	cbgame		default					32
+1	10	1467.916000	ms	total	knucleotide	Lua	cbgame		default					32
+2	1	1517.187000	ms	total	knucleotide	Lua	cbgame		default					32
+2	2	1494.247000	ms	total	knucleotide	Lua	cbgame		default					32
+2	3	1503.563000	ms	total	knucleotide	Lua	cbgame		default					32
+2	4	1499.687000	ms	total	knucleotide	Lua	cbgame		default					32
+2	5	1493.005000	ms	total	knucleotide	Lua	cbgame		default					32
+2	6	1509.985000	ms	total	knucleotide	Lua	cbgame		default					32
+2	7	1503.787000	ms	total	knucleotide	Lua	cbgame		default					32
+2	8	1490.938000	ms	total	knucleotide	Lua	cbgame		default					32
+2	9	1479.480000	ms	total	knucleotide	Lua	cbgame		default					32
+2	10	1484.327000	ms	total	knucleotide	Lua	cbgame		default					32
+3	1	1479.166000	ms	total	knucleotide	Lua	cbgame		default					32
+3	2	1473.816000	ms	total	knucleotide	Lua	cbgame		default					32
+3	3	1466.650000	ms	total	knucleotide	Lua	cbgame		default					32
+3	4	1467.627000	ms	total	knucleotide	Lua	cbgame		default					32
+3	5	1462.006000	ms	total	knucleotide	Lua	cbgame		default					32
+3	6	1454.639000	ms	total	knucleotide	Lua	cbgame		default					32
+3	7	1458.359000	ms	total	knucleotide	Lua	cbgame		default					32
+3	8	1448.553000	ms	total	knucleotide	Lua	cbgame		default					32
+3	9	1449.672000	ms	total	knucleotide	Lua	cbgame		default					32
+3	10	1445.763000	ms	total	knucleotide	Lua	cbgame		default					32
+4	1	1478.223000	ms	total	knucleotide	Lua	cbgame		default					32
+4	2	1458.588000	ms	total	knucleotide	Lua	cbgame		default					32
+4	3	1457.006000	ms	total	knucleotide	Lua	cbgame		default					32
+4	4	1460.831000	ms	total	knucleotide	Lua	cbgame		default					32
+4	5	1463.594000	ms	total	knucleotide	Lua	cbgame		default					32
+4	6	1457.968000	ms	total	knucleotide	Lua	cbgame		default					32
+4	7	1466.004000	ms	total	knucleotide	Lua	cbgame		default					32
+4	8	1463.928000	ms	total	knucleotide	Lua	cbgame		default					32
+4	9	1462.496000	ms	total	knucleotide	Lua	cbgame		default					32
+4	10	1457.791000	ms	total	knucleotide	Lua	cbgame		default					32
+5	1	1480.254000	ms	total	knucleotide	Lua	cbgame		default					32
+5	2	1467.137000	ms	total	knucleotide	Lua	cbgame		default					32
+5	3	1470.123000	ms	total	knucleotide	Lua	cbgame		default					32
+5	4	1472.779000	ms	total	knucleotide	Lua	cbgame		default					32
+5	5	1467.220000	ms	total	knucleotide	Lua	cbgame		default					32
+5	6	1465.423000	ms	total	knucleotide	Lua	cbgame		default					32
+5	7	1459.491000	ms	total	knucleotide	Lua	cbgame		default					32
+5	8	1456.573000	ms	total	knucleotide	Lua	cbgame		default					32
+5	9	1463.542000	ms	total	knucleotide	Lua	cbgame		default					32
+5	10	1457.162000	ms	total	knucleotide	Lua	cbgame		default					32
+# benchmark: 33={"name":"Richards","command":"Richards","runDetails":{"invocations":5,"iterations":10,"minIterationTime":200,"maxInvocationTime":600,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"suite":{"name":"awfy","command":" harness.lua %(benchmark)s %(iterations)s ","executor":{"name":"Lua","executable":"lua","action":"benchmark","runDetails":{"invocations":1,"iterations":1,"minIterationTime":50,"maxInvocationTime":-1,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"variables":{"input_sizes":[""],"cores":[1],"variable_values":[""],"tags":[null]},"path":"/home/ykbench/yk-benchmarks/runs/20261210_030202/lua/src"},"location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/awfy/Lua"},"variables":{"input_sizes":[""],"cores":["default"],"variable_values":[""],"tags":[null]},"extra_args":100}
+# run_id: 33={"cmdline":"/home/ykbench/yk-benchmarks/runs/20261210_030202/lua/src/lua  harness.lua Richards 10  100","location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/awfy/Lua","cores":"default","extraArgs":"100","benchmark_id":33}
+1	1	4116.847000	ms	total	Richards	Lua	awfy	100	default					33
+1	2	4112.838000	ms	total	Richards	Lua	awfy	100	default					33
+1	3	4108.924000	ms	total	Richards	Lua	awfy	100	default					33
+1	4	4120.385000	ms	total	Richards	Lua	awfy	100	default					33
+1	5	4121.911000	ms	total	Richards	Lua	awfy	100	default					33
+1	6	4114.487000	ms	total	Richards	Lua	awfy	100	default					33
+1	7	4101.059000	ms	total	Richards	Lua	awfy	100	default					33
+1	8	4119.856000	ms	total	Richards	Lua	awfy	100	default					33
+1	9	4102.609000	ms	total	Richards	Lua	awfy	100	default					33
+1	10	4101.585000	ms	total	Richards	Lua	awfy	100	default					33
+2	1	4202.435000	ms	total	Richards	Lua	awfy	100	default					33
+2	2	4176.553000	ms	total	Richards	Lua	awfy	100	default					33
+2	3	4184.695000	ms	total	Richards	Lua	awfy	100	default					33
+2	4	4176.991000	ms	total	Richards	Lua	awfy	100	default					33
+2	5	4172.929000	ms	total	Richards	Lua	awfy	100	default					33
+2	6	4174.813000	ms	total	Richards	Lua	awfy	100	default					33
+2	7	4171.391000	ms	total	Richards	Lua	awfy	100	default					33
+2	8	4189.576000	ms	total	Richards	Lua	awfy	100	default					33
+2	9	4189.950000	ms	total	Richards	Lua	awfy	100	default					33
+2	10	4194.287000	ms	total	Richards	Lua	awfy	100	default					33
+3	1	4209.993000	ms	total	Richards	Lua	awfy	100	default					33
+3	2	4203.939000	ms	total	Richards	Lua	awfy	100	default					33
+3	3	4204.582000	ms	total	Richards	Lua	awfy	100	default					33
+3	4	4190.858000	ms	total	Richards	Lua	awfy	100	default					33
+3	5	4201.072000	ms	total	Richards	Lua	awfy	100	default					33
+3	6	4200.143000	ms	total	Richards	Lua	awfy	100	default					33
+3	7	4202.803000	ms	total	Richards	Lua	awfy	100	default					33
+3	8	4198.047000	ms	total	Richards	Lua	awfy	100	default					33
+3	9	4192.468000	ms	total	Richards	Lua	awfy	100	default					33
+3	10	4194.634000	ms	total	Richards	Lua	awfy	100	default					33
+4	1	4242.176000	ms	total	Richards	Lua	awfy	100	default					33
+4	2	4242.696000	ms	total	Richards	Lua	awfy	100	default					33
+4	3	4233.961000	ms	total	Richards	Lua	awfy	100	default					33
+4	4	4231.508000	ms	total	Richards	Lua	awfy	100	default					33
+4	5	4227.641000	ms	total	Richards	Lua	awfy	100	default					33
+4	6	4240.553000	ms	total	Richards	Lua	awfy	100	default					33
+4	7	4218.321000	ms	total	Richards	Lua	awfy	100	default					33
+4	8	4222.891000	ms	total	Richards	Lua	awfy	100	default					33
+4	9	4231.503000	ms	total	Richards	Lua	awfy	100	default					33
+4	10	4236.765000	ms	total	Richards	Lua	awfy	100	default					33
+5	1	4269.663000	ms	total	Richards	Lua	awfy	100	default					33
+5	2	4263.657000	ms	total	Richards	Lua	awfy	100	default					33
+5	3	4263.127000	ms	total	Richards	Lua	awfy	100	default					33
+5	4	4265.082000	ms	total	Richards	Lua	awfy	100	default					33
+5	5	4264.670000	ms	total	Richards	Lua	awfy	100	default					33
+5	6	4257.339000	ms	total	Richards	Lua	awfy	100	default					33
+5	7	4276.387000	ms	total	Richards	Lua	awfy	100	default					33
+5	8	4266.349000	ms	total	Richards	Lua	awfy	100	default					33
+5	9	4238.984000	ms	total	Richards	Lua	awfy	100	default					33
+5	10	4225.714000	ms	total	Richards	Lua	awfy	100	default					33
+# benchmark: 34={"name":"List","command":"List","runDetails":{"invocations":5,"iterations":10,"minIterationTime":200,"maxInvocationTime":600,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"suite":{"name":"awfy","command":" harness.lua %(benchmark)s %(iterations)s ","executor":{"name":"YkLua","executable":"yklua","action":"benchmark","runDetails":{"invocations":1,"iterations":1,"minIterationTime":50,"maxInvocationTime":-1,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"variables":{"input_sizes":[""],"cores":[1],"variable_values":[""],"tags":[null]},"path":"/home/ykbench/yk-benchmarks/runs/20261210_030202/yklua/src"},"location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/awfy/Lua"},"variables":{"input_sizes":[""],"cores":["default"],"variable_values":[""],"tags":[null]},"extra_args":1500}
+# run_id: 34={"cmdline":"/home/ykbench/yk-benchmarks/runs/20261210_030202/yklua/src/yklua  harness.lua List 10  1500","location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/awfy/Lua","cores":"default","extraArgs":"1500","benchmark_id":34}
+1	1	490.442000	ms	total	List	YkLua	awfy	1500	default					34
+1	2	479.060000	ms	total	List	YkLua	awfy	1500	default					34
+1	3	481.757000	ms	total	List	YkLua	awfy	1500	default					34
+1	4	480.938000	ms	total	List	YkLua	awfy	1500	default					34
+1	5	480.758000	ms	total	List	YkLua	awfy	1500	default					34
+1	6	478.225000	ms	total	List	YkLua	awfy	1500	default					34
+1	7	481.243000	ms	total	List	YkLua	awfy	1500	default					34
+1	8	480.266000	ms	total	List	YkLua	awfy	1500	default					34
+1	9	480.859000	ms	total	List	YkLua	awfy	1500	default					34
+1	10	480.374000	ms	total	List	YkLua	awfy	1500	default					34
+2	1	472.904000	ms	total	List	YkLua	awfy	1500	default					34
+2	2	462.595000	ms	total	List	YkLua	awfy	1500	default					34
+2	3	465.324000	ms	total	List	YkLua	awfy	1500	default					34
+2	4	465.590000	ms	total	List	YkLua	awfy	1500	default					34
+2	5	463.830000	ms	total	List	YkLua	awfy	1500	default					34
+2	6	463.279000	ms	total	List	YkLua	awfy	1500	default					34
+2	7	463.979000	ms	total	List	YkLua	awfy	1500	default					34
+2	8	464.603000	ms	total	List	YkLua	awfy	1500	default					34
+2	9	463.887000	ms	total	List	YkLua	awfy	1500	default					34
+2	10	466.747000	ms	total	List	YkLua	awfy	1500	default					34
+3	1	615.749000	ms	total	List	YkLua	awfy	1500	default					34
+3	2	609.485000	ms	total	List	YkLua	awfy	1500	default					34
+3	3	612.588000	ms	total	List	YkLua	awfy	1500	default					34
+3	4	611.895000	ms	total	List	YkLua	awfy	1500	default					34
+3	5	613.724000	ms	total	List	YkLua	awfy	1500	default					34
+3	6	611.206000	ms	total	List	YkLua	awfy	1500	default					34
+3	7	612.943000	ms	total	List	YkLua	awfy	1500	default					34
+3	8	611.612000	ms	total	List	YkLua	awfy	1500	default					34
+3	9	613.438000	ms	total	List	YkLua	awfy	1500	default					34
+3	10	611.998000	ms	total	List	YkLua	awfy	1500	default					34
+4	1	492.455000	ms	total	List	YkLua	awfy	1500	default					34
+4	2	486.251000	ms	total	List	YkLua	awfy	1500	default					34
+4	3	484.774000	ms	total	List	YkLua	awfy	1500	default					34
+4	4	485.769000	ms	total	List	YkLua	awfy	1500	default					34
+4	5	484.962000	ms	total	List	YkLua	awfy	1500	default					34
+4	6	486.314000	ms	total	List	YkLua	awfy	1500	default					34
+4	7	485.584000	ms	total	List	YkLua	awfy	1500	default					34
+4	8	483.640000	ms	total	List	YkLua	awfy	1500	default					34
+4	9	486.726000	ms	total	List	YkLua	awfy	1500	default					34
+4	10	484.475000	ms	total	List	YkLua	awfy	1500	default					34
+5	1	489.429000	ms	total	List	YkLua	awfy	1500	default					34
+5	2	482.686000	ms	total	List	YkLua	awfy	1500	default					34
+5	3	478.869000	ms	total	List	YkLua	awfy	1500	default					34
+5	4	481.997000	ms	total	List	YkLua	awfy	1500	default					34
+5	5	480.013000	ms	total	List	YkLua	awfy	1500	default					34
+5	6	480.990000	ms	total	List	YkLua	awfy	1500	default					34
+5	7	482.294000	ms	total	List	YkLua	awfy	1500	default					34
+5	8	480.063000	ms	total	List	YkLua	awfy	1500	default					34
+5	9	479.375000	ms	total	List	YkLua	awfy	1500	default					34
+5	10	479.561000	ms	total	List	YkLua	awfy	1500	default					34
+# benchmark: 35={"name":"NBody","command":"NBody","runDetails":{"invocations":5,"iterations":10,"minIterationTime":200,"maxInvocationTime":600,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"suite":{"name":"awfy","command":" harness.lua %(benchmark)s %(iterations)s ","executor":{"name":"YkLua","executable":"yklua","action":"benchmark","runDetails":{"invocations":1,"iterations":1,"minIterationTime":50,"maxInvocationTime":-1,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"variables":{"input_sizes":[""],"cores":[1],"variable_values":[""],"tags":[null]},"path":"/home/ykbench/yk-benchmarks/runs/20261210_030202/yklua/src"},"location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/awfy/Lua"},"variables":{"input_sizes":[""],"cores":["default"],"variable_values":[""],"tags":[null]},"extra_args":250000}
+# run_id: 35={"cmdline":"/home/ykbench/yk-benchmarks/runs/20261210_030202/yklua/src/yklua  harness.lua NBody 10  250000","location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/awfy/Lua","cores":"default","extraArgs":"250000","benchmark_id":35}
+1	1	368.327000	ms	total	NBody	YkLua	awfy	250000	default					35
+1	2	358.604000	ms	total	NBody	YkLua	awfy	250000	default					35
+1	3	358.271000	ms	total	NBody	YkLua	awfy	250000	default					35
+1	4	357.589000	ms	total	NBody	YkLua	awfy	250000	default					35
+1	5	359.745000	ms	total	NBody	YkLua	awfy	250000	default					35
+1	6	359.717000	ms	total	NBody	YkLua	awfy	250000	default					35
+1	7	358.306000	ms	total	NBody	YkLua	awfy	250000	default					35
+1	8	359.695000	ms	total	NBody	YkLua	awfy	250000	default					35
+1	9	357.055000	ms	total	NBody	YkLua	awfy	250000	default					35
+1	10	356.881000	ms	total	NBody	YkLua	awfy	250000	default					35
+2	1	347.224000	ms	total	NBody	YkLua	awfy	250000	default					35
+2	2	338.784000	ms	total	NBody	YkLua	awfy	250000	default					35
+2	3	340.551000	ms	total	NBody	YkLua	awfy	250000	default					35
+2	4	339.756000	ms	total	NBody	YkLua	awfy	250000	default					35
+2	5	339.596000	ms	total	NBody	YkLua	awfy	250000	default					35
+2	6	337.963000	ms	total	NBody	YkLua	awfy	250000	default					35
+2	7	337.471000	ms	total	NBody	YkLua	awfy	250000	default					35
+2	8	339.856000	ms	total	NBody	YkLua	awfy	250000	default					35
+2	9	340.105000	ms	total	NBody	YkLua	awfy	250000	default					35
+2	10	339.791000	ms	total	NBody	YkLua	awfy	250000	default					35
+3	1	350.121000	ms	total	NBody	YkLua	awfy	250000	default					35
+3	2	339.843000	ms	total	NBody	YkLua	awfy	250000	default					35
+3	3	337.840000	ms	total	NBody	YkLua	awfy	250000	default					35
+3	4	343.471000	ms	total	NBody	YkLua	awfy	250000	default					35
+3	5	342.398000	ms	total	NBody	YkLua	awfy	250000	default					35
+3	6	339.892000	ms	total	NBody	YkLua	awfy	250000	default					35
+3	7	339.701000	ms	total	NBody	YkLua	awfy	250000	default					35
+3	8	341.880000	ms	total	NBody	YkLua	awfy	250000	default					35
+3	9	340.976000	ms	total	NBody	YkLua	awfy	250000	default					35
+3	10	340.770000	ms	total	NBody	YkLua	awfy	250000	default					35
+4	1	372.501000	ms	total	NBody	YkLua	awfy	250000	default					35
+4	2	360.078000	ms	total	NBody	YkLua	awfy	250000	default					35
+4	3	363.259000	ms	total	NBody	YkLua	awfy	250000	default					35
+4	4	364.844000	ms	total	NBody	YkLua	awfy	250000	default					35
+4	5	364.694000	ms	total	NBody	YkLua	awfy	250000	default					35
+4	6	364.332000	ms	total	NBody	YkLua	awfy	250000	default					35
+4	7	365.928000	ms	total	NBody	YkLua	awfy	250000	default					35
+4	8	362.423000	ms	total	NBody	YkLua	awfy	250000	default					35
+4	9	365.517000	ms	total	NBody	YkLua	awfy	250000	default					35
+4	10	363.325000	ms	total	NBody	YkLua	awfy	250000	default					35
+5	1	337.632000	ms	total	NBody	YkLua	awfy	250000	default					35
+5	2	323.901000	ms	total	NBody	YkLua	awfy	250000	default					35
+5	3	327.533000	ms	total	NBody	YkLua	awfy	250000	default					35
+5	4	325.996000	ms	total	NBody	YkLua	awfy	250000	default					35
+5	5	324.702000	ms	total	NBody	YkLua	awfy	250000	default					35
+5	6	325.773000	ms	total	NBody	YkLua	awfy	250000	default					35
+5	7	327.305000	ms	total	NBody	YkLua	awfy	250000	default					35
+5	8	325.508000	ms	total	NBody	YkLua	awfy	250000	default					35
+5	9	327.362000	ms	total	NBody	YkLua	awfy	250000	default					35
+5	10	326.370000	ms	total	NBody	YkLua	awfy	250000	default					35
+# benchmark: 36={"name":"Heightmap","command":"Heightmap","runDetails":{"invocations":5,"iterations":10,"minIterationTime":200,"maxInvocationTime":600,"execute_exclusively":true,"retries_after_failure":0,"env":{"LUA_PATH":"?.lua;../../awfy/Lua/?.lua"}},"suite":{"name":"realworld","command":" ../../awfy/Lua/harness.lua %(benchmark)s %(iterations)s ","executor":{"name":"Lua","executable":"lua","action":"benchmark","runDetails":{"invocations":1,"iterations":1,"minIterationTime":50,"maxInvocationTime":-1,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"variables":{"input_sizes":[""],"cores":[1],"variable_values":[""],"tags":[null]},"path":"/home/ykbench/yk-benchmarks/runs/20261210_030202/lua/src"},"location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/realworld/Lua"},"variables":{"input_sizes":[""],"cores":["default"],"variable_values":[""],"tags":[null]},"extra_args":2000}
+# run_id: 36={"cmdline":"/home/ykbench/yk-benchmarks/runs/20261210_030202/lua/src/lua  ../../awfy/Lua/harness.lua Heightmap 10  2000","location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/realworld/Lua","cores":"default","extraArgs":"2000","benchmark_id":36}
+1	1	1418.338000	ms	total	Heightmap	Lua	realworld	2000	default					36
+1	2	1391.764000	ms	total	Heightmap	Lua	realworld	2000	default					36
+1	3	1417.798000	ms	total	Heightmap	Lua	realworld	2000	default					36
+1	4	1402.761000	ms	total	Heightmap	Lua	realworld	2000	default					36
+1	5	1403.685000	ms	total	Heightmap	Lua	realworld	2000	default					36
+1	6	1403.071000	ms	total	Heightmap	Lua	realworld	2000	default					36
+1	7	1416.475000	ms	total	Heightmap	Lua	realworld	2000	default					36
+1	8	1408.538000	ms	total	Heightmap	Lua	realworld	2000	default					36
+1	9	1410.084000	ms	total	Heightmap	Lua	realworld	2000	default					36
+1	10	1396.729000	ms	total	Heightmap	Lua	realworld	2000	default					36
+2	1	1386.810000	ms	total	Heightmap	Lua	realworld	2000	default					36
+2	2	1383.200000	ms	total	Heightmap	Lua	realworld	2000	default					36
+2	3	1393.577000	ms	total	Heightmap	Lua	realworld	2000	default					36
+2	4	1381.013000	ms	total	Heightmap	Lua	realworld	2000	default					36
+2	5	1384.862000	ms	total	Heightmap	Lua	realworld	2000	default					36
+2	6	1384.063000	ms	total	Heightmap	Lua	realworld	2000	default					36
+2	7	1384.037000	ms	total	Heightmap	Lua	realworld	2000	default					36
+2	8	1382.879000	ms	total	Heightmap	Lua	realworld	2000	default					36
+2	9	1396.180000	ms	total	Heightmap	Lua	realworld	2000	default					36
+2	10	1381.322000	ms	total	Heightmap	Lua	realworld	2000	default					36
+3	1	1375.079000	ms	total	Heightmap	Lua	realworld	2000	default					36
+3	2	1386.497000	ms	total	Heightmap	Lua	realworld	2000	default					36
+3	3	1390.680000	ms	total	Heightmap	Lua	realworld	2000	default					36
+3	4	1384.235000	ms	total	Heightmap	Lua	realworld	2000	default					36
+3	5	1379.349000	ms	total	Heightmap	Lua	realworld	2000	default					36
+3	6	1382.444000	ms	total	Heightmap	Lua	realworld	2000	default					36
+3	7	1375.726000	ms	total	Heightmap	Lua	realworld	2000	default					36
+3	8	1373.047000	ms	total	Heightmap	Lua	realworld	2000	default					36
+3	9	1394.156000	ms	total	Heightmap	Lua	realworld	2000	default					36
+3	10	1368.480000	ms	total	Heightmap	Lua	realworld	2000	default					36
+4	1	1389.010000	ms	total	Heightmap	Lua	realworld	2000	default					36
+4	2	1386.960000	ms	total	Heightmap	Lua	realworld	2000	default					36
+4	3	1376.260000	ms	total	Heightmap	Lua	realworld	2000	default					36
+4	4	1375.472000	ms	total	Heightmap	Lua	realworld	2000	default					36
+4	5	1376.468000	ms	total	Heightmap	Lua	realworld	2000	default					36
+4	6	1393.664000	ms	total	Heightmap	Lua	realworld	2000	default					36
+4	7	1381.950000	ms	total	Heightmap	Lua	realworld	2000	default					36
+4	8	1383.274000	ms	total	Heightmap	Lua	realworld	2000	default					36
+4	9	1373.779000	ms	total	Heightmap	Lua	realworld	2000	default					36
+4	10	1367.016000	ms	total	Heightmap	Lua	realworld	2000	default					36
+5	1	1386.731000	ms	total	Heightmap	Lua	realworld	2000	default					36
+5	2	1384.566000	ms	total	Heightmap	Lua	realworld	2000	default					36
+5	3	1373.855000	ms	total	Heightmap	Lua	realworld	2000	default					36
+5	4	1364.525000	ms	total	Heightmap	Lua	realworld	2000	default					36
+5	5	1368.329000	ms	total	Heightmap	Lua	realworld	2000	default					36
+5	6	1378.414000	ms	total	Heightmap	Lua	realworld	2000	default					36
+5	7	1387.889000	ms	total	Heightmap	Lua	realworld	2000	default					36
+5	8	1382.259000	ms	total	Heightmap	Lua	realworld	2000	default					36
+5	9	1375.192000	ms	total	Heightmap	Lua	realworld	2000	default					36
+5	10	1385.212000	ms	total	Heightmap	Lua	realworld	2000	default					36
+# benchmark: 37={"name":"Heightmap","command":"Heightmap","runDetails":{"invocations":5,"iterations":10,"minIterationTime":200,"maxInvocationTime":600,"execute_exclusively":true,"retries_after_failure":0,"env":{"LUA_PATH":"?.lua;../../awfy/Lua/?.lua"}},"suite":{"name":"realworld","command":" ../../awfy/Lua/harness.lua %(benchmark)s %(iterations)s ","executor":{"name":"YkLua","executable":"yklua","action":"benchmark","runDetails":{"invocations":1,"iterations":1,"minIterationTime":50,"maxInvocationTime":-1,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"variables":{"input_sizes":[""],"cores":[1],"variable_values":[""],"tags":[null]},"path":"/home/ykbench/yk-benchmarks/runs/20261210_030202/yklua/src"},"location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/realworld/Lua"},"variables":{"input_sizes":[""],"cores":["default"],"variable_values":[""],"tags":[null]},"extra_args":2000}
+# run_id: 37={"cmdline":"/home/ykbench/yk-benchmarks/runs/20261210_030202/yklua/src/yklua  ../../awfy/Lua/harness.lua Heightmap 10  2000","location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/realworld/Lua","cores":"default","extraArgs":"2000","benchmark_id":37}
+1	1	427.522000	ms	total	Heightmap	YkLua	realworld	2000	default					37
+1	2	410.718000	ms	total	Heightmap	YkLua	realworld	2000	default					37
+1	3	410.249000	ms	total	Heightmap	YkLua	realworld	2000	default					37
+1	4	406.058000	ms	total	Heightmap	YkLua	realworld	2000	default					37
+1	5	408.773000	ms	total	Heightmap	YkLua	realworld	2000	default					37
+1	6	409.119000	ms	total	Heightmap	YkLua	realworld	2000	default					37
+1	7	414.838000	ms	total	Heightmap	YkLua	realworld	2000	default					37
+1	8	406.813000	ms	total	Heightmap	YkLua	realworld	2000	default					37
+1	9	407.932000	ms	total	Heightmap	YkLua	realworld	2000	default					37
+1	10	406.467000	ms	total	Heightmap	YkLua	realworld	2000	default					37
+2	1	436.591000	ms	total	Heightmap	YkLua	realworld	2000	default					37
+2	2	420.331000	ms	total	Heightmap	YkLua	realworld	2000	default					37
+2	3	417.359000	ms	total	Heightmap	YkLua	realworld	2000	default					37
+2	4	411.619000	ms	total	Heightmap	YkLua	realworld	2000	default					37
+2	5	414.062000	ms	total	Heightmap	YkLua	realworld	2000	default					37
+2	6	416.519000	ms	total	Heightmap	YkLua	realworld	2000	default					37
+2	7	421.606000	ms	total	Heightmap	YkLua	realworld	2000	default					37
+2	8	413.676000	ms	total	Heightmap	YkLua	realworld	2000	default					37
+2	9	413.700000	ms	total	Heightmap	YkLua	realworld	2000	default					37
+2	10	413.522000	ms	total	Heightmap	YkLua	realworld	2000	default					37
+3	1	438.514000	ms	total	Heightmap	YkLua	realworld	2000	default					37
+3	2	420.501000	ms	total	Heightmap	YkLua	realworld	2000	default					37
+3	3	420.289000	ms	total	Heightmap	YkLua	realworld	2000	default					37
+3	4	415.630000	ms	total	Heightmap	YkLua	realworld	2000	default					37
+3	5	416.831000	ms	total	Heightmap	YkLua	realworld	2000	default					37
+3	6	418.348000	ms	total	Heightmap	YkLua	realworld	2000	default					37
+3	7	420.173000	ms	total	Heightmap	YkLua	realworld	2000	default					37
+3	8	412.981000	ms	total	Heightmap	YkLua	realworld	2000	default					37
+3	9	414.555000	ms	total	Heightmap	YkLua	realworld	2000	default					37
+3	10	415.649000	ms	total	Heightmap	YkLua	realworld	2000	default					37
+4	1	442.718000	ms	total	Heightmap	YkLua	realworld	2000	default					37
+4	2	422.462000	ms	total	Heightmap	YkLua	realworld	2000	default					37
+4	3	422.690000	ms	total	Heightmap	YkLua	realworld	2000	default					37
+4	4	416.094000	ms	total	Heightmap	YkLua	realworld	2000	default					37
+4	5	419.078000	ms	total	Heightmap	YkLua	realworld	2000	default					37
+4	6	418.745000	ms	total	Heightmap	YkLua	realworld	2000	default					37
+4	7	425.314000	ms	total	Heightmap	YkLua	realworld	2000	default					37
+4	8	419.044000	ms	total	Heightmap	YkLua	realworld	2000	default					37
+4	9	417.724000	ms	total	Heightmap	YkLua	realworld	2000	default					37
+4	10	418.846000	ms	total	Heightmap	YkLua	realworld	2000	default					37
+5	1	453.723000	ms	total	Heightmap	YkLua	realworld	2000	default					37
+5	2	435.519000	ms	total	Heightmap	YkLua	realworld	2000	default					37
+5	3	436.098000	ms	total	Heightmap	YkLua	realworld	2000	default					37
+5	4	430.347000	ms	total	Heightmap	YkLua	realworld	2000	default					37
+5	5	432.981000	ms	total	Heightmap	YkLua	realworld	2000	default					37
+5	6	435.261000	ms	total	Heightmap	YkLua	realworld	2000	default					37
+5	7	439.380000	ms	total	Heightmap	YkLua	realworld	2000	default					37
+5	8	448.249000	ms	total	Heightmap	YkLua	realworld	2000	default					37
+5	9	448.955000	ms	total	Heightmap	YkLua	realworld	2000	default					37
+5	10	446.108000	ms	total	Heightmap	YkLua	realworld	2000	default					37
+# benchmark: 38={"name":"HashIds","command":"HashIds","runDetails":{"invocations":5,"iterations":10,"minIterationTime":200,"maxInvocationTime":600,"execute_exclusively":true,"retries_after_failure":0,"env":{"LUA_PATH":"?.lua;../../awfy/Lua/?.lua"}},"suite":{"name":"realworld","command":" ../../awfy/Lua/harness.lua %(benchmark)s %(iterations)s ","executor":{"name":"YkLua","executable":"yklua","action":"benchmark","runDetails":{"invocations":1,"iterations":1,"minIterationTime":50,"maxInvocationTime":-1,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"variables":{"input_sizes":[""],"cores":[1],"variable_values":[""],"tags":[null]},"path":"/home/ykbench/yk-benchmarks/runs/20261210_030202/yklua/src"},"location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/realworld/Lua"},"variables":{"input_sizes":[""],"cores":["default"],"variable_values":[""],"tags":[null]},"extra_args":6000}
+# run_id: 38={"cmdline":"/home/ykbench/yk-benchmarks/runs/20261210_030202/yklua/src/yklua  ../../awfy/Lua/harness.lua HashIds 10  6000","location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/realworld/Lua","cores":"default","extraArgs":"6000","benchmark_id":38}
+1	1	723.137000	ms	total	HashIds	YkLua	realworld	6000	default					38
+1	2	712.257000	ms	total	HashIds	YkLua	realworld	6000	default					38
+1	3	709.831000	ms	total	HashIds	YkLua	realworld	6000	default					38
+1	4	708.750000	ms	total	HashIds	YkLua	realworld	6000	default					38
+1	5	710.725000	ms	total	HashIds	YkLua	realworld	6000	default					38
+1	6	709.579000	ms	total	HashIds	YkLua	realworld	6000	default					38
+1	7	709.483000	ms	total	HashIds	YkLua	realworld	6000	default					38
+1	8	710.451000	ms	total	HashIds	YkLua	realworld	6000	default					38
+1	9	707.504000	ms	total	HashIds	YkLua	realworld	6000	default					38
+1	10	711.044000	ms	total	HashIds	YkLua	realworld	6000	default					38
+2	1	726.060000	ms	total	HashIds	YkLua	realworld	6000	default					38
+2	2	710.123000	ms	total	HashIds	YkLua	realworld	6000	default					38
+2	3	712.621000	ms	total	HashIds	YkLua	realworld	6000	default					38
+2	4	715.904000	ms	total	HashIds	YkLua	realworld	6000	default					38
+2	5	712.942000	ms	total	HashIds	YkLua	realworld	6000	default					38
+2	6	714.209000	ms	total	HashIds	YkLua	realworld	6000	default					38
+2	7	713.809000	ms	total	HashIds	YkLua	realworld	6000	default					38
+2	8	713.936000	ms	total	HashIds	YkLua	realworld	6000	default					38
+2	9	715.366000	ms	total	HashIds	YkLua	realworld	6000	default					38
+2	10	712.506000	ms	total	HashIds	YkLua	realworld	6000	default					38
+3	1	726.900000	ms	total	HashIds	YkLua	realworld	6000	default					38
+3	2	713.295000	ms	total	HashIds	YkLua	realworld	6000	default					38
+3	3	711.826000	ms	total	HashIds	YkLua	realworld	6000	default					38
+3	4	713.575000	ms	total	HashIds	YkLua	realworld	6000	default					38
+3	5	718.195000	ms	total	HashIds	YkLua	realworld	6000	default					38
+3	6	717.022000	ms	total	HashIds	YkLua	realworld	6000	default					38
+3	7	718.944000	ms	total	HashIds	YkLua	realworld	6000	default					38
+3	8	716.759000	ms	total	HashIds	YkLua	realworld	6000	default					38
+3	9	716.594000	ms	total	HashIds	YkLua	realworld	6000	default					38
+3	10	715.482000	ms	total	HashIds	YkLua	realworld	6000	default					38
+4	1	721.773000	ms	total	HashIds	YkLua	realworld	6000	default					38
+4	2	707.761000	ms	total	HashIds	YkLua	realworld	6000	default					38
+4	3	706.862000	ms	total	HashIds	YkLua	realworld	6000	default					38
+4	4	707.953000	ms	total	HashIds	YkLua	realworld	6000	default					38
+4	5	711.291000	ms	total	HashIds	YkLua	realworld	6000	default					38
+4	6	710.417000	ms	total	HashIds	YkLua	realworld	6000	default					38
+4	7	710.167000	ms	total	HashIds	YkLua	realworld	6000	default					38
+4	8	707.626000	ms	total	HashIds	YkLua	realworld	6000	default					38
+4	9	709.885000	ms	total	HashIds	YkLua	realworld	6000	default					38
+4	10	708.738000	ms	total	HashIds	YkLua	realworld	6000	default					38
+5	1	717.248000	ms	total	HashIds	YkLua	realworld	6000	default					38
+5	2	706.999000	ms	total	HashIds	YkLua	realworld	6000	default					38
+5	3	704.599000	ms	total	HashIds	YkLua	realworld	6000	default					38
+5	4	706.159000	ms	total	HashIds	YkLua	realworld	6000	default					38
+5	5	707.046000	ms	total	HashIds	YkLua	realworld	6000	default					38
+5	6	703.317000	ms	total	HashIds	YkLua	realworld	6000	default					38
+5	7	708.116000	ms	total	HashIds	YkLua	realworld	6000	default					38
+5	8	705.313000	ms	total	HashIds	YkLua	realworld	6000	default					38
+5	9	704.434000	ms	total	HashIds	YkLua	realworld	6000	default					38
+5	10	703.159000	ms	total	HashIds	YkLua	realworld	6000	default					38
+# benchmark: 39={"name":"Permute","command":"Permute","runDetails":{"invocations":5,"iterations":10,"minIterationTime":200,"maxInvocationTime":600,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"suite":{"name":"awfy","command":" harness.lua %(benchmark)s %(iterations)s ","executor":{"name":"Lua","executable":"lua","action":"benchmark","runDetails":{"invocations":1,"iterations":1,"minIterationTime":50,"maxInvocationTime":-1,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"variables":{"input_sizes":[""],"cores":[1],"variable_values":[""],"tags":[null]},"path":"/home/ykbench/yk-benchmarks/runs/20261210_030202/lua/src"},"location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/awfy/Lua"},"variables":{"input_sizes":[""],"cores":["default"],"variable_values":[""],"tags":[null]},"extra_args":1000}
+# run_id: 39={"cmdline":"/home/ykbench/yk-benchmarks/runs/20261210_030202/lua/src/lua  harness.lua Permute 10  1000","location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/awfy/Lua","cores":"default","extraArgs":"1000","benchmark_id":39}
+1	1	1134.713000	ms	total	Permute	Lua	awfy	1000	default					39
+1	2	1135.797000	ms	total	Permute	Lua	awfy	1000	default					39
+1	3	1136.417000	ms	total	Permute	Lua	awfy	1000	default					39
+1	4	1138.709000	ms	total	Permute	Lua	awfy	1000	default					39
+1	5	1136.997000	ms	total	Permute	Lua	awfy	1000	default					39
+1	6	1146.329000	ms	total	Permute	Lua	awfy	1000	default					39
+1	7	1148.094000	ms	total	Permute	Lua	awfy	1000	default					39
+1	8	1140.960000	ms	total	Permute	Lua	awfy	1000	default					39
+1	9	1136.806000	ms	total	Permute	Lua	awfy	1000	default					39
+1	10	1134.561000	ms	total	Permute	Lua	awfy	1000	default					39
+2	1	1054.872000	ms	total	Permute	Lua	awfy	1000	default					39
+2	2	1054.364000	ms	total	Permute	Lua	awfy	1000	default					39
+2	3	1052.117000	ms	total	Permute	Lua	awfy	1000	default					39
+2	4	1057.826000	ms	total	Permute	Lua	awfy	1000	default					39
+2	5	1067.416000	ms	total	Permute	Lua	awfy	1000	default					39
+2	6	1065.556000	ms	total	Permute	Lua	awfy	1000	default					39
+2	7	1065.171000	ms	total	Permute	Lua	awfy	1000	default					39
+2	8	1057.887000	ms	total	Permute	Lua	awfy	1000	default					39
+2	9	1053.142000	ms	total	Permute	Lua	awfy	1000	default					39
+2	10	1047.686000	ms	total	Permute	Lua	awfy	1000	default					39
+3	1	1033.428000	ms	total	Permute	Lua	awfy	1000	default					39
+3	2	1029.792000	ms	total	Permute	Lua	awfy	1000	default					39
+3	3	1034.645000	ms	total	Permute	Lua	awfy	1000	default					39
+3	4	1042.138000	ms	total	Permute	Lua	awfy	1000	default					39
+3	5	1033.091000	ms	total	Permute	Lua	awfy	1000	default					39
+3	6	1042.812000	ms	total	Permute	Lua	awfy	1000	default					39
+3	7	1039.474000	ms	total	Permute	Lua	awfy	1000	default					39
+3	8	1034.740000	ms	total	Permute	Lua	awfy	1000	default					39
+3	9	1038.166000	ms	total	Permute	Lua	awfy	1000	default					39
+3	10	1036.499000	ms	total	Permute	Lua	awfy	1000	default					39
+4	1	1076.229000	ms	total	Permute	Lua	awfy	1000	default					39
+4	2	1078.877000	ms	total	Permute	Lua	awfy	1000	default					39
+4	3	1079.996000	ms	total	Permute	Lua	awfy	1000	default					39
+4	4	1090.288000	ms	total	Permute	Lua	awfy	1000	default					39
+4	5	1081.085000	ms	total	Permute	Lua	awfy	1000	default					39
+4	6	1085.594000	ms	total	Permute	Lua	awfy	1000	default					39
+4	7	1080.659000	ms	total	Permute	Lua	awfy	1000	default					39
+4	8	1076.391000	ms	total	Permute	Lua	awfy	1000	default					39
+4	9	1074.754000	ms	total	Permute	Lua	awfy	1000	default					39
+4	10	1085.347000	ms	total	Permute	Lua	awfy	1000	default					39
+5	1	1066.312000	ms	total	Permute	Lua	awfy	1000	default					39
+5	2	1062.095000	ms	total	Permute	Lua	awfy	1000	default					39
+5	3	1060.759000	ms	total	Permute	Lua	awfy	1000	default					39
+5	4	1063.382000	ms	total	Permute	Lua	awfy	1000	default					39
+5	5	1064.861000	ms	total	Permute	Lua	awfy	1000	default					39
+5	6	1067.777000	ms	total	Permute	Lua	awfy	1000	default					39
+5	7	1066.802000	ms	total	Permute	Lua	awfy	1000	default					39
+5	8	1066.262000	ms	total	Permute	Lua	awfy	1000	default					39
+5	9	1064.558000	ms	total	Permute	Lua	awfy	1000	default					39
+5	10	1063.546000	ms	total	Permute	Lua	awfy	1000	default					39
+# benchmark: 40={"name":"spectralnorm","command":"spectralnorm","runDetails":{"invocations":5,"iterations":10,"minIterationTime":200,"maxInvocationTime":600,"execute_exclusively":true,"retries_after_failure":0,"env":{"LUA_PATH":"?.lua;../../awfy/Lua/?.lua"}},"suite":{"name":"cbgame","command":" ../../awfy/Lua/harness.lua %(benchmark)s %(iterations)s ","executor":{"name":"Lua","executable":"lua","action":"benchmark","runDetails":{"invocations":1,"iterations":1,"minIterationTime":50,"maxInvocationTime":-1,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"variables":{"input_sizes":[""],"cores":[1],"variable_values":[""],"tags":[null]},"path":"/home/ykbench/yk-benchmarks/runs/20261210_030202/lua/src"},"location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/cbgame/Lua"},"variables":{"input_sizes":[""],"cores":["default"],"variable_values":[""],"tags":[null]},"extra_args":1000}
+# run_id: 40={"cmdline":"/home/ykbench/yk-benchmarks/runs/20261210_030202/lua/src/lua  ../../awfy/Lua/harness.lua spectralnorm 10  1000","location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/cbgame/Lua","cores":"default","extraArgs":"1000","benchmark_id":40}
+1	1	2171.648000	ms	total	spectralnorm	Lua	cbgame	1000	default					40
+1	2	2193.331000	ms	total	spectralnorm	Lua	cbgame	1000	default					40
+1	3	2186.195000	ms	total	spectralnorm	Lua	cbgame	1000	default					40
+1	4	2169.071000	ms	total	spectralnorm	Lua	cbgame	1000	default					40
+1	5	2181.030000	ms	total	spectralnorm	Lua	cbgame	1000	default					40
+1	6	2199.106000	ms	total	spectralnorm	Lua	cbgame	1000	default					40
+1	7	2198.362000	ms	total	spectralnorm	Lua	cbgame	1000	default					40
+1	8	2178.052000	ms	total	spectralnorm	Lua	cbgame	1000	default					40
+1	9	2180.819000	ms	total	spectralnorm	Lua	cbgame	1000	default					40
+1	10	2191.142000	ms	total	spectralnorm	Lua	cbgame	1000	default					40
+2	1	2214.500000	ms	total	spectralnorm	Lua	cbgame	1000	default					40
+2	2	2218.593000	ms	total	spectralnorm	Lua	cbgame	1000	default					40
+2	3	2235.860000	ms	total	spectralnorm	Lua	cbgame	1000	default					40
+2	4	2194.256000	ms	total	spectralnorm	Lua	cbgame	1000	default					40
+2	5	2203.778000	ms	total	spectralnorm	Lua	cbgame	1000	default					40
+2	6	2192.045000	ms	total	spectralnorm	Lua	cbgame	1000	default					40
+2	7	2194.229000	ms	total	spectralnorm	Lua	cbgame	1000	default					40
+2	8	2155.914000	ms	total	spectralnorm	Lua	cbgame	1000	default					40
+2	9	2182.257000	ms	total	spectralnorm	Lua	cbgame	1000	default					40
+2	10	2185.117000	ms	total	spectralnorm	Lua	cbgame	1000	default					40
+3	1	2220.027000	ms	total	spectralnorm	Lua	cbgame	1000	default					40
+3	2	2190.073000	ms	total	spectralnorm	Lua	cbgame	1000	default					40
+3	3	2187.553000	ms	total	spectralnorm	Lua	cbgame	1000	default					40
+3	4	2192.412000	ms	total	spectralnorm	Lua	cbgame	1000	default					40
+3	5	2181.984000	ms	total	spectralnorm	Lua	cbgame	1000	default					40
+3	6	2181.826000	ms	total	spectralnorm	Lua	cbgame	1000	default					40
+3	7	2182.865000	ms	total	spectralnorm	Lua	cbgame	1000	default					40
+3	8	2143.035000	ms	total	spectralnorm	Lua	cbgame	1000	default					40
+3	9	2130.193000	ms	total	spectralnorm	Lua	cbgame	1000	default					40
+3	10	2137.746000	ms	total	spectralnorm	Lua	cbgame	1000	default					40
+4	1	2167.384000	ms	total	spectralnorm	Lua	cbgame	1000	default					40
+4	2	2188.178000	ms	total	spectralnorm	Lua	cbgame	1000	default					40
+4	3	2198.136000	ms	total	spectralnorm	Lua	cbgame	1000	default					40
+4	4	2184.350000	ms	total	spectralnorm	Lua	cbgame	1000	default					40
+4	5	2173.984000	ms	total	spectralnorm	Lua	cbgame	1000	default					40
+4	6	2207.329000	ms	total	spectralnorm	Lua	cbgame	1000	default					40
+4	7	2158.548000	ms	total	spectralnorm	Lua	cbgame	1000	default					40
+4	8	2180.011000	ms	total	spectralnorm	Lua	cbgame	1000	default					40
+4	9	2180.139000	ms	total	spectralnorm	Lua	cbgame	1000	default					40
+4	10	2202.839000	ms	total	spectralnorm	Lua	cbgame	1000	default					40
+5	1	2186.587000	ms	total	spectralnorm	Lua	cbgame	1000	default					40
+5	2	2201.297000	ms	total	spectralnorm	Lua	cbgame	1000	default					40
+5	3	2202.377000	ms	total	spectralnorm	Lua	cbgame	1000	default					40
+5	4	2188.141000	ms	total	spectralnorm	Lua	cbgame	1000	default					40
+5	5	2203.193000	ms	total	spectralnorm	Lua	cbgame	1000	default					40
+5	6	2182.763000	ms	total	spectralnorm	Lua	cbgame	1000	default					40
+5	7	2229.257000	ms	total	spectralnorm	Lua	cbgame	1000	default					40
+5	8	2184.696000	ms	total	spectralnorm	Lua	cbgame	1000	default					40
+5	9	2137.860000	ms	total	spectralnorm	Lua	cbgame	1000	default					40
+5	10	2147.849000	ms	total	spectralnorm	Lua	cbgame	1000	default					40
+# benchmark: 41={"name":"Queens","command":"Queens","runDetails":{"invocations":5,"iterations":10,"minIterationTime":200,"maxInvocationTime":600,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"suite":{"name":"awfy","command":" harness.lua %(benchmark)s %(iterations)s ","executor":{"name":"Lua","executable":"lua","action":"benchmark","runDetails":{"invocations":1,"iterations":1,"minIterationTime":50,"maxInvocationTime":-1,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"variables":{"input_sizes":[""],"cores":[1],"variable_values":[""],"tags":[null]},"path":"/home/ykbench/yk-benchmarks/runs/20261210_030202/lua/src"},"location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/awfy/Lua"},"variables":{"input_sizes":[""],"cores":["default"],"variable_values":[""],"tags":[null]},"extra_args":1000}
+# run_id: 41={"cmdline":"/home/ykbench/yk-benchmarks/runs/20261210_030202/lua/src/lua  harness.lua Queens 10  1000","location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/awfy/Lua","cores":"default","extraArgs":"1000","benchmark_id":41}
+1	1	696.540000	ms	total	Queens	Lua	awfy	1000	default					41
+1	2	694.675000	ms	total	Queens	Lua	awfy	1000	default					41
+1	3	697.067000	ms	total	Queens	Lua	awfy	1000	default					41
+1	4	696.187000	ms	total	Queens	Lua	awfy	1000	default					41
+1	5	697.179000	ms	total	Queens	Lua	awfy	1000	default					41
+1	6	695.360000	ms	total	Queens	Lua	awfy	1000	default					41
+1	7	693.586000	ms	total	Queens	Lua	awfy	1000	default					41
+1	8	697.877000	ms	total	Queens	Lua	awfy	1000	default					41
+1	9	697.193000	ms	total	Queens	Lua	awfy	1000	default					41
+1	10	695.302000	ms	total	Queens	Lua	awfy	1000	default					41
+2	1	695.581000	ms	total	Queens	Lua	awfy	1000	default					41
+2	2	694.172000	ms	total	Queens	Lua	awfy	1000	default					41
+2	3	695.710000	ms	total	Queens	Lua	awfy	1000	default					41
+2	4	692.929000	ms	total	Queens	Lua	awfy	1000	default					41
+2	5	699.485000	ms	total	Queens	Lua	awfy	1000	default					41
+2	6	699.448000	ms	total	Queens	Lua	awfy	1000	default					41
+2	7	699.706000	ms	total	Queens	Lua	awfy	1000	default					41
+2	8	696.552000	ms	total	Queens	Lua	awfy	1000	default					41
+2	9	697.805000	ms	total	Queens	Lua	awfy	1000	default					41
+2	10	697.320000	ms	total	Queens	Lua	awfy	1000	default					41
+3	1	676.534000	ms	total	Queens	Lua	awfy	1000	default					41
+3	2	679.501000	ms	total	Queens	Lua	awfy	1000	default					41
+3	3	679.194000	ms	total	Queens	Lua	awfy	1000	default					41
+3	4	675.934000	ms	total	Queens	Lua	awfy	1000	default					41
+3	5	676.727000	ms	total	Queens	Lua	awfy	1000	default					41
+3	6	680.810000	ms	total	Queens	Lua	awfy	1000	default					41
+3	7	681.811000	ms	total	Queens	Lua	awfy	1000	default					41
+3	8	677.338000	ms	total	Queens	Lua	awfy	1000	default					41
+3	9	681.232000	ms	total	Queens	Lua	awfy	1000	default					41
+3	10	679.320000	ms	total	Queens	Lua	awfy	1000	default					41
+4	1	694.978000	ms	total	Queens	Lua	awfy	1000	default					41
+4	2	700.855000	ms	total	Queens	Lua	awfy	1000	default					41
+4	3	704.571000	ms	total	Queens	Lua	awfy	1000	default					41
+4	4	701.714000	ms	total	Queens	Lua	awfy	1000	default					41
+4	5	701.332000	ms	total	Queens	Lua	awfy	1000	default					41
+4	6	698.359000	ms	total	Queens	Lua	awfy	1000	default					41
+4	7	697.625000	ms	total	Queens	Lua	awfy	1000	default					41
+4	8	699.020000	ms	total	Queens	Lua	awfy	1000	default					41
+4	9	695.478000	ms	total	Queens	Lua	awfy	1000	default					41
+4	10	699.515000	ms	total	Queens	Lua	awfy	1000	default					41
+5	1	669.344000	ms	total	Queens	Lua	awfy	1000	default					41
+5	2	675.410000	ms	total	Queens	Lua	awfy	1000	default					41
+5	3	678.650000	ms	total	Queens	Lua	awfy	1000	default					41
+5	4	677.644000	ms	total	Queens	Lua	awfy	1000	default					41
+5	5	673.331000	ms	total	Queens	Lua	awfy	1000	default					41
+5	6	678.758000	ms	total	Queens	Lua	awfy	1000	default					41
+5	7	677.207000	ms	total	Queens	Lua	awfy	1000	default					41
+5	8	676.082000	ms	total	Queens	Lua	awfy	1000	default					41
+5	9	679.241000	ms	total	Queens	Lua	awfy	1000	default					41
+5	10	677.180000	ms	total	Queens	Lua	awfy	1000	default					41
+# benchmark: 42={"name":"Json","command":"Json","runDetails":{"invocations":5,"iterations":10,"minIterationTime":200,"maxInvocationTime":600,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"suite":{"name":"awfy","command":" harness.lua %(benchmark)s %(iterations)s ","executor":{"name":"Lua","executable":"lua","action":"benchmark","runDetails":{"invocations":1,"iterations":1,"minIterationTime":50,"maxInvocationTime":-1,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"variables":{"input_sizes":[""],"cores":[1],"variable_values":[""],"tags":[null]},"path":"/home/ykbench/yk-benchmarks/runs/20261210_030202/lua/src"},"location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/awfy/Lua"},"variables":{"input_sizes":[""],"cores":["default"],"variable_values":[""],"tags":[null]},"extra_args":100}
+# run_id: 42={"cmdline":"/home/ykbench/yk-benchmarks/runs/20261210_030202/lua/src/lua  harness.lua Json 10  100","location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/awfy/Lua","cores":"default","extraArgs":"100","benchmark_id":42}
+1	1	1111.203000	ms	total	Json	Lua	awfy	100	default					42
+1	2	1120.397000	ms	total	Json	Lua	awfy	100	default					42
+1	3	1114.825000	ms	total	Json	Lua	awfy	100	default					42
+1	4	1113.639000	ms	total	Json	Lua	awfy	100	default					42
+1	5	1107.671000	ms	total	Json	Lua	awfy	100	default					42
+1	6	1106.104000	ms	total	Json	Lua	awfy	100	default					42
+1	7	1109.151000	ms	total	Json	Lua	awfy	100	default					42
+1	8	1104.882000	ms	total	Json	Lua	awfy	100	default					42
+1	9	1106.012000	ms	total	Json	Lua	awfy	100	default					42
+1	10	1091.119000	ms	total	Json	Lua	awfy	100	default					42
+2	1	1098.567000	ms	total	Json	Lua	awfy	100	default					42
+2	2	1102.173000	ms	total	Json	Lua	awfy	100	default					42
+2	3	1101.085000	ms	total	Json	Lua	awfy	100	default					42
+2	4	1097.983000	ms	total	Json	Lua	awfy	100	default					42
+2	5	1094.299000	ms	total	Json	Lua	awfy	100	default					42
+2	6	1096.868000	ms	total	Json	Lua	awfy	100	default					42
+2	7	1103.578000	ms	total	Json	Lua	awfy	100	default					42
+2	8	1092.244000	ms	total	Json	Lua	awfy	100	default					42
+2	9	1087.198000	ms	total	Json	Lua	awfy	100	default					42
+2	10	1095.204000	ms	total	Json	Lua	awfy	100	default					42
+3	1	1111.186000	ms	total	Json	Lua	awfy	100	default					42
+3	2	1117.643000	ms	total	Json	Lua	awfy	100	default					42
+3	3	1109.570000	ms	total	Json	Lua	awfy	100	default					42
+3	4	1114.679000	ms	total	Json	Lua	awfy	100	default					42
+3	5	1108.167000	ms	total	Json	Lua	awfy	100	default					42
+3	6	1103.852000	ms	total	Json	Lua	awfy	100	default					42
+3	7	1115.586000	ms	total	Json	Lua	awfy	100	default					42
+3	8	1098.510000	ms	total	Json	Lua	awfy	100	default					42
+3	9	1103.809000	ms	total	Json	Lua	awfy	100	default					42
+3	10	1098.037000	ms	total	Json	Lua	awfy	100	default					42
+4	1	1082.609000	ms	total	Json	Lua	awfy	100	default					42
+4	2	1088.397000	ms	total	Json	Lua	awfy	100	default					42
+4	3	1078.240000	ms	total	Json	Lua	awfy	100	default					42
+4	4	1081.371000	ms	total	Json	Lua	awfy	100	default					42
+4	5	1081.761000	ms	total	Json	Lua	awfy	100	default					42
+4	6	1082.965000	ms	total	Json	Lua	awfy	100	default					42
+4	7	1087.863000	ms	total	Json	Lua	awfy	100	default					42
+4	8	1072.289000	ms	total	Json	Lua	awfy	100	default					42
+4	9	1074.344000	ms	total	Json	Lua	awfy	100	default					42
+4	10	1069.906000	ms	total	Json	Lua	awfy	100	default					42
+5	1	1074.419000	ms	total	Json	Lua	awfy	100	default					42
+5	2	1075.241000	ms	total	Json	Lua	awfy	100	default					42
+5	3	1076.564000	ms	total	Json	Lua	awfy	100	default					42
+5	4	1080.109000	ms	total	Json	Lua	awfy	100	default					42
+5	5	1075.258000	ms	total	Json	Lua	awfy	100	default					42
+5	6	1076.698000	ms	total	Json	Lua	awfy	100	default					42
+5	7	1076.042000	ms	total	Json	Lua	awfy	100	default					42
+5	8	1061.945000	ms	total	Json	Lua	awfy	100	default					42
+5	9	1064.430000	ms	total	Json	Lua	awfy	100	default					42
+5	10	1062.685000	ms	total	Json	Lua	awfy	100	default					42
+# benchmark: 43={"name":"LuLPeg","command":"LuLPeg","runDetails":{"invocations":5,"iterations":10,"minIterationTime":200,"maxInvocationTime":600,"execute_exclusively":true,"retries_after_failure":0,"env":{"LUA_PATH":"?.lua;../../awfy/Lua/?.lua"}},"suite":{"name":"realworld","command":" ../../awfy/Lua/harness.lua %(benchmark)s %(iterations)s ","executor":{"name":"Lua","executable":"lua","action":"benchmark","runDetails":{"invocations":1,"iterations":1,"minIterationTime":50,"maxInvocationTime":-1,"execute_exclusively":true,"retries_after_failure":0,"env":{}},"variables":{"input_sizes":[""],"cores":[1],"variable_values":[""],"tags":[null]},"path":"/home/ykbench/yk-benchmarks/runs/20261210_030202/lua/src"},"location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/realworld/Lua"},"variables":{"input_sizes":[""],"cores":["default"],"variable_values":[""],"tags":[null]}}
+# run_id: 43={"cmdline":"/home/ykbench/yk-benchmarks/runs/20261210_030202/lua/src/lua  ../../awfy/Lua/harness.lua LuLPeg 10","location":"/home/ykbench/yk-benchmarks/runs/20261210_030202/suites/realworld/Lua","cores":"default","benchmark_id":43}
+1	1	1390.416000	ms	total	LuLPeg	Lua	realworld		default					43
+1	2	1401.962000	ms	total	LuLPeg	Lua	realworld		default					43
+1	3	1386.906000	ms	total	LuLPeg	Lua	realworld		default					43
+1	4	1405.034000	ms	total	LuLPeg	Lua	realworld		default					43
+1	5	1405.954000	ms	total	LuLPeg	Lua	realworld		default					43
+1	6	1357.757000	ms	total	LuLPeg	Lua	realworld		default					43
+1	7	1359.884000	ms	total	LuLPeg	Lua	realworld		default					43
+1	8	1361.618000	ms	total	LuLPeg	Lua	realworld		default					43
+1	9	1369.019000	ms	total	LuLPeg	Lua	realworld		default					43
+1	10	1359.598000	ms	total	LuLPeg	Lua	realworld		default					43
+2	1	1378.830000	ms	total	LuLPeg	Lua	realworld		default					43
+2	2	1404.777000	ms	total	LuLPeg	Lua	realworld		default					43
+2	3	1395.140000	ms	total	LuLPeg	Lua	realworld		default					43
+2	4	1398.429000	ms	total	LuLPeg	Lua	realworld		default					43
+2	5	1401.387000	ms	total	LuLPeg	Lua	realworld		default					43
+2	6	1395.897000	ms	total	LuLPeg	Lua	realworld		default					43
+2	7	1393.733000	ms	total	LuLPeg	Lua	realworld		default					43
+2	8	1416.068000	ms	total	LuLPeg	Lua	realworld		default					43
+2	9	1419.088000	ms	total	LuLPeg	Lua	realworld		default					43
+2	10	1402.285000	ms	total	LuLPeg	Lua	realworld		default					43
+3	1	1390.573000	ms	total	LuLPeg	Lua	realworld		default					43
+3	2	1380.777000	ms	total	LuLPeg	Lua	realworld		default					43
+3	3	1406.123000	ms	total	LuLPeg	Lua	realworld		default					43
+3	4	1401.519000	ms	total	LuLPeg	Lua	realworld		default					43
+3	5	1405.970000	ms	total	LuLPeg	Lua	realworld		default					43
+3	6	1408.794000	ms	total	LuLPeg	Lua	realworld		default					43
+3	7	1398.125000	ms	total	LuLPeg	Lua	realworld		default					43
+3	8	1368.477000	ms	total	LuLPeg	Lua	realworld		default					43
+3	9	1360.874000	ms	total	LuLPeg	Lua	realworld		default					43
+3	10	1360.180000	ms	total	LuLPeg	Lua	realworld		default					43
+4	1	1380.230000	ms	total	LuLPeg	Lua	realworld		default					43
+4	2	1392.007000	ms	total	LuLPeg	Lua	realworld		default					43
+4	3	1400.004000	ms	total	LuLPeg	Lua	realworld		default					43
+4	4	1401.470000	ms	total	LuLPeg	Lua	realworld		default					43
+4	5	1397.264000	ms	total	LuLPeg	Lua	realworld		default					43
+4	6	1404.891000	ms	total	LuLPeg	Lua	realworld		default					43
+4	7	1400.183000	ms	total	LuLPeg	Lua	realworld		default					43
+4	8	1398.635000	ms	total	LuLPeg	Lua	realworld		default					43
+4	9	1395.434000	ms	total	LuLPeg	Lua	realworld		default					43
+4	10	1397.869000	ms	total	LuLPeg	Lua	realworld		default					43
+5	1	1387.150000	ms	total	LuLPeg	Lua	realworld		default					43
+5	2	1395.773000	ms	total	LuLPeg	Lua	realworld		default					43
+5	3	1394.910000	ms	total	LuLPeg	Lua	realworld		default					43
+5	4	1403.417000	ms	total	LuLPeg	Lua	realworld		default					43
+5	5	1390.822000	ms	total	LuLPeg	Lua	realworld		default					43
+5	6	1391.037000	ms	total	LuLPeg	Lua	realworld		default					43
+5	7	1394.212000	ms	total	LuLPeg	Lua	realworld		default					43
+5	8	1389.444000	ms	total	LuLPeg	Lua	realworld		default					43
+5	9	1389.225000	ms	total	LuLPeg	Lua	realworld		default					43
+5	10	1397.167000	ms	total	LuLPeg	Lua	realworld		default					43
